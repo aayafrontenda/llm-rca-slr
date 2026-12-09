@@ -1,0 +1,27 @@
+% DRAFT, not \input anywhere yet. Replaces the "Quality assessment" paragraph of 02_methodology.tex.
+% Numbers marked XX are filled in after the assessment is done (scripts -> numbers.tex).
+
+\paragraph{Reporting quality}
+Each included study was scored on six reporting-quality criteria, with 0 (not met), 0.5 (partly met) or 1 (met): QAC1,
+the architecture is described clearly enough to be reproduced; QAC2, the telemetry modalities used are stated; QAC3, the
+evaluation uses a public benchmark or a described production dataset; QAC4, the method is compared with strong baselines;
+QAC5, limitations such as cost, latency or reasoning errors are reported; QAC6, code or data are available. These scores
+describe how completely a study is reported, not whether its results are trustworthy, and were not used to exclude
+studies.
+
+\paragraph{Risk of bias}
+Risk of bias was assessed separately, because a study can be reported completely and still overstate how well its method
+works, for example when it is evaluated by a language model on faults its authors chose. No standard tool exists for
+evaluations of diagnosis methods in software operations, so we defined five domains for this review
+(\texttt{protocol/risk\_of\_bias.md}): D1, whether the failures are realistic and chosen independently of the method;
+D2, whether correctness is measured against known root causes rather than judged by the authors or by a language model;
+D3, whether the baselines are run on the same data and with the same model; D4, whether the incidents used for testing
+were kept apart from those used for prompts, few-shot examples, retrieval memory or fine-tuning; and D5, whether results
+are reported over repeated runs and for every dataset and metric the study announces. Each domain was judged low, some
+concerns or high, with a quote from the paper; a study is at high risk overall if any domain is high, and at low risk
+only if every applicable domain is low. D1 was derived from the adjudicated evaluation setting. For D2--D5 a model
+proposed a judgement with its evidence; each author checked a random XX\% of the studies alone and every study proposed
+as high risk, with XX studies checked by both (agreement $\kappa$ = XX), and the authors decided the remaining
+disagreements together. Risk of bias was not used to exclude studies; Section~\ref{sec:evaluation} reports it by domain
+and evaluation setting, and the main findings of Section~\ref{sec:synthesis} are checked again on the studies not at
+high risk.

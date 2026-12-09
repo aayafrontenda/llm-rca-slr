@@ -1,0 +1,167 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105044279003",
+  "title": "Representation-Aware Root Cause Analysis with Large Language Models (Position Paper)",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105044279003.txt",
+  "chars": 40747,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "TrainTicket (injected faults)",
+  "metrics": "not stated (diagnostic accuracy and token usage mentioned)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105015474028",
+  "title": "LLM-Based Multi-Agent Framework For Troubleshooting Distributed Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105015474028.txt",
+  "chars": 26422,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "KubeLLMBench (new; testbed emulating multi-node Kubernetes deployments)",
+  "metrics": "average accuracy (success rate), execution time, cost"
+ },
+ {
+  "record_id": "arxiv:2607.11357",
+  "title": "OpsMem: Dual-Memory Reasoning with Cross-Memory Resonance for Failure Diagnosis",
+  "txt": "data/fulltext/txt_noref/arxiv_2607.11357.txt",
+  "chars": 26253,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (120 real-world Huawei production microservice incidents)",
+  "metrics": "Match, Relevant (LLM-as-judge, majority of five judgments)"
+ },
+ {
+  "record_id": "s2:56d0630cd263f915fba19292d831fbcce0fff046",
+  "title": "Graph of States: Solving Abductive Tasks with Large Language Models",
+  "txt": "data/fulltext/txt_noref/s2_56d0630cd263f915fba19292d831fbcce0fff046.txt",
+  "chars": 94521,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (150 incidents, Lenovo production microservice systems); DiagnosisArena (medical, out of scope)",
+  "metrics": "LLM-as-a-Judge Match, Relevant"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85205535946",
+  "title": "Face It Yourselves: An LLM-Based Two-Stage Strategy to Localize Configuration Errors via Logs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85205535946.txt",
+  "chars": 66314,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "own Hadoop configuration-error log benchmark (JQF fuzzing, 685 of 1452 properties); practical case study",
+  "metrics": "accuracy"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010815648",
+  "title": "AIOps for Reliability: Evaluating Large Language Models for Automated Root Cause Analysis in Chaos Engineering",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105010815648.txt",
+  "chars": 30517,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "own chaos-engineering e-commerce testbed (Django, Redis, PostgreSQL on VMs): 50 alerts from 8 chaos actions",
+  "metrics": "RCA accuracy (zero-shot, few-shot) vs human SREs"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033356227",
+  "title": "Hyper-Automated AIOps for Unified Operations Orchestration in Industry",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105033356227.txt",
+  "chars": 28342,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;testbed",
+  "datasets": "private: 4,200 incidents; twelve shipping, e-commerce, supply chain and retail companies (six months)",
+  "metrics": "detection F1, root cause accuracy, MTTD, MTTR, auto-remediation rate, manual tickets"
+ },
+ {
+  "record_id": "arxiv:2607.13548",
+  "title": "How Far Can Root Cause Analysis Go on Real-World Telemetry Data?",
+  "txt": "data/fulltext/txt_noref/arxiv_2607.13548.txt",
+  "chars": 129285,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "OpenRCA (Market CB1/CB2, Telecom, Bank)",
+  "metrics": "OpenRCA Full Score, Partial Score; Accuracy@1/3/5 for non-LLM baselines"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045858760",
+  "title": "An Agentic Framework for Triaging Incidents in Production Cloud Infrastructure",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045858760.txt",
+  "chars": 57623,
+  "task": "TRIAGE",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Azure production incidents, ~19,500 triaged over 22 months)",
+  "metrics": "triage accuracy, triage time, mitigation time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105042173860",
+  "title": "OpsAgent: A Governance-Aware Agentic AI Framework for Autonomous Operational Reliability",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105042173860.txt",
+  "chars": 40271,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "three trace-grounded simulated environments, 1,074 Chaos Mesh fault-injection scenarios (30-day trials, 5 runs)",
+  "metrics": "MTTR, availability, policy compliance rate (PCR), latency, cost"
+ },
+ {
+  "record_id": "s2:f96792115efcc2c0708358214897f9639576e62e",
+  "title": "When LLMs Listen to Experts: Accurate Failure Diagnosis in Operating Systems",
+  "txt": "data/fulltext/txt_noref/s2_f96792115efcc2c0708358214897f9639576e62e.txt",
+  "chars": 63561,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (101 OS failure cases from Alibaba production, Linux/AliOS)",
+  "metrics": "AC@k, Avg@k, readability and usefulness (5-point Likert, 3 experts)"
+ },
+ {
+  "record_id": "arxiv:2608.01975",
+  "title": "TELLER: Non-intrusive Cross-Layer Root-Cause Analysis for LLM Inference",
+  "txt": "data/fulltext/txt_noref/arxiv_2608.01975.txt",
+  "chars": 57640,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "own dataset: 300 request traces from SGLang, Torch FSDP, vLLM v0, vLLM v1 offline, vLLM v1 online (fault injection)",
+  "metrics": "step Acc/Prec/F1; operator-set Macro Prec/F1/Jaccard; explanation BLEU-1 to BLEU-4; AUPRC; tracing overhead"
+ },
+ {
+  "record_id": "arxiv:2512.19697",
+  "title": "Automated Fault Detection in 5G Core Networks Using Large Language Models",
+  "txt": "data/fulltext/txt_noref/arxiv_2512.19697.txt",
+  "chars": 23723,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "own Chaos Mesh fault injection on OpenAirInterface 5G Core on Kubernetes (118 experiments)",
+  "metrics": "binary detection accuracy, F1, recall; exact fault-type accuracy"
+ },
+ {
+  "record_id": "s2:f416a44188b4e25ad55a9e65abffc95e543db94e",
+  "title": "NeSy-Edge: Neuro-Symbolic Trustworthy Self-Healing in the Computing Continuum",
+  "txt": "data/fulltext/txt_noref/s2_f416a44188b4e25ad55a9e65abffc95e543db94e.txt",
+  "chars": 48872,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Loghub HDFS, OpenStack, Hadoop (with injected semantic noise)",
+  "metrics": "parsing accuracy, causal graph edges/AvgRank, RCA accuracy, end-to-end accuracy, local memory (peak RSS), latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037801598",
+  "title": "AIDR-Cloud: An Agentic AI - Driven Incident Response Framework for Cloud Failures",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105037801598.txt",
+  "chars": 36404,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;testbed",
+  "datasets": "fault injection on multi-region Kubernetes and Kafka workloads; multi-week production deployment (private)",
+  "metrics": "MTTR, RCA latency, human escalation rate, correct remediation rate, token usage, cost"
+ }
+]

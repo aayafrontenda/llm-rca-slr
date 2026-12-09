@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105047320929",
+  "title": "OpenDerisk: An Industrial Framework for AI-Driven SRE, with Design, Implementation, and Case Studies",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047320929.txt",
+  "chars": 50682,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay;benchmark",
+  "datasets": "private (Ant Group industrial tasks; trace RCA trial with 6,000+ real-world cases, 1,743 developers)",
+  "metrics": "Score (/100), execution time, aggregate success rate, user-rated analysis quality (1-5)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041760101",
+  "title": "Hierarchical Reasoning and LoRa-Enhanced Large Model Framework for Root Cause Analysis in Distributed Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105041760101.txt",
+  "chars": 26409,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (production e-commerce platform, 15 microservices, 18,000 labeled incidents over 6 months)",
+  "metrics": "accuracy, MTTR, false positive rate"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105036190435",
+  "title": "Trustworthy root cause analysis for distributed systems via neurosymbolic fusion",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105036190435.txt",
+  "chars": 99958,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "Train Ticket (1800 labeled ChaosMesh fault cases, 8 fault types); AIOps Challenge 2020",
+  "metrics": "Top-1/3/5 accuracy, MRR, ECE, prediction set size, coverage, inference time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105040826003",
+  "title": "Autonomous Performance Diagnosis Using LLMBased Agents in Cloud-Scale Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105040826003.txt",
+  "chars": 27928,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "simulated cloud microservices testbed with fault injection (CPU saturation, network delay, memory contention)",
+  "metrics": "diagnostic accuracy, MTTR, false-positive rate"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035718888",
+  "title": "ML-driven Root-Cause Analysis of Software Malfunctions",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035718888.txt",
+  "chars": 11335,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "own dataset: Pretix web app + Postgres on VM, Prometheus metrics, 17 injected malfunctions (released on GitHub)",
+  "metrics": "number of correctly deduced root causes vs acceptable answers"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105054685584",
+  "title": "Super DRI: Graph-Guided Autonomous Troubleshooting for Cloud Databases",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105054685584.txt",
+  "chars": 19428,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;demo",
+  "datasets": "private (Microsoft Fabric DW / Azure Data IcM incidents: 1,300+ for graph, 61 held-out)",
+  "metrics": "mitigation reach rate, matched expert actions per incident"
+ },
+ {
+  "record_id": "s2:504776a1a0f7bfaa8b400c53a8712d37d62a741e",
+  "title": "ThinkFL: Self-Refining Failure Localization for Microservice Systems via Reinforcement Fine-Tuning",
+  "txt": "data/fulltext/txt_noref/s2_504776a1a0f7bfaa8b400c53a8712d37d62a741e.txt",
+  "chars": 122060,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "AIOPS 2022 (six subsets A, B, Γ, ∆, E, Z); train-ticket (generalization)",
+  "metrics": "Recall@1, Recall@2, Recall@3, Recall@5, Recall@10, MRR, latency"
+ },
+ {
+  "record_id": "s2:6faed8491c6d494f92755c03858c0f5357609387",
+  "title": "Incident-Arena: Getting agents to the last nine of reliability",
+  "txt": "data/fulltext/txt_noref/s2_6faed8491c6d494f92755c03858c0f5357609387.txt",
+  "chars": 34281,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "Incident-Arena (20 human-built tasks, 3 application substrates: Slack, Frappe, Saleor on k3s)",
+  "metrics": "Pass@1 (outcome gate + safety gate), 95% task-bootstrap CI"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049167926",
+  "title": "RCAgentBench: An Agent-Oriented Benchmark for Multimodal Root Cause Analysis in Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105049167926.txt",
+  "chars": 44400,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "RCAgentBench (new; fault injection into microservice system, SRE-annotated reasoning keywords)",
+  "metrics": "LA-Top1, LA-Top5, TA, Explainability, APL"
+ },
+ {
+  "record_id": "s2:817055c7923edf5188c2b4bc7ca6ecd4997ac612",
+  "title": "TriageGPT for DataOps: Large Language Models as Intelligent Incident Classification and Resolution Agents in Data Pipeline Operations",
+  "txt": "data/fulltext/txt_noref/s2_817055c7923edf5188c2b4bc7ca6ecd4997ac612.txt",
+  "chars": 45485,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own reference pipeline (Airflow, Kafka, Spark, data warehouse) with 2,800 labeled synthetic incidents, 14 categories; twelve-week deployment trial",
+  "metrics": "top-one classification accuracy, factual attribution accuracy, hallucination rate, autonomous resolution rate, incorrect-action rate, median time to resolution"
+ },
+ {
+  "record_id": "arxiv:2611.19448",
+  "title": "CLEW: Log-Anchored Backward Tracing for Root-Cause Code Localization",
+  "txt": "data/fulltext/txt_noref/arxiv_2611.19448.txt",
+  "chars": 55921,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "LogLoc (new): LogLoc-Issues 150 cases from SWE-bench Verified and MULocBench; LogLoc-Airflow 42 fault-injection cases in Apache Airflow 2.10.5",
+  "metrics": "Acc@1, Acc@3, Acc@5, Recall@5, MRR, wall-clock time, inference cost"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85168649437",
+  "title": "Recommending Root-Cause and Mitigation Steps for Cloud Incidents using Large Language Models",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85168649437.txt",
+  "chars": 62028,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (Microsoft, 44,340 incidents from 1,759 services; root causes 35820/3000/2000 train/test/val)",
+  "metrics": "BLEU-4, ROUGE-L, METEOR, BERTScore, BLEURT, NUBIA (Top1/Top5); human correctness/readability"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045823288",
+  "title": "FaultWeave: Bounded Resilience Testing with Failure Diagnosis Capability for Microservice Applications",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045823288.txt",
+  "chars": 58833,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "private (512-microservice enterprise application, power grid company, pre-production, 3 months)",
+  "metrics": "diagnosis correctness (fully/partially correct), vulnerabilities found, testing time, cache hit rate, deployment person-days"
+ },
+ {
+  "record_id": "s2:9348e92bb109ec26b7efdfbe33067c2a95bed911",
+  "title": "Dasheng: LLM-powered Reliability Engineering Assistant for Cloud Overlay Networks",
+  "txt": "data/fulltext/txt_noref/s2_9348e92bb109ec26b7efdfbe33067c2a95bed911.txt",
+  "chars": 75980,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Alibaba Cloud production overlay network; ~70k invocations, 139 reliability tools)",
+  "metrics": "case resolution time, share of useful outputs, invocation latency"
+ }
+]

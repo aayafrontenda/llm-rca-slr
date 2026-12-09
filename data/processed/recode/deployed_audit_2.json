@@ -1,0 +1,146 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105055175555",
+  "title": "OpsAgent: An Evolving Multi-agent System for Incident Management in Microservices",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055175555.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. 5.1 Deployment: \"We deployed OpsAgent as a real-time incident diagnostic system in Lenovo's production environment ... Over 53 days, OpsAgent processed 10,492 incidents\"; \"achieved an overall diagnostic accuracy of 84.09%\". Offline eval on OPENRCA benchmark (Sec. 4.1.1).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047320929",
+  "title": "OpenDerisk: An Industrial Framework for AI-Driven SRE, with Design, Implementation, and Case Studies",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047320929.txt",
+  "settings": "deployed;prod-replay;benchmark",
+  "evidence": "Sec. 4.4: deployed at Ant Group, 'Over a three-month production period' serving 'over 3,000 daily users'; trace agent 'deployed into production at Ant Group for a one-month trial'; Sec. 5.2: 'a hybrid benchmark combining the public OpenRCA dataset (335 scenarios) and a proprietary AntRCA dataset'",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034648286",
+  "title": "AlertGuardian: Intelligent Alert Life-Cycle Management for Large-scale Cloud Systems",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034648286.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. VI-A: \"In February 2024, alert denoise module of AlertGuardian was deployed at Company-X, remaining in stable operation for over a year. Its alert summary and rule refinement modules have been in pilot use for more than three months in System A\"; \"improves 1,174 alert rules, with 375 accepted by SREs\"; offline: \"four real-world datasets from Company-X's services\" (Table I).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034693221",
+  "title": "LogPilot: Intent-aware and Scalable Alert Diagnosis for Large-scale Online Service Systems",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034693221.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. VII Deployment Experience: \"Since June 2025, LogPilot has been deployed across 12 production services within the Volcano Engine Cloud systems.\"; evaluation \"on real-world alerts from Volcano Engine Cloud\" (abstract)",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "arxiv:2610.21281",
+  "title": "Diviner: Agentic RCA with Human-Governed Adaptation for Large-Scale Infrastructure",
+  "txt": "data/fulltext/txt/arxiv_2610.21281.txt",
+  "settings": "deployed",
+  "evidence": "Abstract: \"an agentic RCA system operating at Meta\"; \"In observational cohort comparisons within Meta's large-scale recommendation and ranking infrastructure, Diviner-assisted incidents were associated with approximately 52% lower detection-to-mitigation time\"; \"identifies the exact root cause in 45% of cases\" (responder-reviewed scored investigations).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "arxiv:2508.02721",
+  "title": "Blueprint First, Model Second: A Framework for Deterministic LLM Workflow",
+  "txt": "data/fulltext/txt/arxiv_2508.02721.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. V / Table VI 'Production deployment outcomes for the two incident-diagnosis blueprints': Java OOM MTTR '~30 min' -> '~5 min'; 'around 60% of draft tickets are accepted without modification'. Also TravelPlanner, ScienceWorld, ALFWorld (Sec. IV).",
+  "set_by": "A quick pass (suggestion accepted)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105016225074",
+  "title": "Towards LLM-Based Failure Localization in Production-Scale Networks",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105016225074.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: 'BiAn has been deployed in our network infrastructure for 10 months and it has successfully assisted operators in identifying error devices more quickly, reducing time to root causing by 20.5%'; offline evaluation 'based on 17 months of real cases' (Sec. 5 Real-World Deployment, Sec. 6).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041760101",
+  "title": "Hierarchical Reasoning and LoRa-Enhanced Large Model Framework for Root Cause Analysis in Distributed Systems",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105041760101.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. IV-A: \"We evaluated QwenRCA on a production e-commerce platform with 15 microservices handling 100,000 requests per minute. The dataset contains 18,000 labeled incidents over 6 months\"; Sec. IV-B: \"Production deployment reduced MTTR by 74% (42\u219211 minutes) and false positives by 81% (31.2\u21925.8%)\". Platform unnamed, deployment described in one sentence (no period/setup): weak evidence, prod-replay if judged insufficient.",
+  "set_by": "B second reader (PDF)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055184940",
+  "title": "HERO: Hypothesis-Centered Root-Cause Analysis for Microservice Incidents",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055184940.txt",
+  "settings": "deployed;prod-replay;benchmark",
+  "evidence": "Sec. 4.6: \"In the latest month of deployment, only 1 of 170 live incidents was assigned to other. Among these incidents, 125 had SRE-confirmed root causes, and Hero achieved 86.4 % accuracy on this confirmed subset.\" Also \"a proprietary dataset of 60 production incidents from CompanyT\" and OpenRCA.",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048597435",
+  "title": "CAUSALDX: Diagnosing Long-Tail and Cascading Cloud Incidents With LLM-Guided Causal Reasoning",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048597435.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. E User Study on Tencent TEG Data Platform: \"we evaluated mitigations prospectively by following a Human-gated Execution workflow... We collected 118 valid responses\"; \"74% of feedback on LLM-enhanced diagnostics was categorized as useful\". Offline: \"1, 148 records of incidental Spark workloads from the production environment of Tencent TEG\"",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045823891",
+  "title": "LLM Based Cognitive AIOps Autonomous Cloud Incident Management",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045823891.txt",
+  "settings": "deployed;testbed",
+  "evidence": "Sec. V-B 'Production Deployment Results': 'In the 6-month production deployment, DreamOps processed 847 PagerDuty incidents. Of these, 74.3% were autonomously resolved in YOLO Mode'; setup: 'a production deployment at a mid-sized software organization with approximately 200 engineers' (organisation unnamed) plus 'a controlled laboratory environment with simulated infrastructure failures' (5-node Kubernetes cluster, 340 scenarios)",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035600041",
+  "title": "TAMO-FoA: Tool-Augmented AIOps for Reliable RCA in Cloud-Native Systems",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035600041.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. V (Real-World Pilot Deployment Case Study): \"a 3-month pilot deployment of TAMO-FoA in a production Kubernetes cluster managing 47 microservices across 3 environments. The deployment processed 1,247 incidents\"; \"76.3% root cause identification accuracy in production\", MTTR \"from 23.7 minutes to 15.6 minutes\". Also OpenRCA, ITBench, AIOpsLab, CloudDiagBench (Sec. IV.B.2). Note: Table III reports 78.4% averaged over the same 1,247 production incidents, inconsistent with 76.3%; credibility questionable.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037801598",
+  "title": "AIDR-Cloud: An Agentic AI - Driven Incident Response Framework for Cloud Failures",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105037801598.txt",
+  "settings": "deployed;testbed",
+  "evidence": "Sec. V.E: \"we deploy it alongside human operators for an extended period of time in a production environment. Over the course of several weeks or months\"; Table III \"REAL INCIDENT OUTCOMES\": MTTR (p90) 240 mins -> 20 min. Organisation not named and period vague; testbed = fault injection on multi-region Kubernetes/Kafka.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:60a55104b3f86f40baeba9c4fc4481ebd259b762",
+  "title": "LogLM: From Task-Based to Instruction-Based Automated Log Analysis",
+  "txt": "data/fulltext/txt/s2_60a55104b3f86f40baeba9c4fc4481ebd259b762.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. V-A 'LogLM in Practice': deployed in a Huawei O&M platform; 'LogLM has processed over 30k queries over six months, averaging 200+ queries per day.' Offline experiments use Loghub2k, BGL/Spirit and a released Stack Overflow 'apache' dataset (Wang et al. [47]).",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:829d1b23a7e057df4122910086b7417aa1d55a4a",
+  "title": "R-Log: Incentivizing Log Analysis Capability in LLMs via Reasoning-based Reinforcement Learning",
+  "txt": "data/fulltext/txt/s2_829d1b23a7e057df4122910086b7417aa1d55a4a.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. 5.1: \"it has been deployed in the next-gen auto-troubleshooting application within a software and network O&M platform of Huawei ... Since its deployment, R-Log has processed over 100k queries, averagely 500+ queries per day.\" Offline eval: \"open-source benchmark from LogLM [37]\" (Sec. 4.3.1)",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:4a10ce694613378fda3543a14819c48546479f2b",
+  "title": "Breaking the Cycle of Recurring Failures: Generative AI and Root Cause Analysis in Legacy Banking Systems",
+  "txt": "data/fulltext/txt/s2_4a10ce694613378fda3543a14819c48546479f2b.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. I/VI: \"Our models led to a 45% reduction in major incidents over a year, a 45.5% reduction in change failure rate, and a 46.3% decrease in lead time to deployment within a global finance company.\" Offline classification of historical incident records (Fig. 5).",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:9348e92bb109ec26b7efdfbe33067c2a95bed911",
+  "title": "Dasheng: LLM-powered Reliability Engineering Assistant for Cloud Overlay Networks",
+  "txt": "data/fulltext/txt/s2_9348e92bb109ec26b7efdfbe33067c2a95bed911.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: 'Dasheng has been deployed on a production cloud for two years. To date, it has been used by 1,450 engineers for approximately 70k invocations'; Sec. 6: 'We invite senior engineers to evaluate 809 production cases.'",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:e9e2b23435ae6200963dd7f7382ab660012eb333",
+  "title": "KAT: Knowledge-Context Augmentation for Evolving LLM-Based Telecom Troubleshooting",
+  "txt": "data/fulltext/txt/s2_e9e2b23435ae6200963dd7f7382ab660012eb333.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: \"Our KAT has been deployed in a commercial TBSS serving over 35 million users, handling more than 80k system errors monthly ... After 10 months of testing ... reduces the average error duration from 51.4 to 5.9 hours\"; Sec. VIII: \"KAT has been in production since Mar. 2024\". Offline: \"labeled corpus of 54,537 troubleshooting cases\" + \"3,612 real-world user-reported errors\" (Sec. VII-A).",
+  "set_by": "model (medium confidence)"
+ }
+]

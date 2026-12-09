@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "s2:a37d8826c4ba0e44b7044c15e546f2814b62f3b4",
+  "txt": "data/fulltext/txt/s2_a37d8826c4ba0e44b7044c15e546f2814b62f3b4.txt",
+  "chars": 108252,
+  "title": "LogReasoner: Empowering LLMs with Expert-like Coarse-to-Fine Reasoning for Automated Log Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "TRIAGE",
+    "claude_notes": "Borderline: general log-analysis reasoning (AD, failure prediction, RCA, semantic matching); expert thoughts from troubleshooting flowcharts. RCA dataset origin unclear in digest; network-device logs partly.",
+    "gemini_notes": "Two-stage SFT+DPO coarse-to-fine reasoning using troubleshooting flowcharts and exclusion-based error calibration; also evaluates OOD Security devices (35.4% RCA accuracy) and self-correction without GPT-4o. RCA is 5-class classification."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048891891",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048891891.txt",
+  "chars": 90644,
+  "title": "DLRover-LM: LLM Pre-Training Framework With Thousands of Accelerators in AntGroup",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC1",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM training framework (FSDP+EP); multi-agent fault diagnosis is secondary and digest never states agents are LLM-based ('domain-specific experts'). Diagnosis section/results missing in digest. Borderline.",
+    "gemini_notes": "Combines FSDP+EP training with multi-agent self-healing in AntGroup production; base LLM, fine-tuning details, LLM baselines, and diagnosis error analysis are omitted, and the 30-case benchmark is private. | Sec. IV-B2 & Fig. 9-10: fine-tuned LLM multi-agent system diagnoses GPU cluster training faults from logs/metrics/traces; Sec. V-C & Fig. 15: 90% diagnostic accuracy and 15 min MTTR on 30 real-world AntGroup cases."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:aa08e3145a3f47ac715121f740a88e41e37ef3ea",
+  "txt": "data/fulltext/txt/s2_aa08e3145a3f47ac715121f740a88e41e37ef3ea.txt",
+  "chars": 69982,
+  "title": "Inquest: Log-Guided Root-Cause Code Localization with a Staged Agent",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Bug-tracker issue reports with pasted logs mapped to source files changed by fix commits (Apache, Qt, Sakai...); code-level maintenance localization, not operational diagnosis of running cloud systems.",
+    "gemini_notes": "Staged workflow ties unconstrained loop at file level (+0.7 Acc@1) but gains +14.1 function Acc@1; uses reporter-curated Jira logs, not raw production bundles; missing log-removal and in-agent memory ablations. | Sec. IV-B & Fig. 1: Qwen3.8-27B staged agent localizes root-cause code from logs and issue reports; Table II reports 68.6% file Acc@1 on 26,544 distributed-system incidents."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:eeb571b878bb5d7f55ba41a7b2c947e66440b3d0",
+  "txt": "data/fulltext/txt/s2_eeb571b878bb5d7f55ba41a7b2c947e66440b3d0.txt",
+  "chars": 64266,
+  "title": "An End-to-End Framework for Building Large Language Models for Software Operations",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE DUP",
+    "claude_notes": "arXiv title OpsLLM. Candidates given as context in RCA. Abstract says models/15K dataset 'will' be released; conclusion says released. Overhead (3 months data) discussed.",
+    "gemini_notes": "Duplicate of n=281 (arxiv:2605.02906). Identical arXiv:2605.02906v3 PDF (OpsLLM) indexed under an earlier title. | Page 1 of 322.pdf and 281.pdf are identical (arXiv:2605.02906v3, OpsLLM by Jingkai He et al.), confirming a duplicate of n=281."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2604.26805",
+  "txt": "data/fulltext/txt/arxiv_2604.26805.txt",
+  "chars": 49602,
+  "title": "Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "E2E",
+    "gemini": "RCL",
+    "claude_notes": "Skill-based data/knowledge selection for release interception, inspection, alert RCA; one dedicated agent per pattern (not collaborating). No external baselines; change events mapped to C.",
+    "gemini_notes": "Deployed 6 months at KuaiShou; no external SOTA baselines or public benchmarks; residual errors stem from missing domain knowledge on newly deployed services; remediation not automated."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:bcf6effd0bba8583c77b6e9ff89b87004079e9bd",
+  "txt": "data/fulltext/txt/s2_bcf6effd0bba8583c77b6e9ff89b87004079e9bd.txt",
+  "chars": 44756,
+  "title": "EC-MMRCA: Evidence-Constrained LLM-Distilled Multimodal Root Cause Analysis for Cloud-Native Microservices",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC1",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM only distilled a frozen fault-feature prior once (model not named, generation not recreated); runtime RCA is deterministic scoring. LLM not core. Synthetic RCAEval-aligned benchmark only. Borderline hybrid.",
+    "gemini_notes": "Uses unnamed LLM only offline to distill a frozen prior matrix; online ranking is deterministic (<2 ms). Evaluated solely on synthetic data against internal baselines; no public code URL. | Sec. 4.3, Fig. 1: instruction-tuned LLM distills frozen fault-to-feature prior for deterministic microservice multimodal RCA; Tables 1\u20133 report 86.3% Top-1 and 79.6% fault accuracy on 2,430 synthetic incidents."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:343efdc6db10d7e74125182f1b62348350e2a553",
+  "txt": "data/fulltext/txt/s2_343efdc6db10d7e74125182f1b62348350e2a553.txt",
+  "chars": 28965,
+  "title": "Context Is a Pipeline, Not a Window: Information Attrition in LLM Agent Harnesses",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC3",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "IC3 fails: agent diagnoses injected faults from single-host Linux kernel traces (coding agent under resource limits); no cloud/distributed target. Focus is harness information loss. Borderline; EC3 closest code.",
+    "gemini_notes": "Models harness context as a 5-stage pipeline; prefix slicing destroys late JSON fields, causing a compensation tax (more calls, lower yield) before accuracy drops. Model name undisclosed; small sample. | Sec. I-IV & Table II: Empirical study of context attrition in a multi-worker LLM RCA agent diagnosing container/service faults from Linux kernel traces, including a 21-container production trace replay."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049966038",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049966038.txt",
+  "chars": 138617,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2611.02416",
+  "txt": "data/fulltext/txt/arxiv_2611.02416.txt",
+  "chars": 97494,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/ACCESS.2026.3710824",
+  "txt": "data/fulltext/txt/ieee_10.1109_ACCESS.2026.3710824.txt",
+  "chars": 85476,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:fa3a4914e1d625eaa180dc1e65d51b969f984481",
+  "txt": "data/fulltext/txt/s2_fa3a4914e1d625eaa180dc1e65d51b969f984481.txt",
+  "chars": 76532,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85199067745",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85199067745.txt",
+  "chars": 74681,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "acm:10.1145/3834680.3834691",
+  "txt": "data/fulltext/txt/acm_10.1145_3834680.3834691.txt",
+  "chars": 67347,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2609.19825",
+  "txt": "data/fulltext/txt/arxiv_2609.19825.txt",
+  "chars": 64845,
+  "title": "EviRCA: Decoupling Evidence Extraction from Reasoning for Microservice Root-Cause Analysis",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051480318",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051480318.txt",
+  "chars": 53347,
+  "title": "Supporting Root Cause Analysis Decision in Cloud Microservices Using Hybrid Ai Techniques",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "other:n12",
+  "txt": "data/fulltext/txt/other_n12.txt",
+  "chars": 47725,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:a7153043514bc7a035d8cebc01f2cd6425371877",
+  "txt": "data/fulltext/txt/s2_a7153043514bc7a035d8cebc01f2cd6425371877.txt",
+  "chars": 34344,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051665749",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051665749.txt",
+  "chars": 32797,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:4ff3337fd7d19bf3b8205270cb1b3a6bd3c3b986",
+  "txt": "data/fulltext/txt/s2_4ff3337fd7d19bf3b8205270cb1b3a6bd3c3b986.txt",
+  "chars": 26767,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105044195167",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105044195167.txt",
+  "chars": 21293,
+  "title": "CausalRCA: Causal Graph-Augmented Retrieval for Root Cause Analysis in Microservice Systems",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

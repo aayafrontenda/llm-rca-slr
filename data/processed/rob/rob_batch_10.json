@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "s2:955e2dcb0ba44ab68c27edafb8888e35ba1e8fd1",
+  "title": "Detect, Explain, Interpret: An End-to-End Benchmark for Time Series Anomaly Detection, Explainability and Interpretability",
+  "txt": "data/fulltext/txt_noref/s2_955e2dcb0ba44ab68c27edafb8888e35ba1e8fd1.txt",
+  "chars": 120503,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "SHAD (215 multivariate time series, 171 dimensions, Scality RING distributed storage)",
+  "metrics": "VUS-PR (detection), NDCG (explanation), F1 (presence, type, severity), accuracy (localization)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048605890",
+  "title": "VerifyRCA: LLM-Guided but Evidence-Verified Root Cause Analysis for Microservice Backends",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105048605890.txt",
+  "chars": 30518,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "RCAEval RE2-OnlineBoutique (90 cases)",
+  "metrics": "AC@1, AC@3, MRR, evidence queries per case, hallucinated conclusion rate (HCR)"
+ },
+ {
+  "record_id": "other:n19",
+  "title": "Multimodal Root Cause Analysis for Cloud Microservices: Integrating Temporal Convolutional Networks with Causal Discovery and LLM Priors",
+  "txt": "data/fulltext/txt_noref/other_n19.txt",
+  "chars": 48765,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "RCAEval RE2 (OnlineBoutique, SockShop, TrainTicket; 181 cases)",
+  "metrics": "AC@1, AC@3, AC@5, MRR, inference latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105038577398",
+  "title": "MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105038577398.txt",
+  "chars": 41239,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "KubeFault (1,873 Kubernetes fault scenarios extracted from KubeGraph with GPT-5, engineer-reviewed); Kubernetes Fault Resolution Dataset (7,000 samples, training)",
+  "metrics": "Effectiveness, Equivalence, Completeness, Safety/Accuracy (100-point, GPT-5 and human expert scoring)"
+ },
+ {
+  "record_id": "ieee:10.1109/JIOT.2025.3578512",
+  "title": "A Root Cause Analysis Framework for IoT Based on Dynamic Causal Graphs Assisted by LLMs",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_JIOT.2025.3578512.txt",
+  "chars": 77677,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "simulated IoT trace data; GAIA",
+  "metrics": "HR@K, MRR, latency"
+ },
+ {
+  "record_id": "s2:50bcb331c41b4c5f732626c75e1660969a8b0e3b",
+  "title": "Causal-Dependency State Space Prompting: bounded-memory long-horizon reasoning for streaming IT incidents",
+  "txt": "data/fulltext/txt_noref/s2_50bcb331c41b4c5f732626c75e1660969a8b0e3b.txt",
+  "chars": 57472,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "LogHub (BGL, HDFS, OpenStack)",
+  "metrics": "Precision, Recall, F1, latency (ms), throughput (events/s), state memory (KB), readability score"
+ },
+ {
+  "record_id": "s2:8911df41ea8ffb0674bb0b78bb435afc1c638e3a",
+  "title": "InfraBench: Evaluating Infrastructure Agents Across Layers, Lifecycle, and Risk",
+  "txt": "data/fulltext/txt_noref/s2_8911df41ea8ffb0674bb0b78bb435afc1c638e3a.txt",
+  "chars": 51394,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "InfraBench (12 seed tasks; container, VM, bare-metal backends)",
+  "metrics": "mean effective score, Attempt Pass@τ, Best-of-N@τ, functional/durability/cleanup check pass rates, flagged commands, campaign cost"
+ },
+ {
+  "record_id": "arxiv:2605.18327",
+  "title": "Causely: A Causal Intelligence Layer for Enterprise AI A Benchmark Study on SRE and Reliability Workflows",
+  "txt": "data/fulltext/txt_noref/arxiv_2605.18327.txt",
+  "chars": 57395,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "24-microservice OpenTelemetry demo, one injected payment-service fault, 72 runs",
+  "metrics": "time-to-diagnosis, root-cause diagnosis accuracy, tokens, tool calls, API cost per run"
+ },
+ {
+  "record_id": "s2:3c81e65c7d280f07e67883981c63cc7b0d4587f9",
+  "title": "CrossDiag: A Cross-Modal Consistent Framework for Hardware Fault Diagnosis",
+  "txt": "data/fulltext/txt_noref/s2_3c81e65c7d280f07e67883981c63cc7b0d4587f9.txt",
+  "chars": 40588,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "private (Inspur production server clusters: 1.23B SEL entries, 16TB metrics, 15,372 fault cases, 2022.01-2024.12)",
+  "metrics": "component-level fault localization accuracy, F1"
+ },
+ {
+  "record_id": "arxiv:2601.04709",
+  "title": "Bridging Temporal and Textual Modalities: A Multimodal Framework for Automated Cloud Failure Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/arxiv_2601.04709.txt",
+  "chars": 29562,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "online-butique, sock-shop, exathlon, aiops-arena, lemma-rca (incl. LemmaRCA Prod)",
+  "metrics": "accuracy (multiple-choice root cause), win rate (GPT-4o judge)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055169307",
+  "title": "OpsLens: Runbook-Free Root Cause Analysis via Multi-agent Collaboration and Tool Management",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055169307.txt",
+  "chars": 63913,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "OpenRCA (335 cases); private Huawei Platform A Fault Diagnosis Dataset (31 cases) and Network Fault Diagnosis Dataset (259 alerts)",
+  "metrics": "C@1, C@3, P@1, P@3, Sr, overhead (latency, tokens)"
+ },
+ {
+  "record_id": "s2:ba860412dba54b4dac209c0758990b8240360522",
+  "title": "A Self-Defining Operator for Distributed Applications",
+  "txt": "data/fulltext/txt_noref/s2_ba860412dba54b4dac209c0758990b8240360522.txt",
+  "chars": 61999,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "11 open-source microservice applications on Kubernetes",
+  "metrics": "resolution time, solve rate, token use, deployment time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051665749",
+  "title": "BudgetSRE: Budget-Aware Multi-Agent Incident Response for Backend Operations",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105051665749.txt",
+  "chars": 23646,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab (DeathStarBench social network on Kubernetes; 60 incidents, 5 fault types)",
+  "metrics": "success rate, cost-normalized score, unsafe-action incidence, average steps per incident"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105018453456",
+  "title": "RCA Copilot: Transforming Network Data into Actionable Insights via Large Language Models",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105018453456.txt",
+  "chars": 29516,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "private (8 topology states, 2 Juniper testbed topologies: hybrid multicloud and on-prem AI/ML datacentre, injected faults)",
+  "metrics": "BERTScore (P, R, F1), S-BERT score; few-shot vs zero-shot"
+ }
+]

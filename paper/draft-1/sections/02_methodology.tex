@@ -1,0 +1,212 @@
+\section{Review methodology}
+\label{sec:method}
+
+This review follows the PRISMA 2020 reporting guideline \citep{page2021prisma} and the guidelines of
+\citet{kitchenham2007guidelines} for systematic literature reviews in software engineering, complemented by citation
+searching (snowballing) as described by \citet{wohlin2014guidelines}. The protocol (research questions, search strings,
+eligibility criteria and extraction form) was fixed before screening and revised only at the documented calibration points
+reported below. Every step after the database exports (merging, filtering, deduplication, screening bookkeeping, agreement
+statistics and all counts reported in this paper) is scripted; the scripts, the protocol, the per-record screening and
+extraction decisions with their stated reasons, and the human validation sheets will be released upon publication.
+
+\subsection{Data sources and search strategy}
+\label{sec:search}
+
+We searched five sources: Scopus, Web of Science Core Collection, IEEE Xplore, the ACM Digital Library (Full-Text
+collection) and arXiv (categories cs.SE, cs.DC, cs.AI, cs.CL and cs.LG, queried through the arXiv API). arXiv was included
+as a primary source because a large share of the work on LLM-based operations appears there months before, or instead of,
+peer-reviewed publication. Google Scholar was not used as a primary source, since it offers no bulk export and its results
+are not reproducible. All searches were run on 26 November 2026 and cover January 2022 to November 2026: general-purpose
+LLMs became publicly available in late 2022, and root cause analysis before LLMs is covered by earlier surveys
+(Table~\ref{tab:surveys}).
+
+The query combines three concept blocks with AND over title, abstract and keywords (Table~\ref{tab:query}): the
+language-model technology (A), the diagnosis task (B) and the target system (C). It was translated into the syntax of each
+database (field codes, ACM's pooled Title/Abstract/Keyword field, the term limit of IEEE Xplore); the exact strings are in
+the supplementary material. An ACM search over full text was tried and rejected: it returned about 2{,}700 records, most of
+which only cite LLM work, and it would have applied a different matching scope to one source only.
+
+\begin{table}[!htbp]
+\centering
+\caption{Concept blocks of the search query, combined as A AND B AND C over title, abstract and keywords.}
+\label{tab:query}
+\small
+\begin{tabularx}{\linewidth}{l >{\raggedright\arraybackslash}X}
+\toprule
+Block & Terms \\
+\midrule
+A: LLM & ``large language model'', LLM*, ``foundation model'', GPT*, ``language model agent'', ``LLM agent'', ``multi-agent'', ``generative AI'', agentic, ``AI agent'' \\
+B: Task & ``root cause'', RCA, ``fault localization/localisation'', ``failure diagnosis'', ``fault diagnosis'', ``incident management'', ``incident diagnosis'', ``incident triage'', ``anomaly diagnosis'', ``failure analysis'', AIOps \\
+C: System & microservice*, cloud, ``distributed system'', Kubernetes, ``service system'', AIOps, ``site reliability'', SRE(s), ``online service'', ``IT operations'', ``software system'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Query validation}
+The query was validated against studies known to be relevant before the final run. The first version missed one of them
+(OpsHarness, \citealp{huang2026from}), whose abstract speaks of ``agents'' and ``SREs'' but not of LLMs or root causes. The
+second version therefore added \emph{agentic} and ``AI agent'' to block~A and \emph{SRE}, ``online service'', ``IT
+operations'' and ``software system'' to block~C; on arXiv the number of hits rose from 106 to 320. Recall was then checked on
+18 known key studies: 16 were retrieved by the database search, one (a TechRxiv preprint) through the other-sources
+channel described below, and one, the RCAEval benchmark, whose abstract does not mention language models, was by design
+reachable only through snowballing.
+
+\paragraph{Other sources}
+The Scopus preprint index (in beta at the time of the search) cannot be exported. Almost all preprints it lists are on arXiv
+and were covered by the direct arXiv search; the remaining \nOtherIdentified{} records from other repositories (SSRN,
+Research Square, TechRxiv) were screened on title. \nOtherDuplicates{} were duplicates of records already in the set and
+\nOtherExcluded{} were excluded, leaving \nOtherToFullText{} reports for full-text assessment.
+
+\subsection{Selection criteria}
+\label{sec:criteria}
+
+A study is included if it meets all three inclusion criteria and none of the exclusion criteria in
+Table~\ref{tab:criteria}. In short, a generative language model or an agent built on one must be a core part of the method,
+or the object of a benchmark or empirical study (IC1); the task must be failure diagnosis, that is root cause analysis,
+fault or failure localization, failure-type identification, technical incident triage, or end-to-end diagnosis with
+mitigation (IC2); and the target must be a cloud, microservice, distributed or online-service software system diagnosed from
+runtime operational data (IC3). Encoder-only models used only to embed or classify logs do not satisfy IC1. Surveys,
+systematic reviews and mapping studies in scope are not part of the corpus; they are compared with this review in
+Table~\ref{tab:surveys}. The criteria also fix how recurring borderline cases are decided, for instance anomaly detection
+that additionally localizes the faulty component (included), pure remediation from a given root cause (excluded, EC2), and
+network or radio-access settings tied to telecom protocols (excluded, EC3).
+
+\input{tables/criteria}
+
+\subsection{Study selection}
+\label{sec:screening}
+
+\paragraph{Merging, filtering and deduplication}
+The exports gave \nIdentified{} records (Scopus \nScopus, Web of Science \nWoS, IEEE Xplore \nIEEE, ACM \nACM, arXiv
+\nArxiv). Automatic filters removed \nAutoExcluded{} records that are ineligible by type or date: proceedings front matter
+(\nFrontMatter), editorials (\nEditorial), papers shorter than four pages (\nShort) and records outside the time window
+(\nOutOfWindow). Duplicates were removed in three passes (identical DOI, identical normalised title, then fuzzy title match
+with similarity $\geq 0.95$), keeping the peer-reviewed version when a preprint and its published version were both present;
+\nDuplicates{} duplicates were removed, leaving \nScreened{} records for title and abstract screening.
+
+\paragraph{LLM-assisted title and abstract screening}
+Titles and abstracts were screened by Claude Opus 5.5 (Anthropic), run with medium reasoning effort, against the criteria of
+Table~\ref{tab:criteria}. Each record received one of three outcomes (include; exclude, with the first exclusion criterion
+that applies; or unsure) together with a one-sentence reason that refers to the abstract, so that every decision can be
+audited. Following the usual rule for this stage, records were kept whenever in doubt: both \emph{include} and \emph{unsure}
+records went on to full-text assessment. Before the full run the criteria were calibrated twice: version~0 was reviewed by
+a second model (Gemini), which led to a narrower EC5, a restriction of triage to technical triage on runtime data and
+explicit rules for several borderline cases; version~1 was then applied to a 30-record pilot, after which IC1 was made
+explicit about which language models count, data pipelines and cloud databases were brought into scope under runtime
+conditions, and EC7 was added for conceptual papers without evaluation. The resulting version~2 was used for all records.
+Of the \nScreened{} records, \nTAInclude{} were included, \nTAUnsure{} were marked unsure and \nTAExcluded{} were excluded
+(EC1 \nECone, EC2 \nECtwo, EC3 \nECthree, EC4 \nECfour, EC5 \nECfive, EC6 \nECsix, EC7 \nECseven, secondary studies
+\nSecondary).
+
+\subsection{Validation of LLM-assisted screening}
+\label{sec:validation}
+
+The two authors checked Claude's screening on a sample of \nHumanSample{} records, 20\% of the screened set. The sample was
+drawn at random and stratified in proportion to Claude's two outcomes at this stage, \emph{keep} (include or unsure) and
+\emph{drop} (exclude), so that both outcomes are represented. Each author screened \nHumanPerReviewer{} records with the same
+criteria and recorded a decision and a reason; \nHumanOverlap{} records were screened by both, to measure agreement between
+the authors. On these shared records the percent agreement between the authors was $P_o = \humanABPo$ (Cohen's $\kappa = \humanABKappa$,
+Gwet's AC1 $= \humanABAC$); the remaining disagreements were resolved by discussion, and the agreed decision was used.
+
+The human decision was then compared with Claude's on the binary keep/drop decision that determines what reaches full-text
+reading. We report percent agreement, Cohen's $\kappa$ \citep{cohen1960coefficient} and Gwet's AC1
+\citep{gwet2008computing}; AC1 is included because $\kappa$ is known to be depressed by strongly unbalanced classes, which is
+typical of screening. Agreement was $P_o = \humanPo$, $\kappa = \humanKappa$ and AC1 $= \humanAC$
+(Table~\ref{tab:humancheck}). With the human decision as reference, Claude's recall on \emph{keep} was \claudeRecall{} and
+its precision \claudePrecision. Recall matters most at this stage, since a wrongly dropped record is lost to the review,
+whereas a wrongly kept record is still removed at full text. Only \nHCfn{} record kept by the authors was dropped by Claude;
+the \nHCfp{} records kept by Claude but dropped by the authors went on to full-text assessment.
+
+\begin{table}[!htbp]
+\centering
+\caption{LLM-assisted screening against the authors' decision on the validation sample (n = \nHumanSample).}
+\label{tab:humancheck}
+\small
+\begin{tabular}{lrr}
+\toprule
+ & Claude: keep & Claude: drop \\
+\midrule
+Authors: keep & \nHCtp & \nHCfn \\
+Authors: drop & \nHCfp & \nHCtn \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Full-text assessment and data extraction}
+\label{sec:fulltext}
+
+Full texts of the \nToFullText{} reports kept at screening and of the \nOtherToFullText{} reports from other sources were
+retrieved from arXiv, from open-access copies located through OpenAlex and Semantic Scholar, and otherwise through the
+authors' university library; \nNotRetrieved{} reports could not be obtained. Eligibility was decided again on the full text,
+now without an \emph{unsure} outcome, and the data of every report were extracted with the form summarised in
+Section~\ref{sec:extraction}. A report that describes the same study as another report (typically a preprint and its later
+peer-reviewed version, or a demonstration paper and the full paper) was excluded as a duplicate, keeping the peer-reviewed
+or more complete version.
+
+\paragraph{Dual extraction}
+Eligibility decisions and extraction were produced twice, independently. Claude (the same model as for screening) read a condensed version of each full text
+(abstract, introduction, method, evaluation and limitations sections) and filled in the form. A second model, Gemini 4 Neon
+(Google, run in the Antigravity environment with high and medium reasoning settings), read the complete PDF of every report and filled in the same form; it worked
+in a separate folder that contained only the PDFs, the criteria and the form, so it had no access to Claude's decisions. In
+addition to the form fields it had to cite the section or table of the paper that supports each eligibility decision.
+Over all \nDualCompared{} assessed reports, the include/exclude decisions of the two extractors had a percent agreement of
+$P_o = \dualPo$ ($\kappa = \dualKappa$, AC1 $= \dualAC$); on the studies both included, they agreed on the task category in \dualTask\%,
+the architectural paradigm in \dualParadigm\%, production evaluation in \dualProduction\% and artefact availability in
+\dualArtefacts\% of cases. Disagreements on eligibility, task, paradigm, production evaluation and artefact availability
+are resolved by both authors, who check the paper, discuss the case and record the final value with its justification in
+terms of the criteria. \draftnote{\nAdjDone{} of the \nAdjTotal{} disagreements have been resolved so far; the remaining
+\nAdjOpen{}, which came in with the last part of the second extraction, will be resolved for the final version, and the counts
+in this draft may change slightly as a result.} For artefact availability, the authors were assisted by a search of the full texts for repository
+links (GitHub, Zenodo, Hugging Face, anonymous review repositories), and only repositories released by the authors of the
+study counted. As a further check, all five pairs of reports that the second extractor flagged as duplicates had also been
+identified as duplicates in our own deduplication.
+
+\paragraph{Snowballing}
+One backward and one forward iteration of snowballing \citep{wohlin2014guidelines} was run from eight seed studies chosen
+to span the paradigms and the evaluation landscape of the field: RCACopilot, RCAgent, mABC, Flow-of-Action, OpenRCA,
+RCAEval, AIOpsLab and a recent survey of AIOps with LLMs. References and citations were obtained from the Semantic Scholar
+Graph API. The \nSnowRetrieved{} records found were filtered with the same time window (\nSnowOutOfWindow{} removed) and
+matched against the records already identified (\nSnowKnown{} were already known or were seeds themselves). The remaining
+\nSnowScreened{} records were screened with the same criteria and procedure as the database records: \nSnowTAExcluded{}
+were excluded and \nSnowToFullText{} went on to full-text assessment, which added \nSnowball{} studies. That
+\nSnowKnown{} of the citation-linked records were already in our set is an indication that the database search covered the
+field well. Semantic Scholar does not index the reference list of OpenRCA and lists only part of that of RCAEval, so the
+backward step from these two seeds is incomplete; forward citations of both seeds were complete.
+
+\paragraph{Quality assessment}
+Each included study was scored on six quality criteria, with 0 (not met), 0.5 (partly met) or 1 (met): QAC1, the
+architecture is described clearly enough to be reproduced; QAC2, the telemetry modalities used are stated; QAC3, the
+evaluation uses a public benchmark or a described production dataset; QAC4, the method is compared with strong baselines;
+QAC5, limitations such as cost, latency or reasoning errors are reported; QAC6, code or data are available. The scores were
+not used to exclude studies. They characterise the strength of the evidence and are used in Sections~\ref{sec:evaluation}
+and~\ref{sec:challenges}.
+
+\paragraph{Result of the selection}
+In total, \nFTAssessed{} reports were assessed on full text and \nFTExcluded{} were excluded; the final corpus comprises
+\nIncluded{} studies. Figure~\ref{fig:prisma} shows the complete flow with the reasons for exclusion at each stage.
+
+\begin{figure}[!htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{figures/prisma}}
+\caption{PRISMA 2020 flow diagram of the study selection.}
+\label{fig:prisma}
+\end{figure}
+
+\subsection{Data extraction form and synthesis}
+\label{sec:extraction}
+
+The extraction form records, for every report: the eligibility decision and its criterion code; the target system domain
+(microservices, general cloud and online services, AI/GPU clusters, data and ML pipelines, or cloud databases); the task
+(incident triage and fault classification, root cause localization, end-to-end diagnosis with mitigation, benchmark or
+dataset, or empirical study of LLMs and agents); the architectural paradigm (a single-pass LLM using prompting, retrieval or
+fine-tuning; a fixed workflow or standard operating procedure; an autonomous tool-using agent or several agents; or a hybrid
+of an LLM with a graph, causal or statistical model); whether several agents are used; the telemetry modalities (logs,
+metrics, traces, tickets and incident reports, alerts, code and configuration); the external knowledge used (operating
+procedures, dependency or knowledge graphs, causal graphs, retrieval, memory, fine-tuning, tools); the base LLMs; the
+datasets and benchmarks; whether the evaluation used production data; the metrics; the main reported result, copied
+verbatim with its metric and dataset; whether artefacts are released; the six quality scores; and a short note for the
+synthesis. Numbers were copied from the papers and never computed or inferred.
+
+The synthesis is descriptive and narrative. The two taxonomy dimensions, task and paradigm, structure
+Section~\ref{sec:taxonomy}; the remaining fields support the analysis of telemetry and knowledge use, of evaluation
+practice and of open challenges. All counts in the paper are generated from the extraction table by script.

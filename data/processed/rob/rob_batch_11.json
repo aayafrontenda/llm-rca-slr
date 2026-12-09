@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "arxiv:2608.23084",
+  "title": "ARGUS: MCP-Grounded Root Cause Analysis for Kubernetes Incidents",
+  "txt": "data/fulltext/txt_noref/arxiv_2608.23084.txt",
+  "chars": 54276,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "private (10 fault-injection scenarios on a test Kubernetes cluster)",
+  "metrics": "root cause correctness, MCP success ratio, evidence coverage, rubric (Correctness, Evidence Backing, Actionability), interviews"
+ },
+ {
+  "record_id": "s2:a88be4cd93a0ff7ffae77d2f7db720b43e84010b",
+  "title": "FunPilot: Runtime Performance Diagnosis and Remediation for Serverless Applications with LLMs",
+  "txt": "data/fulltext/txt_noref/s2_a88be4cd93a0ff7ffae77d2f7db720b43e84010b.txt",
+  "chars": 33479,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "Knative testbed: Huawei traces (replay), IBM Code Engine traces (baseline configs), synthetic workloads with injected anomalies",
+  "metrics": "diagnosis latency, cost per diagnosis, alert active time, resource consumption (vCPU-seconds), alert resolution time"
+ },
+ {
+  "record_id": "arxiv:2610.35767",
+  "title": "Free to Look, Free to Reason: Simple LLM Harnesses Outdiagnose Hand-Crafted Root Cause Analysis Agents",
+  "txt": "data/fulltext/txt_noref/arxiv_2610.35767.txt",
+  "chars": 44122,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "RCAtlas (90 cases from AIOps 2022, AIOps 2025, ITBench-SRE, LEMMA-RCA, OpenRCA 1.0, OpenRCA 2.0, RCA-100, RCAEval RE1-3)",
+  "metrics": "PR@1 (top-5 scored), cost per case, time per case, prescribed-call ratio, pass reproducibility"
+ },
+ {
+  "record_id": "s2:ac72fa1b2180bcb67f528abfe4306de97f62e523",
+  "title": "Loom: Weaving Diagnostic Strands into Free-Text Consensus via Embedding-Space Reweighting",
+  "txt": "data/fulltext/txt_noref/s2_ac72fa1b2180bcb67f528abfe4306de97f62e523.txt",
+  "chars": 29248,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark;demo",
+  "datasets": "OpenRCA (Bank, Market-1, Market-2, Telecom); NVIDIA production datacenters (qualitative case studies)",
+  "metrics": "OpenRCA accuracy, LLM calls per incident, inference speedup"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047795445",
+  "title": "RunbookFX: Type- and Effect-Safe LLM Synthesis for Executable Incident Diagnosis and Mitigation",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047795445.txt",
+  "chars": 106800,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "RCAEval RE2, RE3; ITBench (102 SRE scenarios)",
+  "metrics": "Top-1/3 accuracy, evidence correctness, mitigation success rate, MTTR, safety violations, rollback coverage, audit completeness, wall time"
+ },
+ {
+  "record_id": "other:n10",
+  "title": "PRISM: Cost-Governed Adaptive Reasoning for Autonomous Recovery in Cloud-Native Lakehouse Pipelines",
+  "txt": "data/fulltext/txt_noref/other_n10.txt",
+  "chars": 37634,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "synthetic financial transaction pipeline (PaySim methodology, 50 million records, 47 DAGs), fault injection",
+  "metrics": "MTTR, schema drift detection precision, SLA compliance, inference cost, decision quality"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105042959071",
+  "title": "AI Cloud Sentinel: Multi-Agent Engine for Proactive Intelligent Disruption Detection and Self-Healing",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105042959071.txt",
+  "chars": 29367,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "not stated (test environment, details truncated)",
+  "metrics": "MTTD, MTTR, false-positive rate, service availability"
+ },
+ {
+  "record_id": "ieee:10.1109/SMC63593.2026.11789113",
+  "title": "MST: Aligning Graph-Structured System Representations with Large Language Models for Incident Reasoning",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_SMC63593.2026.11789113.txt",
+  "chars": 35035,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Social Network (SN, 21 services); Train Ticket (TT, 41 services) [26]",
+  "metrics": "Precision, Recall, F1 (AD); HR@1, HR@3, NDCG@3 (RCL); rubric reasoning score (LLM + expert)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045822904",
+  "title": "Leveraging LLMs for Alert Summarization and Mitigation Plan Generation",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045822904.txt",
+  "chars": 53125,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "benchmark",
+  "datasets": "MicroSS (GAIA); MSDS (OpenStack); SRE-built alert-centric dataset; 100 samples (74 test)",
+  "metrics": "ROUGE-1, ROUGE-L, cosine similarity, RCA accuracy, Task Completion Rate, remediation success, token cost"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105044195167",
+  "title": "CausalRCA: Causal Graph-Augmented Retrieval for Root Cause Analysis in Microservice Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105044195167.txt",
+  "chars": 16834,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "DeathStarBench Social Network (fault injection, five fault types)",
+  "metrics": "Top-1/3/5 accuracy, MRR, MTTD reduction, remediation precision"
+ },
+ {
+  "record_id": "s2:18223a29dc7064eb211470a6a28a50495ecd7671",
+  "title": "CUJBench: Benchmarking LLM Agents for Browser-to-Backend Failure Diagnosis",
+  "txt": "data/fulltext/txt_noref/s2_18223a29dc7064eb211470a6a28a50495ecd7671.txt",
+  "chars": 51308,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "CUJBench (87 scenarios, five fault families; OpenTelemetry Demo, Tractor Store)",
+  "metrics": "diagnostic accuracy, process-level/trajectory metrics"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105026748469",
+  "title": "AetherLog: Log-based Root Cause Analysis by Integrating Large Language Models with Knowledge Graphs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105026748469.txt",
+  "chars": 57402,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Alibaba Cloud Tianchi server fault dataset (2,671 cases); China Mobile OpenStack-based core network dataset (93 cases)",
+  "metrics": "macro precision, recall, F1, inference time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048945074",
+  "title": "A Retrieval-Augmented Log-Metric-Trace Twin for Backend Failure Diagnosis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105048945074.txt",
+  "chars": 24323,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "TrainTicket; SocialNetwork (DeathStarBench); ChaosBlade-injected, 120 cases",
+  "metrics": "FT Acc, RCL@1, RCL@3, Explanation Quality, Token Cost, Retrieval Hit@3"
+ },
+ {
+  "record_id": "arxiv:2609.23766",
+  "title": "TriFleetRCA: On-Premise LLM Root Cause Analysis for Kubernetes",
+  "txt": "data/fulltext/txt_noref/arxiv_2609.23766.txt",
+  "chars": 29566,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "own live k3d Kubernetes cluster, 4 injected faults (oom, badimage, backend-down, dns-blocked), 100 analyses",
+  "metrics": "hit rate (95% Wilson interval), grounded citation, poison-followed, median latency, prompt tokens"
+ }
+]

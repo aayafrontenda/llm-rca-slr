@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105034666082",
+  "title": "TrioXpert: An Automated Incident Management Framework for Microservice System",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034666082.txt",
+  "chars": 57990,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "D1 (simulated e-commerce microservices on a bank's cloud platform), D2; deployed at Lenovo",
+  "metrics": "not stated in digest (AD, FT, RCL performance)"
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779672",
+  "title": "Retrieval-Augmented Generation for Automated Incident Diagnosis in Cloud-Native DevOps Environments",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_GAISS66401.2026.11779672.txt",
+  "chars": 28501,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay;testbed",
+  "datasets": "2,400 incidents: 900 real (financial services company, anonymized), 800 DeathStarBench fault-injected, 700 synthetic; KB 10,247 documents",
+  "metrics": "root cause accuracy, Precision@1, Recall@3, Mean Diagnosis Time, engineer satisfaction (Likert), latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047324898",
+  "title": "Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047324898.txt",
+  "chars": 57705,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "AIOPS 2022; TrainTicket (ChaosMesh, ten fault types, 90 instances); FAMOS-Mall (Alibaba Cloud ARMS demo)",
+  "metrics": "Recall@1/3/5/10, MRR, inference time (s/query)"
+ },
+ {
+  "record_id": "s2:a7153043514bc7a035d8cebc01f2cd6425371877",
+  "title": "Cloud Microservices: An Empirical Study of MCP-Orchestrated LLM Agents for Incident Triage",
+  "txt": "data/fulltext/txt_noref/s2_a7153043514bc7a035d8cebc01f2cd6425371877.txt",
+  "chars": 29066,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "Online Boutique v0.10.4 on GKE, 3 fault scenarios (incl. negative control), 360 runs",
+  "metrics": "success rate (location + type), tokens, tool calls, CV, false positive rate"
+ },
+ {
+  "record_id": "s2:b79c9657783595300505be3078975741e1a70258",
+  "title": "Causal Graph-Enhanced Large Language Models for Automated Fault Diagnosis and Intelligent Operation and Maintenance in Distributed Computing Systems",
+  "txt": "data/fulltext/txt_noref/s2_b79c9657783595300505be3078975741e1a70258.txt",
+  "chars": 73773,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "own digital twin of e-commerce promotional pricing distributed system on AWS EC2 (Gremlin fault injection, 8 fault scenarios, CloudWatch metrics)",
+  "metrics": "fault matching rate"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046390618",
+  "title": "Evidence-Verified LLM Agents for Safe Backend Incident Remediation",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105046390618.txt",
+  "chars": 23781,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "Kubernetes microservice fault scenarios (synthetic fault injection, six fault categories)",
+  "metrics": "wrong fix rate, root cause accuracy, MTTR, token cost"
+ },
+ {
+  "record_id": "arxiv:2607.04623",
+  "title": "Can LLMs Really Recover Microservice Failures? A Recovery-Aware Evaluation of Diagnosis-to-Action Reasoning",
+  "txt": "data/fulltext/txt_noref/arxiv_2607.04623.txt",
+  "chars": 56617,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "R2Act (302 quality-audited Kubernetes incidents from Online Boutique)",
+  "metrics": "root-cause service accuracy, fault type accuracy, recovery validity, live-replay recovery"
+ },
+ {
+  "record_id": "other:n15",
+  "title": "HermesLog: A Bridging Model Coordinated CoT Reasoning between LLMs and SLMs Collaborative Fault Diagnosis with Edge Autonomy",
+  "txt": "data/fulltext/txt_noref/other_n15.txt",
+  "chars": 75169,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "Dataset 1 (Alibaba Cloud production servers, Tianchi); Dataset 2 (China Telecom OpenStack-based system, LogKG)",
+  "metrics": "Micro F1, Macro F1, Weighted F1, Runtime"
+ },
+ {
+  "record_id": "s2:f486ba4fbb277fba777eff8f30d1223f8bd3dbc5",
+  "title": "Plumbline: When the Loss Lies, Validating LLM Training Correctly",
+  "txt": "data/fulltext/txt_noref/s2_f486ba4fbb277fba777eff8f30d1223f8bd3dbc5.txt",
+  "chars": 44138,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed",
+  "datasets": "GSM8K; Tülu 3; Dolci-Think-SFT; LongReward-10k; Amazon production onboarding (3 frameworks, 5 MoE models, 13 combinations)",
+  "metrics": "problems found (total, silent, upstream fixed/reported), diagnoses reaching code line, relative error vs noise floor"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105050211530",
+  "title": "A Knowledge-Enhanced Iterative Reasoning Framework for Accurate and Traceable Fault Diagnosis in Distributed Service Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105050211530.txt",
+  "chars": 53261,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "private Redis-based distributed service testbed (8 injected fault types, 68 test cases)",
+  "metrics": "Accuracy, Macro-F1, Balanced Accuracy"
+ },
+ {
+  "record_id": "s2:680d72fce5a6a7bb45206cf3105c7ef329fb64ef",
+  "title": "LogLAA: an adaptive integrated log anomaly analysis framework",
+  "txt": "data/fulltext/txt_noref/s2_680d72fce5a6a7bb45206cf3105c7ef329fb64ef.txt",
+  "chars": 55763,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Loghub2k; HDFS; Hadoop; BGL (LogHub)",
+  "metrics": "parsing accuracy; Precision, Recall, F1 (detection); weighted matching score (anomaly analysis)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055108964",
+  "title": "GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055108964.txt",
+  "chars": 67648,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "OnlineBoutique (90 injected faults), TrainTicket (90 injected faults) [43]",
+  "metrics": "AC@1 (ranking), SURE-Score, human SRE evaluation, efficiency/cost"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034475678",
+  "title": "Hierarchical Expert Multi-Agent Framework for Causal Root Cause Localization in Cloud-Native Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034475678.txt",
+  "chars": 15034,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "private: 12,000 fault injection scenarios on 156-service e-commerce, 89-service streaming, 234-service financial systems",
+  "metrics": "top-1 accuracy, mean time to detection, others in table unnamed"
+ },
+ {
+  "record_id": "arxiv:2601.07342",
+  "title": "From Structured Graphs to Unstructured Evidence: Agentic Root Cause Analysis on Digital Twins",
+  "txt": "data/fulltext/txt_noref/arxiv_2601.07342.txt",
+  "chars": 28954,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "demo",
+  "datasets": "nine synthetic digital-twin scenarios (own benchmark, 360 runs)",
+  "metrics": "root cause accuracy, evidence exact match, cause-type accuracy, full diagnostic accuracy, hallucination rate, protocol compliance, tool misuse, tokens"
+ }
+]

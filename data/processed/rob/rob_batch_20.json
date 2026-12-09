@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105051907882",
+  "title": "FoundRoot: Towards Foundation Model for Root Cause Analysis via Structured Deep Thinking",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105051907882.txt",
+  "chars": 65215,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "Train: six open datasets (bank service system, Oracle database, microservice apps). Eval: A, B (AIOps Challenge financial servers), C (SocialNetwork), D (MicroSS/GAIA)",
+  "metrics": "Top-1 accuracy, Top-3 accuracy, MRR"
+ },
+ {
+  "record_id": "ieee:10.1109/IDAP71869.2026.11728045",
+  "title": "LineageRank and PipeRCA-Bench: Root-Cause Ranking in Data Pipelines under Partial Observability",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_IDAP71869.2026.11728045.txt",
+  "chars": 46172,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "PipeRCA-Bench (720 incidents, 8 pipeline families, 5 topologies, 6 fault types, 3 observability levels)",
+  "metrics": "Top-1, Top-3 accuracy, assets checked, bootstrap CIs"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105040198084",
+  "title": "An Agentic AI System for Context-Grounded and Deterministic Failure Triage in Data Pipelines",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105040198084.txt",
+  "chars": 55788,
+  "task": "TRIAGE",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "private: 100 fault-injected AWS Glue ETL job failures (OCI -> Glue -> Snowflake), human-labeled, offline replay",
+  "metrics": "top-1 action accuracy, top-3 hit rate, anchor precision, alert-to-notification latency, unsafe/unsupported recommendation counts"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035151282",
+  "title": "HeteroAgent: A Confidence-Driven Heterogeneous Multi-Agent Framework for Complexity-Aware Task Coordination",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035151282.txt",
+  "chars": 22120,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "Private (KylinOS operational dataset, 90 days, 4,560 tasks)",
+  "metrics": "Task accuracy, average execution time, API call count (cost), resource utilization"
+ },
+ {
+  "record_id": "s2:572ae3f6f235357cf1f2665f6321c5a745d4ae83",
+  "title": "The Vision of Autonomic Computing: Can LLMs Make It a Reality?",
+  "txt": "data/fulltext/txt_noref/s2_572ae3f6f235357cf1f2665f6321c5a745d4ae83.txt",
+  "chars": 54133,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own online live benchmark on Sock Shop (Kubernetes, Chaos Mesh fault injection)",
+  "metrics": "task success per autonomy level (L1-L5), number of steps (LLM calls), communication rounds"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034693221",
+  "title": "LogPilot: Intent-aware and Scalable Alert Diagnosis for Large-scale Online Service Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034693221.txt",
+  "chars": 63759,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (202 alerts from four online services, Volcano Engine Cloud, June 15-July 15 2025)",
+  "metrics": "METEOR, ROUGE, semantic similarity, human usefulness, exact match, top-3 accuracy, diagnosis time, cost per alert"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055320806",
+  "title": "From DevOps to XOps: an agent-driven reference architecture for autonomous enterprise operations",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055320806.txt",
+  "chars": 93608,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "synthetic payment-gateway telemetry (50 scenarios, 250 live executions); NASA C-MAPSS FD001 (out-of-scope predictive-maintenance case)",
+  "metrics": "fault classification accuracy, plan-level action consistency, policy-gate rejection rate, simulated MTTR, reasoning latency"
+ },
+ {
+  "record_id": "s2:e9e2b23435ae6200963dd7f7382ab660012eb333",
+  "title": "KAT: Knowledge-Context Augmentation for Evolving LLM-Based Telecom Troubleshooting",
+  "txt": "data/fulltext/txt_noref/s2_e9e2b23435ae6200963dd7f7382ab660012eb333.txt",
+  "chars": 51296,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (54,537 labeled troubleshooting cases; 3,612 real-world user-reported errors, China Telecom TBSS)",
+  "metrics": "Jaccard, BLEU, EM, ROUGE-L, BERT-Precision, BERT-Recall, BERT-F1; user satisfaction; error duration"
+ },
+ {
+  "record_id": "s2:c3bc547fc48ab9557457be003feea036adec1b4b",
+  "title": "D-Bot: Database Diagnosis System using Large Language Models",
+  "txt": "data/fulltext/txt_noref/s2_c3bc547fc48ab9557457be003feea036adec1b4b.txt",
+  "chars": 69887,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "micro benchmark: 539 anomalies of six typical applications (PostgreSQL 12.5)",
+  "metrics": "Result Accuracy (Acc), Human Evaluated Accuracy (HEval)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047318126",
+  "title": "Intelligent Triage: Interpretable Incident Triage Workflow using LLM Extracted Triage Reasoning",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047318126.txt",
+  "chars": 56748,
+  "task": "TRIAGE",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "prod-replay",
+  "datasets": "private (one-year incidents from two Microsoft Azure production service systems, about 70 teams; latest 25% as test)",
+  "metrics": "ACC@1, ACC@3, Time to Mitigation (TTM)"
+ },
+ {
+  "record_id": "s2:4ff3337fd7d19bf3b8205270cb1b3a6bd3c3b986",
+  "title": "M3RCA: Memory-Guided Three-Stage Diagnosis for Root Cause Analysis in Microservice Systems",
+  "txt": "data/fulltext/txt_noref/s2_4ff3337fd7d19bf3b8205270cb1b3a6bd3c3b986.txt",
+  "chars": 22011,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "benchmark",
+  "datasets": "RCAEval",
+  "metrics": "AC@1, AC@3, shortlist quality"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105025885742",
+  "title": "ARM: Autonomous Remediation and Management With LLM Agents for Intent-Driven Control",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105025885742.txt",
+  "chars": 46028,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own 7-node Kubernetes cloud-edge testbed, synthetic IoT workloads, emulated CPU/memory stress and pod disruption",
+  "metrics": "fault identification accuracy, remediation success rate, latency recovery, decision rounds, wall-clock time, tool utilization"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105003863980",
+  "title": "ScalaLog: Scalable Log-Based Failure Diagnosis Using LLM",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105003863980.txt",
+  "chars": 18028,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "Apache IoTDB (public); Alluxio (self-collected)",
+  "metrics": "precision, recall, F1"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047312964",
+  "title": "Scaling Mobile Chaos Testing with AI-Driven Test Execution",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047312964.txt",
+  "chars": 57489,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed",
+  "datasets": "private (Uber Rider, Driver, Eats apps; over 180,000 chaos tests across 47 flows with uHavoc fault injection)",
+  "metrics": "precision@5 of backend-service attribution, test reliability, debugging time"
+ }
+]

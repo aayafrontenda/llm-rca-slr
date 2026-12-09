@@ -1,0 +1,167 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105044996144",
+  "title": "ProfRCA: LLM-Enabled Fine-Grained Root Cause Analysis with Continuous Profiling Data",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105044996144.txt",
+  "chars": 55164,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "OnlineBoutique (5 services) with strace system-call delay injection; Parca profiles",
+  "metrics": "accuracy, precision, recall, F1 (detection); RCA accuracy"
+ },
+ {
+  "record_id": "s2:61fcb0f0d21625bfa50c9a6bfe2cf3fcd2783bde",
+  "title": "OperAID: Benchmarking LLM Agents for Autonomous Kubernetes Fault Remediation",
+  "txt": "data/fulltext/txt_noref/s2_61fcb0f0d21625bfa50c9a6bfe2cf3fcd2783bde.txt",
+  "chars": 31592,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "OperAID testbed: Open5GS 5G Core on Kubernetes (KinD), three injected fault scenarios, 900 experiments",
+  "metrics": "execution-verified success rate, tool dependency (pp drop)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051072087",
+  "title": "STAR: A Stage-Attributed Triage and Repair Framework for RCA Agents in Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105051072087.txt",
+  "chars": 52764,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "not stated (one public large-scale benchmark, one real-world production dataset)",
+  "metrics": "Acc@1/3/5 (root cause localization); MiPr, MaPr, MiRe, MaRe, MiF1, MaF1 (fault type); decisive-stage accuracy (LLM-as-a-Judge); replay rounds"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045762814",
+  "title": "Hyperbolic Spatio-Temporal Graph Learning with Agent Reasoning for Root Cause Localization in Cloud-Edge Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045762814.txt",
+  "chars": 67248,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "public cloud-edge microservice benchmark by Zhu et al. (three datasets)",
+  "metrics": "ACC@1 (other metrics not stated)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045053959",
+  "title": "Praxis: Integrating Program Analysis with Observability for Root-Cause Analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045053959.txt",
+  "chars": 73518,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "Code-Cloud-RCA Benchmark (30 scenarios, integrated into ITBench, injected into live Kubernetes)",
+  "metrics": "Root-cause reasoning (RCR) Pass@1, root-cause identification (RCI) Pass@1, tokens per successful diagnosis"
+ },
+ {
+  "record_id": "ieee:10.1109/IEEEIEMCON202670252.2026.11794656",
+  "title": "Scalability Guardrails for Multi-Agent AI Diagnostics in High-Throughput Kafka & Microservice Architectures",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_IEEEIEMCON202670252.2026.11794656.txt",
+  "chars": 28456,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "Custom Kubernetes testbed (12 microservices, 3 Kafka brokers, 1,680 fault/no-fault runs)",
+  "metrics": "Macro-F1, Top-1 RCA accuracy, false-alarm rate, mean diagnosis latency, agent messages per incident, resource overhead, stable recovery rate, median recovery time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105022700364",
+  "title": "Agent-Based Intelligent Operations and Maintenance for Artificial Intelligence Data Centers",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105022700364.txt",
+  "chars": 27123,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "benchmark of 80 injected faults, eight fault types (e.g. NCCL version conflicts, GPU preemption), AIDC cluster; 72 h switch/GPU server logs",
+  "metrics": "Location Accuracy (LA), Type Accuracy (TA); parser Precision, Recall, Exact Match Ratio, latency"
+ },
+ {
+  "record_id": "s2:b0faf1c0ab5f5bab31b64512f282345b47945377",
+  "title": "Think Locally, Explain Globally: Graph-Guided LLM Investigations via Local Reasoning and Belief Propagation",
+  "txt": "data/fulltext/txt_noref/s2_b0faf1c0ab5f5bab31b64512f282345b47945377.txt",
+  "chars": 84518,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "ITBench SRE scenarios",
+  "metrics": "Pass@k, Majority@k F1, recall"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85199055027",
+  "title": "Automated Root Causing of Cloud Incidents using In-Context Learning with GPT-4",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85199055027.txt",
+  "chars": 62813,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (101,308 CompanyX/Microsoft production incidents)",
+  "metrics": "ROUGE-L, ROUGE-1, METEOR, GLEU, BERTScore, NUBIA; human evaluation (correctness, readability)"
+ },
+ {
+  "record_id": "s2:7296fb174ef32b89e065d263e773ded2b10e7c10",
+  "title": "Automated Processing of SAP Solution Manager Error Notifications Using Large Language Models: A RAG-Based Platform",
+  "txt": "data/fulltext/txt_noref/s2_7296fb174ef32b89e065d263e773ded2b10e7c10.txt",
+  "chars": 50890,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (n=217 real SAP Solution Manager notifications)",
+  "metrics": "triage time, MTTR, expert score (1-5), hallucination rate, Hit Rate@3, MRR"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85201477009",
+  "title": "LLexus: an AI agent system for incident management",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85201477009.txt",
+  "chars": 63278,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "demo",
+  "datasets": "public Azure Service Fabric TSGs; private (internal Microsoft service TSG)",
+  "metrics": "case studies; LLM cost analysis"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033156000",
+  "title": "Cross-Modal Causal Fusion and Bidirectional Reasoning for Microservice Root-Cause Analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105033156000.txt",
+  "chars": 18598,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "not stated (competition-grade RCA tasks)",
+  "metrics": "component accuracy, reason accuracy, reasoning efficiency, explainability scores"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048337366",
+  "title": "A GraphRAG-Based Method for Constructing and Diagnosing Cloud Platform Component State Graphs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105048337366.txt",
+  "chars": 26551,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "demo",
+  "datasets": "single typical business-link case on a power cloud platform (State Grid)",
+  "metrics": "not stated (qualitative comparison)"
+ },
+ {
+  "record_id": "s2:921accbc1f2f2ead14070f54e808d0319080a894",
+  "title": "Semantic Condensation of High-Cardinality Time Series for LLM-Driven Observability",
+  "txt": "data/fulltext/txt_noref/s2_921accbc1f2f2ead14070f54e808d0319080a894.txt",
+  "chars": 24578,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "synthetic time-series corpora with injected anomalies; real telemetry from cloud-native production environment (47 services); 180 troubleshooting tasks",
+  "metrics": "processing time, token footprint, LLM reasoning accuracy, contradiction rate, TSID coverage"
+ },
+ {
+  "record_id": "s2:343efdc6db10d7e74125182f1b62348350e2a553",
+  "title": "Context Is a Pipeline, Not a Window: Information Attrition in LLM Agent Harnesses",
+  "txt": "data/fulltext/txt_noref/s2_343efdc6db10d7e74125182f1b62348350e2a553.txt",
+  "chars": 24344,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "prod-replay;testbed",
+  "datasets": "Private Linux kernel traces (720-run 2-app eval; 145-run coding-agent resource-limit traces; 1 production 21-container CPU-limit trace); 7 agent frameworks",
+  "metrics": "Diagnosis accuracy (strict commitment), delivery rate (cut/broken payloads, field survival %), tool calls, computations, yield, input tokens"
+ }
+]

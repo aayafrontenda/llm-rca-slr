@@ -1,0 +1,4 @@
+{"record_id": "s2:9392d02477fc5fc49104ef9c3a013dac0aa88488", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "arXiv version of StepFly (Proc. ACM Softw. Eng., in the database set); published version kept. Other: acm:10.1145/3808143"}
+{"record_id": "s2:60027e9f955f6f84f681d0e30cd449af03195cf9", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "arXiv version of RCACopilot (EuroSys 2024, in the database set); published version kept. Other: scopus:2-s2.0-85191980033"}
+{"record_id": "s2:a36cb33a369506b95372e31c6b3f9c3d42bf9791", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "arXiv version of OpsAgent (ASE 2026, in the database set); published version kept. Other: scopus:2-s2.0-105055175555"}
+{"record_id": "s2:fe0eb5669643f571708bb840da8e7336d2d3af48", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "arXiv version of TAMO (IEEE TSC, in the database set); published version kept. Other: scopus:2-s2.0-105021064251"}

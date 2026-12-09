@@ -1,0 +1,78 @@
+%% Expert Systems with Applications (Elsevier) -- systematic review
+%% Template: elsarticle, single column review mode, author-year citations (elsarticle-harv).
+\documentclass[review,authoryear,12pt]{elsarticle}
+% \documentclass[final,3p,times,authoryear]{elsarticle}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.misc,calc,fit}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\newcommand{\bigtablefont}{\scriptsize\setlength{\tabcolsep}{3pt}}
+% \newcommand{\bigtablefont}{\small}
+
+% Writing aids for the draft. Remove \writeme blocks before submission.
+\newcommand{\writeme}[1]{\par\noindent\fcolorbox{blue!50}{blue!4}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small\textbf{To write:} #1}}\par\medskip}
+\newcommand{\confirm}[1]{\textcolor{red}{[\textbf{Authors to confirm:} #1]}}
+\usepackage{etoolbox}
+\AtBeginEnvironment{table}{\linespread{1}\selectfont}
+\AtBeginEnvironment{figure}{\linespread{1}\selectfont}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{4}
+\setcounter{totalnumber}{6}
+\input{numbers}
+
+\journal{Expert Systems with Applications}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Large Language Models for Root Cause Analysis and Failure Diagnosis in Cloud and Microservice Systems: A Systematic Review}
+
+\author[nu]{Aldiyar Aspandiyar\corref{cor1}}
+% \ead{...}  % TODO: corresponding author's university e-mail
+\author[nu]{Bekarys Serikov}
+\cortext[cor1]{Corresponding author.}
+\address[nu]{Department of Computer Science, School of Engineering and Digital Sciences, Nazarbayev University, Astana, Kazakhstan}
+
+\begin{abstract}
+\input{sections/00_abstract}
+\end{abstract}
+
+\begin{keyword}
+Root cause analysis \sep Failure diagnosis \sep Large language models \sep LLM agents \sep AIOps \sep Microservices \sep Cloud computing \sep Systematic literature review
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/01_introduction}
+\input{sections/02_methodology}
+\input{sections/03_background}
+\input{sections/04_taxonomy}
+\input{sections/05_telemetry}
+\input{sections/06_evaluation}
+\input{sections/07_synthesis}
+\input{sections/08_challenges}
+\input{sections/09_conclusion}
+
+\input{sections/declaration}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs,refs_method}
+
+\appendix
+\input{sections/appendix_a}
+
+\end{document}

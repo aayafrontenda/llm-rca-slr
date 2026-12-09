@@ -1,0 +1,217 @@
+[
+ {
+  "record_id": "s2:829d1b23a7e057df4122910086b7417aa1d55a4a",
+  "txt": "data/fulltext/txt/s2_829d1b23a7e057df4122910086b7417aa1d55a4a.txt",
+  "chars": 81010,
+  "title": "R-Log: Incentivizing Log Analysis Capability in LLMs via Reasoning-based Reinforcement Learning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "TRIAGE",
+    "gemini": "E2E",
+    "claude_notes": "Borderline IC2: five log-analysis subtasks incl. parsing and anomaly detection; in-scope part is error-type interpretation/root-cause of single log lines. Digest does not list the three IRS tasks explicitly. Mentions deployment.",
+    "gemini_notes": "Cold-starts Qwen2.5-7B on 13 O&M reasoning templates then applies GRPO RL; R-Log-fast swaps answer/think order for 5x speedup; deployed at Huawei (100k+ queries) with private API tool-calling."
+   },
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Borderline IC2: five log-analysis subtasks incl. parsing and anomaly detection; in-scope part is error-type interpretation/root-cause of single log lines. Digest does not list the three IRS tasks explicitly. Mentions deployment.",
+    "gemini_notes": "Cold-starts Qwen2.5-7B on 13 O&M reasoning templates then applies GRPO RL; R-Log-fast swaps answer/think order for 5x speedup; deployed at Huawei (100k+ queries) with private API tool-calling."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:ef7593ccd13b94cbc3b330230bd0d052295e46c1",
+  "txt": "data/fulltext/txt/s2_ef7593ccd13b94cbc3b330230bd0d052295e46c1.txt",
+  "chars": 81215,
+  "title": "LogInstruct: Knowledge-Driven Instruction Synthesis for Enhancing LLM-Based Log Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Instruction-data synthesis for general log analysis; logs come from vendor documentation, not runtime incidents. Digest cuts off before the three application tasks; one may be fault diagnosis.",
+    "gemini_notes": "Synthesizes 88K instructions via knowledge trees and Bloom's Taxonomy from Huawei/H3C docs. Easy instructions are foundational; generalizes to unseen Security devices and evolved logs. Caveat: network device logs only. | Sec. III & IV-C: Qwen2.5 LLMs fine-tuned on 88K knowledge-driven instructions perform RCA, failure prediction, and solution recommendation on Huawei/H3C network logs (Tables III\u2013IV)."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045857640",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045857640.txt",
+  "chars": 79967,
+  "title": "Leveraging Low-Parameter LLMs for Self-Healing in Kubernetes-Based Container Orchestration",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "Prompt chaining: K8sGPT RCA LLM then AutoGen remediation agent with iterative refinement on cluster feedback. Small fault set (resource/scheduling only); in-context learning gave limited benefit.",
+    "gemini_notes": "Prompt chaining (+8.10% OA) and iterative refinement boost Mistral-7B self-healing, while RAG/few-shot YAML examples hurt pass@1; evaluated on 15 pod-level Minikube faults without large-LLM or external baselines."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:e9e2b23435ae6200963dd7f7382ab660012eb333",
+  "txt": "data/fulltext/txt/s2_e9e2b23435ae6200963dd7f7382ab660012eb333.txt",
+  "chars": 58744,
+  "title": "KAT: Knowledge-Context Augmentation for Evolving LLM-Based Telecom Troubleshooting",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NONAGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "KAT: telecom business support system (IT software, not RAN) error messages -> root cause + solution via troubleshooting KG + SFT + continual learning. Borderline: input is user-reported error text, output is resolution text.",
+    "gemini_notes": "Combines Neo4j troubleshooting KG, subsystem interaction graph, BiLSTM-CRF, and LoRA Qwen-7B-Chat with DBSCAN-based continual learning; no RAG-LLM baseline or latency/failure analysis; proprietary China Telecom dataset."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:18223a29dc7064eb211470a6a28a50495ecd7671",
+  "txt": "data/fulltext/txt/s2_18223a29dc7064eb211470a6a28a50495ecd7671.txt",
+  "chars": 57277,
+  "title": "CUJBench: Benchmarking LLM Agents for Browser-to-Backend Failure Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Adds browser evidence (screenshots, HAR, console) beyond L/M/T. Bottleneck is cross-modal synthesis. Release of benchmark not stated in digest; digest truncated before results/limitations.",
+    "gemini_notes": "Browser-only agents (33.0% A@1) beat full-toolset (20.7%) due to runaway exploration; cross-modal synthesis is the main bottleneck. Adds browser screenshots, HAR, DOM, and console signals."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105044940626",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105044940626.txt",
+  "chars": 35053,
+  "title": "LLMaaD: LLM-Based Multi-Agent Framework for Interpretable Log Anomaly Detection",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Binary log anomaly detection (F1) with LLM-generated textual explanations; no component localization or root cause evaluation. Results table missing from digest.",
+    "gemini_notes": "Hybrid multi-agent pipeline combining statistical/Markov detectors with GPT-4o-mini; only 10k sampled logs per dataset, no LLM baselines in Table I, and explanation quality shown via single case study. | Sec. III-C\u2013D, Table I, and Fig. 4: GPT-4o-mini scores log semantics and generates root-cause/mitigation diagnoses on BGL and HDFS logs (F1 0.8878 and 0.8696)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:f240457796eb761ca6c49dcbe6ae6a3ccea0ee73",
+  "txt": "data/fulltext/txt/s2_f240457796eb761ca6c49dcbe6ae6a3ccea0ee73.txt",
+  "chars": 34066,
+  "title": "LLM-Driven Root Cause Analysis for Distributed System Incidents: A Reproducible Framework",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "Hypothesis generation + tool-call verification. Failure modes: premature convergence, stale telemetry; Top-1 drops about 22% with concurrent faults. Absolute accuracy table missing from digest; 'open benchmark' claimed, no link.",
+    "gemini_notes": "Premature convergence, stale telemetry, and ~22% Top-1 drop on multi-faults. Quality caveats: missing baseline table, garbled Fig. 2 labels, duplicate Table 4 numbering, no artefact URL."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:0b3e7f624e1ec7e0591a540399ff639780dc2bc8",
+  "txt": "data/fulltext/txt/s2_0b3e7f624e1ec7e0591a540399ff639780dc2bc8.txt",
+  "chars": 110962,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "acm:10.1145/3842744",
+  "txt": "data/fulltext/txt/acm_10.1145_3842744.txt",
+  "chars": 109232,
+  "title": "ChatRCA: A Root Cause Analysis Method via LLMs-based Multi-Agent with Human-in-the-Loop",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85205535946",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85205535946.txt",
+  "chars": 81261,
+  "title": "Face It Yourselves: An LLM-Based Two-Stage Strategy to Localize Configuration Errors via Logs",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2606.04799",
+  "txt": "data/fulltext/txt/arxiv_2606.04799.txt",
+  "chars": 80657,
+  "title": "UModel: An Agent-Ready Observability Data Modeling Method at Scale",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034648286",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034648286.txt",
+  "chars": 70860,
+  "title": "AlertGuardian: Intelligent Alert Life-Cycle Management for Large-scale Cloud Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047318126",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047318126.txt",
+  "chars": 70186,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105050211530",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105050211530.txt",
+  "chars": 61890,
+  "title": "A Knowledge-Enhanced Iterative Reasoning Framework for Accurate and Traceable Fault Diagnosis in Distributed Service Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:6faed8491c6d494f92755c03858c0f5357609387",
+  "txt": "data/fulltext/txt/s2_6faed8491c6d494f92755c03858c0f5357609387.txt",
+  "chars": 60962,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/SMC63593.2026.11789113",
+  "txt": "data/fulltext/txt/ieee_10.1109_SMC63593.2026.11789113.txt",
+  "chars": 41748,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055208948",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055208948.txt",
+  "chars": 40998,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045841999",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045841999.txt",
+  "chars": 31379,
+  "title": "Freezing the Crime Scene: A State Snapshot Paradigm for Reproducible Agentic SRE Evaluation",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041760101",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105041760101.txt",
+  "chars": 31177,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

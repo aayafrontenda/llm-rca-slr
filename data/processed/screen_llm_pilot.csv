@@ -1,0 +1,31 @@
+record_id,decision,code,reason
+scopus:2-s2.0-105050646957,EXCLUDE,EC2,Study of semantic log parsing for anomaly detection; no root cause diagnosis.
+scopus:2-s2.0-85217621176,INCLUDE,IC,Multi-agent LLM framework for RCA in microservices (AIOps challenge + Train-Ticket).
+ieee:10.1109/AIBThings71029.2026.11771213,UNSURE,,LLM+RAG infers why IaC drift occurred (RCA) in cloud; drift is configuration divergence rather than a failure.
+scopus:2-s2.0-105010564038,INCLUDE,IC,Fine-tuned LLM reasons over cloud platform logs to produce root cause paths; fault location accuracy reported.
+arxiv:2501.06706,INCLUDE,IC,Benchmark framework evaluating LLM agents on fault localization and RCA in microservice clouds.
+arxiv:2510.02334,EXCLUDE,EC5,Attributes undesirable LLM outputs to training data; general LLM failure analysis.
+ieee:10.1109/CE2CT68422.2026.11756015,EXCLUDE,EC3,LLM multi-agent systems for 6G communication networks.
+scopus:2-s2.0-105035834757,INCLUDE,IC,Fine-tuned LLM over OpenTelemetry metrics/logs/traces for RCA and remediation in cloud-native microservices.
+ieee:10.1109/GAISS66401.2026.11779578,UNSURE,,Operations framework for enterprise AI platforms with an LLM reasoning stage over telemetry; diagnosis evaluation unclear.
+scopus:2-s2.0-105046358961,EXCLUDE,EC1,Graph attention network for microservice RCA; LLMs only appear as baselines.
+scopus:2-s2.0-85194052979,UNSURE,,Multi-modal causal RCA in microservices using a log-tailored language model; unclear whether it is an LLM.
+ieee:10.1109/ICCSTE71669.2026.11778481,EXCLUDE,EC3,Optical network unit hardware faults from indicator-light images.
+scopus:2-s2.0-105052317529,EXCLUDE,EC2,Mobile GUI task automation agents; not failure diagnosis of a software service.
+scopus:2-s2.0-105055320806,UNSURE,,Agent-driven operations architecture; case study reports LLM fault classification for a payment gateway under synthetic conditions.
+scopus:2-s2.0-105053006229,EXCLUDE,EC3,Fault diagnosis KBQA for counter-UAV weapon systems.
+scopus:2-s2.0-105038594367,EXCLUDE,EC2,LLM-based log parsing only.
+scopus:2-s2.0-105055184940,INCLUDE,IC,Hypothesis-centred LLM RCA agent for microservice incidents; evaluated on OpenRCA and industrial data.
+scopus:2-s2.0-85212414340,INCLUDE,IC,LLM + small classifier for one-shot RCA in cloud-native systems.
+scopus:2-s2.0-105036960581,EXCLUDE,EC2,Performance optimization of LLM agent workloads on Kubernetes; not a diagnosis method.
+scopus:2-s2.0-105043514583,INCLUDE,IC,Multi-agent LLM root cause localization over trace graphs in microservices.
+arxiv:2308.05481,UNSURE,,LLM diagnoses root causes of anomalies in cloud database instances; database diagnosis is a grey zone.
+arxiv:2601.09258,EXCLUDE,EC1,Latency monitoring for LLM inference serving; the method itself does not use an LLM.
+arxiv:2602.06751,EXCLUDE,EC4,LLM vulnerability detection in source code.
+arxiv:2606.04823,EXCLUDE,EC2,LLM reasoning protocol for mechanism design.
+scopus:2-s2.0-105011820511,EXCLUDE,EC4,Repair of Alloy specifications.
+ieee:10.35833/MPCE.2025.000794,EXCLUDE,EC3,LLMs for power-system edge data.
+scopus:2-s2.0-105055208948,UNSURE,,LLM diagnoses and remediates enterprise data-pipeline incidents with verification; data pipelines are a grey zone.
+arxiv:2607.03734,EXCLUDE,EC3,Automotive hardware-in-the-loop validation.
+scopus:2-s2.0-85195268012,INCLUDE,IC,GPT-3 monitors in a cloud system produce alerts with potential root causes (detection + explanation rule).
+arxiv:2608.01955,UNSURE,,Reference architecture for self-healing data/AI pipelines with AI-assisted diagnosis; no evaluation mentioned.

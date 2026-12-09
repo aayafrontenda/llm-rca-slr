@@ -1,0 +1,35 @@
+{
+  "filled_in_to_adjudicate": {
+    "round 1 (A+B)": 64,
+    "second reader": 25,
+    "quick pass": 107,
+    "discussion": 16,
+    "superseded": 4,
+    "rule": 13
+  },
+  "still_open": [],
+  "second_reader": {
+    "rows": 34,
+    "quote_found": 34,
+    "with_definite_proposal": 30,
+    "proposal_confirmed": 30,
+    "decided_by_reader_no_proposal": 4
+  },
+  "eval_setting_sources": {
+    "model": 293,
+    "A quick pass": 12,
+    "deployed audit": 7,
+    "A+B quick pass": 7,
+    "B second reader": 4,
+    "B quick pass": 9,
+    "A second reader": 4,
+    "A+B discussion": 1,
+    "A decision": 1
+  },
+  "deployed_audit": {
+    "checked": 55,
+    "kept": 47,
+    "downgraded": 8,
+    "conflicts_with_authors": []
+  }
+}

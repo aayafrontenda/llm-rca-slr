@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "s2:955e2dcb0ba44ab68c27edafb8888e35ba1e8fd1",
+  "txt": "data/fulltext/txt/s2_955e2dcb0ba44ab68c27edafb8888e35ba1e8fd1.txt",
+  "chars": 121814,
+  "title": "Detect, Explain, Interpret: An End-to-End Benchmark for Time Series Anomaly Detection, Explainability and Interpretability",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "yes",
+    "gemini": "no",
+    "claude_notes": "Borderline: TSAD benchmark; LLM part asks frozen LLMs to identify affected dimension/component and classify anomaly type. LLM numeric results missing from digest. Data from real Scality systems, anomalies curated.",
+    "gemini_notes": "Zero-shot LLMs struggle on 171-dim metrics; images beat Catch22/descriptions slightly. Oracle detection/explanation hints improve time (+14.4%) and type (+4.7%) but scores stay low. Single-system, single-fault-type per series."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2608.21310",
+  "txt": "data/fulltext/txt/arxiv_2608.21310.txt",
+  "chars": 90147,
+  "title": "Beyond Fault Localization: A Trajectory-Level Study of LLM Agents for Microservice Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NA",
+    "gemini": "AGENT",
+    "claude_notes": "5,000 trajectories, nine frameworks (some multi-agent, e.g. mABC). Failure families: evidence omission, misinterpretation, unsupported reasoning; correct localization can hide poor causal reconstruction.",
+    "gemini_notes": "Analyzes 5,000 trajectories across 9 agents (single/multi-agent); general-purpose agents beat RCA-specific ones; mines 12 failure modes (OMIT/MIS/GEN) and validates DiagGuard across 1,368 held-out runs. No public artifact URL."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055134143",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055134143.txt",
+  "chars": 70590,
+  "title": "AlarmClaw: Context-Enriched Alarm Management with Category-/Severity-Aware Incident Graphs",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Alarm-to-incident association (noise/new/associate) upstream of diagnosis; output feeds downstream RCA but does not localize or classify failures. ByteDance, 86.0% P / 78.5% R. Borderline triage.",
+    "gemini_notes": "Upstream alarm-to-incident triage and DR escalation at ByteDance; public Zenodo code with synthetic examples only, proprietary data; token/monetary costs unavailable due to internal accounting. | Sec. 3.4-3.5, Fig. 4, Table 4: LLM agents with category-/severity-aware incident graph triage 40,800 ByteDance production alarms (82.1% F1) and DR escalation (Table 5)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:680d72fce5a6a7bb45206cf3105c7ef329fb64ef",
+  "txt": "data/fulltext/txt/s2_680d72fce5a6a7bb45206cf3105c7ef329fb64ef.txt",
+  "chars": 64153,
+  "title": "LogLAA: an adaptive integrated log anomaly analysis framework",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "E2E",
+    "claude_notes": "Grey zone: CNN-LSTM detection plus LLM explaining anomaly cause and repair suggestion; LLM role thin, model name and analysis-eval details missing from digest (truncated).",
+    "gemini_notes": "Integrates prefix-tree parser, dual-attention CNN-BiLSTM detector, and zero-shot DeepSeek V3 explainer. No baselines or latency/cost reported for LLM analysis; EAA is 0.5 (partial root-cause match); code not released."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:bcdd166fd825954694c74dfb3adefbf1b8064262",
+  "txt": "data/fulltext/txt/s2_bcdd166fd825954694c74dfb3adefbf1b8064262.txt",
+  "chars": 49829,
+  "title": "PAGER: Proactive Monitoring Agent for Enterprise AI Assistant",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Proactive failure prediction (two job-overlap error types) by random forests; GPT-4o only explains Shapley values and powers Q&A/RAG chat. Not runtime failure diagnosis by LLM. CAIS '26 version.",
+    "gemini_notes": "Hybrid RF+SHAP+GPT-4o agent for Adobe CDP data pipelines. Dataset size/splits unstated; frequent hallucinations noted; only two overlap error types supported; n=10 user study. | Sec. 5 & Fig. 1: GPT-4o and LLM-powered RQP agent with RF+SHAP diagnose Adobe CDP pipeline overlap failures; Sec. 6 reports F1 and n=10 user study."
+   }
+  ]
+ },
+ {
+  "record_id": "acm:10.1145/3845965.3845966",
+  "txt": "data/fulltext/txt/acm_10.1145_3845965.3845966.txt",
+  "chars": 43472,
+  "title": "Intelligent Multi-Agent Troubleshooting for AWS-Hosted Kubernetes Clusters Using LLM-Assisted Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "E2E",
+    "gemini": "RCL",
+    "claude_notes": "Supervisor + Kubernetes/S3/IAM agents via MCP, swarm handoffs. Evaluation is representative case study; digest truncated, no quantitative results visible. Contains template text.",
+    "gemini_notes": "Prototype on AWS AgentCore/Strand with MCP tools and IAM policy simulation. Caveats: LLM unnamed; Sec. 4.6 metrics (Precision/Recall/F1/MTTD/MTTR) never reported; single qualitative case study; template leftovers."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/I2ITCON69735.2026.11747208",
+  "txt": "data/fulltext/txt/ieee_10.1109_I2ITCON69735.2026.11747208.txt",
+  "chars": 29303,
+  "title": "LogCortex: An End-to-End Framework for Semantic Log Mining, Unsupervised Anomaly Detection, and LLM-Assisted Operational Insight",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Evaluation covers only Isolation Forest anomaly detection (AUC 0.9971 in eval, 0.9957 in abstract); generative model is a query interface, no evaluated root-cause reasoning.",
+    "gemini_notes": "Only Isolation Forest anomaly detection is evaluated; LLM RCA module is unevaluated. Inconsistencies across abstract (Elasticsearch, 0.9957), Fig. 1 (TF-IDF, EWMA), and Sec. III (MongoDB, MiniLM, Isolation Forest). | Sec. III-E: gemini-2.0-flash-lite generates probable root causes, impact, and mitigation for flagged microservice log anomalies; Sec. IV & Table III evaluate detection (AUC 0.9971, F1 0.8966)."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.13548",
+  "txt": "data/fulltext/txt/arxiv_2607.13548.txt",
+  "chars": 129907,
+  "title": "How Far Can Root Cause Analysis Go on Real-World Telemetry Data?",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:572ae3f6f235357cf1f2665f6321c5a745d4ae83",
+  "txt": "data/fulltext/txt/s2_572ae3f6f235357cf1f2665f6321c5a745d4ae83.txt",
+  "chars": 97642,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:8ea4e11342c8ea97276780a5739c0de9dbc32497",
+  "txt": "data/fulltext/txt/s2_8ea4e11342c8ea97276780a5739c0de9dbc32497.txt",
+  "chars": 85389,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85168649437",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85168649437.txt",
+  "chars": 77294,
+  "title": "Recommending Root-Cause and Mitigation Steps for Cloud Incidents using Large Language Models",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105026991512",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105026991512.txt",
+  "chars": 74354,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2606.19407",
+  "txt": "data/fulltext/txt/arxiv_2606.19407.txt",
+  "chars": 67356,
+  "title": "JustDiag!: A Diagnostic Justification Engine for Accountable Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033247089",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033247089.txt",
+  "chars": 64560,
+  "title": "Breaking the Observability Tax: Dynamic Resolution Anomaly Detection via Topology-Aware Active LLM Agents",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034896675",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034896675.txt",
+  "chars": 54137,
+  "title": "A Pedagogical Approach For Evaluating AIOps",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041662075",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105041662075.txt",
+  "chars": 47662,
+  "title": "Root Cause Analysis Method Based on Large Language Models with Anchor-Guided Hierarchical Fusion",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045823891",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045823891.txt",
+  "chars": 35952,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045025735",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045025735.txt",
+  "chars": 32782,
+  "title": "Hypothesize-Then-Verify: Speculative Root Cause Analysis for Microservices with Pathwise Parallelism",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010564038",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105010564038.txt",
+  "chars": 27714,
+  "title": "Leveraging Large Language Model for Intelligent Log Processing and Autonomous Debugging in Cloud AI Platforms",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033156000",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033156000.txt",
+  "chars": 21215,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

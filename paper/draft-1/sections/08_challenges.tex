@@ -1,0 +1,181 @@
+\section{Open challenges and research roadmap (RQ4)}
+\label{sec:challenges}
+
+Section~\ref{sec:synthesis} described how LLM-based diagnosis fails today. RQ4 asks what remains open and where research
+should go next. We organise the answer around eight challenges. For each we name the engineering cause, the evidence in the
+corpus and the directions that the evidence supports (Table~\ref{tab:challenges}). We then condense them into a research
+roadmap and close the section with the threats to the validity of this review.
+
+\begin{table}[!htbp]
+\centering
+\caption{Open problems of LLM-based failure diagnosis: engineering causes, evidence in the corpus and promising directions.}
+\label{tab:challenges}
+\bigtablefont
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X}
+\toprule
+Challenge & Engineering cause & Evidence & Promising direction \\
+\midrule
+Ungrounded conclusions & The model generates a plausible explanation whether or not the evidence supports it & \citet{kim2026why,lu2026beyond,wang2026cloud} & Deterministic evidence extraction, claim verification against telemetry, process-level scoring \\
+Telemetry volume & Incident telemetry exceeds any context window; selection decides what the model can see & \citet{song2026llm,zhang2026depth,zhong2026llmguard} & Compression and structural decomposition, evaluated for what they discard \\
+Cost and latency & Agents call large models many times per incident; budgets are rarely reported & \citet{wang2026evirca,cui2026praxis} & Report tokens, time and cost; small specialised models; escalation from cheap to expensive models \\
+Coordination in multi-agent systems & Information is lost between agents and errors propagate & \citet{kim2026why,bi2026free} & Controlled single- versus multi-agent comparisons; structured inter-agent messages \\
+Transfer to unseen and changing systems & Knowledge, prompts and models are tuned to one system and age with it & \citet{zhang2024automated,lyu2026hero,huang2026opslens} & Evaluation on held-out systems and over time; maintained knowledge bases \\
+Privacy of operational data & Logs and tickets contain sensitive data; most systems use external APIs & \citet{song2026llm,raj2026secure} & Local open-weight models, redaction, access-controlled retrieval \\
+Benchmark realism & Open data come from small testbeds with injected faults; real incidents stay private & \citet{xu2025openrca,tran2026cloudir,jang2026causalopsbench} & Released production-derived datasets, contamination-aware design \\
+Safe mitigation & A correct diagnosis does not guarantee a safe or effective action & \citet{qi2026llms,chen2026sweops,chen2026dba,cornacchia2025between} & Verified actions, approval gates, recovery-aware benchmarks \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Open challenges}
+\label{sec:ch-open}
+
+\paragraph{Ungrounded conclusions}
+The failure modes that dominate the empirical studies all concern evidence: agents stop exploring early, misread what they
+retrieved, anchor on the loudest symptom and name a root cause without the chain of evidence that would justify it
+\citep{kim2026why,lu2026beyond,wang2026cloud}. The engineering cause is that a language model produces a fluent
+explanation whether or not the evidence supports it, and that nothing in a typical agent loop forces it to check. The
+designs with the best support make grounding explicit. EviRCA computes evidence deterministically and lets the model reason
+only over it \citep{wang2026evirca}; verification steps that check each claim against telemetry help in several studies
+(Section~\ref{sec:synthesis}); and benchmarks that score the evidence chain make the problem visible
+\citep{wang2026cloud}. What is missing is a shared notion of what counts as sufficient evidence for a diagnosis, which would
+allow such checks to be compared across systems.
+
+\paragraph{Telemetry volume and context}
+No system in the corpus gives raw telemetry to the model; all of them compress, select or decompose it
+(Section~\ref{sec:tel-context}). The reductions can be large, for example from 884.9k to 166.5k tokens in Praxis
+\citep{cui2026praxis}, and unconstrained agents can still exhaust their context before reaching a diagnosis
+\citep{zhong2026llmguard}. The open problem is not the reduction itself but what it discards. A compression step that drops
+the decisive log line produces the incomplete-exploration failure of Section~\ref{sec:synthesis} before the model is even
+called, and almost no study measures how often this happens. Evaluating each representation step independently, for example by the share of cases in which the ground-truth evidence is still present after the reduction, would allow us to compare these designs.
+
+\paragraph{Cost and latency}
+Diagnosis is helpful for operations only when it comes before the engineer finds the cause without its help. Multi-step agents call a
+large model many times per incident, yet token use and latency are reported unevenly and usually relative to the authors'
+own baselines (Section~\ref{sec:eval-metrics}). The corpus points to two remedies. Deterministic preprocessing and
+structural decomposition reduce tokens by large factors \citep{wang2026evirca,cui2026praxis,song2026llm}, and small models
+trained specifically for diagnosis can replace frontier models for part of the work \citep{he2026opsllm,xie2026foundroot,
+lee2026fault}. A third, little explored option is escalation, in which a cheap model handles routine incidents and a more
+expensive agent is called only when it is uncertain. None of these can be assessed against MTTR until studies report cost
+and time per incident under a stated budget.
+
+\paragraph{Coordination in multi-agent systems}
+\nMultiAgent{} studies (\nMultiAgentPct\%) use several agents, but controlled comparisons with a single agent under the same
+model, data and budget are few (Section~\ref{sec:synthesis}). The available evidence shows the costs of coordination:
+information is lost between agents, and enriching inter-agent communication reduced communication pitfalls by up to 15
+percentage points in \citet{kim2026why}. At the same time, simple harnesses around one strong model outperformed published
+multi-agent RCA systems on pooled public cases \citep{bi2026free}. Whether specialised agents pay off is therefore an open
+empirical question, not a settled design choice. Answering it requires ablations that keep everything but the agent
+structure fixed, and structured messages between agents whose content can be inspected.
+
+\paragraph{Transfer to unseen and changing systems}
+Most methods are developed and evaluated on one system, or on a few testbeds, and much of their accuracy comes from
+system-specific knowledge: retrieved past incidents, SOPs, dependency graphs or fine-tuned weights. This knowledge does not
+transfer and it ages. Retrieval over historical incidents fails for incidents without similar predecessors
+\citep{zhang2024automated}, and runbook-based workflows can only diagnose what their authors anticipated, which has motivated
+work on hypothesis-driven and runbook-free agents \citep{lyu2026hero,huang2026opslens}. Microservice systems change
+continuously: services are added and removed, dependencies change and deployments roll out daily, so a dependency graph or a
+memory of past cases can become wrong without notice. Evaluations on systems held out from a method's development are rare,
+and Section~\ref{sec:synthesis} found no evaluation of memory or self-evolving systems over months of change. Both are needed
+before the claimed generality of LLM-based diagnosis can be accepted.
+
+\paragraph{Privacy of operational data}
+Logs, traces and tickets contain customer identifiers, internal addresses, credentials that leaked into log lines and
+descriptions of security incidents. \nLLMClosedOnly{} studies (\nLLMClosedOnlyPct\%) rely on closed models only, which in
+practice means sending such data to an external API. Organisations with strict requirements respond with air-gapped
+deployments and local models \citep{song2026llm} or with access-controlled retrieval \citep{raj2026secure}, and the trend
+towards small open-weight models trained for diagnosis serves the same need. Privacy itself is rarely the object of
+evaluation in the corpus: how much diagnostic accuracy redaction costs, and whether a model fine-tuned on operational logs
+can reproduce sensitive data from them, remain open questions.
+
+\paragraph{Benchmark realism and the benchmark--production gap}
+Open evaluation data come mainly from small open-source applications with faults injected one at a time, while real
+incidents, with their noise, multiple causes and organisational context, stay private (Section~\ref{sec:eval-data}). This leads to a gap between the high accuracy that method papers report on their own testbeds and the low accuracy on realistic benchmarks (Section~\ref{sec:synthesis}). The benchmarks of 2025 and 2026 reduce this gap in different ways. OpenRCA releases telemetry data from enterprise systems \citep{xu2025openrca}. CloudIR-Bench is built from post-incident reports that are available to the public \citep{tran2026cloudir}. CausalOpsBench is a tool for generating synthetic episodes that can be reproduced by means of an intervention \citep{jang2026causalopsbench}. Each of them comes with its own risks. Public post-incident reports may have been part of the training data
+of the models under test, so performance on them can reflect memory rather than diagnosis, and fixed public benchmarks can be
+overfitted as methods are tuned on them over successive papers. Benchmark design should therefore record when cases were
+created and published, keep hidden test sets, and refresh cases over time.
+
+\paragraph{Safe mitigation}
+The largest risk for systems that act is the gap between diagnosis and action. In a recovery-aware evaluation, 39.5--62.0\%
+of the correctly diagnosed incidents received invalid actions \citep{qi2026llms}; on SWEOps-Bench, recovery rates were far
+below detection rates \citep{chen2026sweops}; and agents have been observed to take disruptive actions on the running system
+\citep{cornacchia2025between}. Fixed control flows are over-represented among deployed systems because they are easier
+to audit and to bound (Section~\ref{sec:tax-workflow}; \citealp{chen2024automatic,wang2025llm}). The directions with support are verification before execution, as in
+runbooks that a verifier checks before they run \citep{xiao2026runbookfx}, retries with feedback from the system instead of
+self-reflection \citep{suerkan2026evaluating}, and benchmarks that score recovery and safety, not only the diagnosis
+\citep{qi2026llms,chen2026dba,chen2026sweops}. Questions of authority, such as which actions an agent may take without
+approval and how its decisions are audited after the fact, are barely addressed in the corpus.
+
+\subsection{Research roadmap}
+\label{sec:ch-roadmap}
+
+The challenges above reduce to five directions. We order them by how much they would change the reliability of the
+evidence in the field, not by technical difficulty.
+
+\begin{enumerate}
+\item \emph{Comparable evaluation.} The most urgent need is not another architecture but results that can be compared. A
+minimal reporting standard would include the benchmark and its version, the exact definition of every metric, the base model
+with its version and access date, the budget of model calls and tools, the cost and wall-clock time per incident, and the
+released code and prompts. Results on private data should be accompanied by at least one result on a public benchmark.
+\item \emph{Process-aware evaluation.} Benchmarks should score how a diagnosis is made, through the evidence trail and the trajectory, rather than just its result; then correct answers without supporting evidence will no longer count as successes.
+A shared definition of sufficient evidence would allow these scores to be compared across benchmarks.
+\item \emph{Grounded and verified diagnosis.} The methods need to differentiate between evidence extraction (which may be deterministic) and interpretation by the model, and they should verify each claim of the diagnosis with telemetry before reporting it. Section~\ref{sec:synthesis} shows that this is more important than the choice between single- and multi-agent designs.
+\item \emph{Maintained system knowledge.} SOPs, dependency graphs, fault rules and code carry much of the accuracy that the
+corpus reports. Research should treat this knowledge as a maintained artefact: how it is built, how it is kept in step with a
+changing system, and how a method behaves when it is outdated.
+\item \emph{Human-supervised action.} For mitigation, the evidence supports assistants that propose actions, verify them and
+execute them only with approval, evaluated on benchmarks that score recovery and safety. Fully autonomous remediation should
+be evaluated only once these intermediate steps are reliable.
+\end{enumerate}
+
+Progress on all five depends on data. Releasing anonymised production incidents together with their telemetry and
+post-incident reports, as OpenRCA did for three enterprise systems, would do more for the field than any single method.
+
+\subsection{Threats to validity}
+\label{sec:validity}
+
+We discuss the threats to this review along the dimensions commonly used in software engineering research.
+
+\paragraph{Construct validity}
+The review depends on how \emph{LLM-based} and \emph{failure diagnosis} are delimited. We excluded encoder-only models used
+only to embed or classify logs, pure anomaly detection without localization, and remediation from a given root cause
+(Section~\ref{sec:criteria}). Other boundaries would change the counts, though we expect them to change the qualitative
+findings little. The search terms were validated against known studies: of 18 key studies, 16 were found by the database
+search, one through other sources, and one, RCAEval, only through snowballing because its abstract does not mention language
+models (Section~\ref{sec:search}). Studies that describe LLM-based diagnosis in other words may still have been missed. The
+classification into paradigms involves judgement, since many systems combine a workflow, an agent and a graph model; the two
+extractors agreed on the paradigm in \dualParadigm\% of cases, the lowest agreement among the dual-extracted fields, and the
+authors resolve the disagreements with recorded reasons (Section~\ref{sec:fulltext}).
+
+\paragraph{Internal validity}
+Title and abstract screening was performed by an LLM (Claude Opus 5.5), which could have introduced systematic errors. We
+mitigated this by fixing the criteria and calibrating them before screening, by recording a reason for every decision, and
+by validating the screening on a stratified random sample of \nHumanSample{} records (20\%) against the authors' decisions
+(Section~\ref{sec:validation}). Agreement was high ($\kappa=\humanKappa$) and recall on records to keep was \claudeRecall;
+only \nHCfn{} record kept by the authors was dropped by the model. The remaining 80\% of decisions were not checked by humans,
+so a small number of relevant studies may have been lost. Data extraction was performed by two different models, one reading
+a condensed version and one the complete text of each report, and disagreements on eligibility, task, paradigm,
+production evaluation and artefact availability are resolved by both authors. Other fields, such as datasets, metrics and
+knowledge sources, were not adjudicated in the same way, and counts based on them should be read as approximate. Using
+language models to review the literature on language models may also bias the extraction towards how papers describe
+themselves; reading the full texts for every contested case and copying numbers verbatim, never computing or inferring them,
+limit this risk. All counts in the paper are generated by script from the extraction table.
+
+\paragraph{External validity}
+The field changes faster than a review can follow. The search was run on 26 November 2026, and \nYearD{} of the \nCorpus{}
+studies (\nYearDPct\%) appeared in the first eleven months of 2026, so the distribution of paradigms in particular may look
+different within a year. Many included studies are arXiv preprints whose results can change between versions; we cite the
+version we read, and Table~\ref{tab:benchmarks} records the version where the benchmark papers distinguish them. Industrial practice is
+under-represented, because organisations publish selectively and mainly report successes, so the corpus probably overstates
+how well LLM-based diagnosis works in production. Google Scholar was not used, snowballing was limited to one iteration,
+backward snowballing from OpenRCA and RCAEval was incomplete because Semantic Scholar does not index their full reference
+lists, and \nNotRetrieved{} reports could not be retrieved.
+
+\paragraph{Conclusion validity}
+Because reported results are not comparable (Section~\ref{sec:eval-fragmentation}), we performed no meta-analysis and draw
+no conclusion from the size of reported accuracies across studies. Our conclusions about what fails and what helps rest
+mainly on \nTaskEmpirical{} empirical studies and a few benchmarks, most of them published in 2026 and several using the
+same benchmark, OpenRCA. They agree with each other, but they share data and may share blind spots. The quality scores
+characterise the strength of the evidence but involve judgement and were not used to exclude studies. Finally, the reliability
+of the review rests on its documentation: the protocol, the search strings, the per-record decisions with their reasons and
+the scripts will be released with the paper, so that every count can be reproduced and every decision checked.

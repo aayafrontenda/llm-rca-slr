@@ -1,0 +1,30 @@
+n,title,first_author,repository,year,title_decision,code,already_in_dataset,note
+1,"HiPatch: A Hierarchical Evidence-Guided Vulnerability Patching Method for Large Language Models",Li B.,SSRN,2026,EXCLUDE,EC4,,vulnerability repair in source code
+2,"End-to-End Multi-Parameter Intelligent Ferrographic Analysis: Integrating Dual-Backbone Perception, Knowledge Graphs, and Retrieval-Augmented Reasoning",Wang J.,SSRN,2026,EXCLUDE,EC3,,machinery wear analysis
+3,"MARCA: Multi-Agent Root Cause Analysis with Multi-Modal Data",Wang Y.,Research Square,2026,UNSURE,,no,target system not stated in title
+4,"Agent-MIRUPD: Operationalizing LLM Agents for Microservices Incident Response Under Performance Degradation",Rasouli N.,Research Square,2026,INCLUDE,IC,no,
+5,"Production-scale multimodal retrieval-augmented generation for network operations: Evaluation and measurement pitfalls",Peci F.,SSRN,2026,UNSURE,,no,network operations; task unclear
+6,"Autonomous Incident Intelligence: A Human-Centered Multi-Agent AI Framework for Predictive Backlog Optimization and Service Resilience in Enterprise Operations",Chatterjee A.,SSRN,2026,EXCLUDE,EC2,,backlog optimization
+7,"Learning from Past Mistakes: AI-Assisted Analytics of Software Defects and Their Fixes for Future Defect Prevention - An Industrial Case Study",Garuslu V.,SSRN,2026,EXCLUDE,EC4,,development-time defects
+8,"Autonomous AI and Agentic Testing Agents: A Multi-Agent Architecture for Self-Directed Software Quality Assurance",Gajjar U.,Research Square,2026,EXCLUDE,EC4,,software testing
+9,"TRAC-RCA: A Tool-Augmented Framework for Microservice Root Cause Analysis via Temporal Anomaly Clustering and RAG",Wang D.,Research Square,2026,INCLUDE,IC,no,
+10,"PRISM: Cost-Governed Adaptive Reasoning for Autonomous Recovery in Cloud-Native Lakehouse Pipelines",Sharma A.,SSRN,2026,UNSURE,,no,recovery may include diagnosis
+11,"MCP-TAD: An MCP-Based Agent Framework with Tool Routing and Alarm Suppression for Time-Series Anomaly Detection",Zhao Y.,Research Square,2026,EXCLUDE,EC2,,anomaly detection only
+12,"An Integrated Observability Intelligence Framework: Bridging Semantic Data Modeling, Caching, and LLM-Powered Multi-Agent Root Cause Analysis",Zhang C.,Research Square,2026,INCLUDE,IC,no,
+13,"From DevOps to XOps: An Agent-Driven Reference Architecture for Autonomous Enterprise Operations",Kose M.,Research Square,2026,DUPLICATE,,scopus:2-s2.0-105055320806,preprint of the Scientific Reports version
+14,"Artificial Intelligence-Driven Self-Healing Bioinformatics Pipelines: A Systematic Review of Automated Failure Detection and Remediation in Omics and Computational Biology Workflows",Bhattarai B.,Research Square,2026,EXCLUDE,EC3,,bioinformatics workflows; review
+15,"HermesLog: A Bridging Model Coordinated CoT Reasoning between LLMs and SLMs Collaborative Fault Diagnosis with Edge Autonomy",Xu T.,SSRN,2026,UNSURE,,no,log-based fault diagnosis; edge setting
+16,"Performance Evaluation of Large Language Models for Automated Knowledge Graph Generation",Martin I.R.,SSRN,2026,EXCLUDE,EC2,,KG generation
+17,"Relation-Aware Log Parsing with Large Language Models",Zhan P.,SSRN,2026,EXCLUDE,EC2,,log parsing only
+18,"GraphRCA-Chorus: Choreographed Multi-Agent Graph Transformers for Root Cause Analysis in Microservices",Fu J.,TechRxiv,2026,DUPLICATE,,scopus:2-s2.0-105037313579,screened with the main set
+19,"Multimodal Root Cause Analysis for Cloud Microservices: Integrating Temporal Convolutional Networks with Causal Discovery and LLM Priors",Gupta P.,TechRxiv,2026,INCLUDE,IC,no,MuRCA (seed paper)
+20,"A multimodal large language model and knowledge graph-driven approach for intelligent product service",Wei W.,SSRN,2026,EXCLUDE,EC3,,product service
+21,"From Coding to Curation: Reconfiguring Software Engineering Roles amid Generative AI, Low-Code/No-Code Platforms, and AIOps",Murakami L.T.,SSRN,2026,EXCLUDE,EC2,,SE roles
+22,"LLM-Assisted SLURM Administration and Troubleshooting: A Survey",Mehta D.,TechRxiv,2025,EXCLUDE,SECONDARY,no,survey; HPC troubleshooting (Table 1 candidate)
+23,"BPHM: A Large Language Model-Enabled Bio-Inspired Prognostics and Health Management Framework for Autonomous Reliability Assurance in Cloud-Edge Systems",Meng S.,SSRN,2025,DUPLICATE,,scopus:2-s2.0-105043578089,screened with the main set
+24,"DATA CENTERS IN THE AGE OF AI: A TUTORIAL SURVEY ON INFRASTRUCTURE, SUSTAINABILITY, AND EMERGING CHALLENGES",Cruzes S.,TechRxiv,2025,EXCLUDE,EC2,,data-centre infrastructure tutorial
+25,"Microservice Logs Analysis Employing AI: A Systematic Literature Review",Uddin Md.A.,SSRN,2025,DUPLICATE,,scopus:2-s2.0-105029295747,screened with the main set
+26,"Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions",Mittal A.,TechRxiv,2025,EXCLUDE,EC2,,performance optimization
+27,"AI-Driven DevOps Automation for Cloud-Native Application Modernization",Mittal A.,TechRxiv,2025,EXCLUDE,EC2,,DevOps automation
+28,"Anomaly Detection and Root Cause Analysis in Cloud-Native Environments Using Large Language Models and Bayesian Networks",Pedroso D.F.,TechRxiv,2025,DUPLICATE,,scopus:2-s2.0-105004049947,screened with the main set
+29,"Towards Enterprise-Specific Question-Answering for it Operations and Maintenance Based on Retrieval-Augmented Generation Mechanism",Jiang Z.,SSRN,2024,DUPLICATE,,scopus:2-s2.0-105029560946,screened with the main set

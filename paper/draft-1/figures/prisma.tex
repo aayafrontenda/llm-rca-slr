@@ -1,0 +1,52 @@
+% PRISMA 2020 flow diagram (TikZ), template with a second column for "other methods". Numbers come from numbers.tex.
+% All boxes of one row share a minimum height, and the left column is aligned row by row with the main column.
+\begin{tikzpicture}[
+  font=\scriptsize,
+  base/.style={draw, rounded corners=2pt, align=left, inner sep=4pt, minimum height=1.35cm},
+  box/.style={base, text width=5.0cm, fill=white},
+  side/.style={base, text width=4.4cm, fill=gray!8},
+  oth/.style={base, text width=4.6cm, fill=orange!6},
+  head/.style={draw, fill=blue!15, align=center, inner sep=3pt, font=\scriptsize\bfseries},
+  stage/.style={draw, fill=blue!10, rotate=90, minimum height=0.55cm, font=\scriptsize\bfseries, align=center},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  node distance=0.65cm and 0.5cm
+]
+% ---------- databases (main column + exclusions on the right) ----------
+\node[box] (id) {Records identified from databases (n = \nIdentified):\\
+Scopus \nScopus, Web of Science \nWoS, IEEE Xplore \nIEEE,\\ ACM DL \nACM, arXiv \nArxiv};
+\node[side, right=of id] (rm) {Removed before screening:\\
+automatic filters (n = \nAutoExcluded)\\ duplicates (n = \nDuplicates)};
+\node[box, below=of id] (scr) {Records screened on title and abstract\\ (n = \nScreened)};
+\node[side, right=of scr] (scrx) {Records excluded (n = \nTAExcluded):\\
+EC1 \nECone, EC2 \nECtwo, EC3 \nECthree, EC4 \nECfour,\\ EC5 \nECfive, EC6 \nECsix, EC7 \nECseven, secondary \nSecondary};
+\node[box, below=of scr] (ret) {Reports sought for retrieval\\ (n = \nToFullText)};
+\node[side, right=of ret] (nret) {Reports not retrieved\\ (n = \nNotRetrieved)};
+\node[box, below=of ret] (elig) {Reports assessed for eligibility\\ (n = \nFTAssessed)};
+\node[side, right=of elig] (eligx) {Reports excluded (n = \nFTExcluded);\\ codes as in Table~\ref{tab:criteria}};
+\node[box, below=of elig, fill=green!6] (inc) {Studies included in the review\\ (n = \nIncluded;
+via other methods n = \nSnowball)};
+
+% ---------- other methods (left column, one box per row of the main column) ----------
+\path (id.west) ++(-0.9cm,0) coordinate (L);
+\node[oth, anchor=east] (o1) at (L |- id) {Records identified from other methods\\ (n = \nOMIdentified):
+citation searching \nSnowRetrieved,\\ preprint repositories \nOtherIdentified};
+\node[oth, anchor=east] (o2) at (L |- scr) {Removed: already identified, duplicate or\\ outside the window (n = \nOMRemoved).\\
+Screened \nOMScreened; excluded \nOMExcluded};
+\node[oth, anchor=east] (o3) at (L |- ret) {Reports sought for retrieval (n = \nOMSought)\\ not retrieved (n = \nOtherNotRetrieved)};
+\node[oth, anchor=east] (o4) at (L |- elig) {Reports assessed (n = \nOtherFTAssessed)\\ excluded (n = \nOtherFTExcluded)};
+
+% ---------- headers and stage labels ----------
+\node[head, above=0.25cm of id, text width=4.8cm] {Identification via databases};
+\node[head, above=0.25cm of o1, text width=4.4cm] {Identification via other methods};
+\node[stage, minimum width=1.35cm] at ($(o1.west)+(-0.45,0)$) {Identification};
+\node[stage, minimum width=5.4cm] at ($(o2.west)!0.5!(o4.west)+(-0.45,0)$) {Screening};
+\node[stage, minimum width=1.35cm] at ($(inc.west -| o1.west)+(-0.45,0)$) {Included};
+
+% ---------- arrows ----------
+\draw[arr] (id) -- (scr);  \draw[arr] (id) -- (rm);
+\draw[arr] (scr) -- (ret); \draw[arr] (scr) -- (scrx);
+\draw[arr] (ret) -- (elig); \draw[arr] (ret) -- (nret);
+\draw[arr] (elig) -- (inc); \draw[arr] (elig) -- (eligx);
+\draw[arr] (o1) -- (o2); \draw[arr] (o2) -- (o3); \draw[arr] (o3) -- (o4);
+\draw[arr] (o4.south) |- (inc.west);
+\end{tikzpicture}

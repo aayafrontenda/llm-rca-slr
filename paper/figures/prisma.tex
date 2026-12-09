@@ -1,0 +1,59 @@
+% PRISMA 2020 flow diagram (TikZ). Numbers come from numbers.tex.
+% Layout as in the PRISMA 2020 template: databases on the left (main box + exclusions), other methods on the right.
+% Drawn at natural size (about 13 cm wide) so the text is not scaled down; no manual line breaks, the boxes wrap.
+% Every box of a row has the same minimum height, so rows line up and the two headers sit at the same height.
+\begin{tikzpicture}[
+  font=\linespread{1}\footnotesize,
+  base/.style={draw, rounded corners=2pt, align=flush left, inner sep=3pt},
+  box/.style={base, text width=3.7cm, fill=white},
+  side/.style={base, text width=3.7cm, fill=gray!8},
+  oth/.style={base, text width=3.8cm, fill=orange!6},
+  head/.style={draw, fill=blue!15, align=center, inner sep=3pt, font=\linespread{1}\footnotesize\bfseries},
+  stage/.style={draw, fill=blue!10, rotate=90, minimum height=0.5cm, inner sep=2pt, font=\linespread{1}\footnotesize\bfseries},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  r1/.style={minimum height=2.5cm}, r2/.style={minimum height=2.6cm}, r3/.style={minimum height=1.5cm},
+  r4/.style={minimum height=2.9cm}, r5/.style={minimum height=2.0cm},
+  node distance=0.5cm and 0.3cm
+]
+% ---------- databases: main column ----------
+\node[box, r1] (id) {Records identified from databases (n~=~\nIdentified): Scopus~\nScopus; Web~of~Science~\nWoS; IEEE~Xplore~\nIEEE; ACM~DL~\nACM; arXiv~\nArxiv};
+\node[box, r2, below=of id] (scr) {Records screened on title and abstract (n~=~\nScreened)};
+\node[box, r3, below=of scr] (ret) {Reports sought for retrieval (n~=~\nToFullText)};
+\node[box, r4, below=of ret] (elig) {Reports assessed for eligibility (n~=~\nFTAssessed)};
+\node[box, r5, below=of elig, fill=green!6] (inc) {Studies included in the review (n~=~\nIncluded): databases~\nIncludedDatabases; citation searching~\nIncludedCitation; preprints~\nIncludedPreprint};
+
+% ---------- databases: exclusions ----------
+\node[side, r1, right=of id] (rm) {Removed before screening: duplicates (n~=~\nDuplicates); automatic filters (n~=~\nAutoExcluded)};
+\node[side, r2, right=of scr] (scrx) {Records excluded (n~=~\nTAExcluded): EC1~\nECone, EC2~\nECtwo, EC3~\nECthree, EC4~\nECfour, EC5~\nECfive, EC6~\nECsix, EC7~\nECseven, secondary~\nSecondary};
+\node[side, r3, right=of ret] (nret) {Reports not retrieved (n~=~\nNotRetrieved)};
+\node[side, r4, right=of elig] (eligx) {Reports excluded (n~=~\nFTExcluded): EC1~\nFTECone, EC2~\nFTECtwo, EC3~\nFTECthree, EC4~\nFTECfour, EC5~\nFTECfive, EC7~\nFTECseven, duplicate~\nFTDup};
+
+% ---------- other methods (right column, one box per row) ----------
+\node[oth, r1, right=0.45cm of rm] (o1) {Records identified from other methods (n~=~\nOMIdentified): citation searching~\nSnowRetrieved; preprint repositories~\nOtherIdentified};
+\node[oth, r2, right=0.45cm of scrx] (o2) {Removed as already identified, duplicate or outside the window (n~=~\nOMRemoved); screened (n~=~\nOMScreened); excluded (n~=~\nOMExcluded)};
+\node[oth, r3, right=0.45cm of nret] (o3) {Reports sought for retrieval (n~=~\nOMSought); not retrieved (n~=~\nOtherNotRetrieved)};
+\node[oth, r4, right=0.45cm of eligx] (o4) {Reports assessed (n~=~\nOtherFTAssessed); excluded (n~=~\nOtherFTExcluded): EC1~\nOMFTECone, EC2~\nOMFTECtwo, EC3~\nOMFTECthree, EC4~\nOMFTECfour, EC6~\nOMFTECsix, EC7~\nOMFTECseven, secondary~\nOMFTSecondary, duplicate~\nOMFTDup};
+
+% ---------- headers (same height and same widths as the columns below; both sit on top of row 1) ----------
+% widths: databases = two boxes (3.7cm + 2x3pt each) + 0.3cm gap; other methods = one box (3.8cm + 2x3pt)
+\node[head, anchor=south west, text width=7.9cm, minimum height=0.95cm] at ($(id.north west)+(0,0.2)$)
+  {Identification of studies via databases};
+\node[head, anchor=south west, text width=3.8cm, minimum height=0.95cm] at ($(o1.north west)+(0,0.2)$)
+  {Identification of studies via other methods};
+
+% ---------- stage labels (left of the main column) ----------
+\path let \p1 = (id.north), \p2 = (id.south) in
+  node[stage, minimum width=\y1-\y2] at ($(id.west)+(-0.45,0)$) {Identification};
+\path let \p1 = (scr.north), \p2 = (elig.south) in
+  node[stage, minimum width=\y1-\y2] at ($(scr.north west)!0.5!(elig.south west)+(-0.45,0)$) {Screening};
+\path let \p1 = (inc.north), \p2 = (inc.south) in
+  node[stage, minimum width=\y1-\y2] at ($(inc.west)+(-0.45,0)$) {Included};
+
+% ---------- arrows ----------
+\draw[arr] (id) -- (scr);   \draw[arr] (id) -- (rm);
+\draw[arr] (scr) -- (ret);  \draw[arr] (scr) -- (scrx);
+\draw[arr] (ret) -- (elig); \draw[arr] (ret) -- (nret);
+\draw[arr] (elig) -- (inc); \draw[arr] (elig) -- (eligx);
+\draw[arr] (o1) -- (o2); \draw[arr] (o2) -- (o3); \draw[arr] (o3) -- (o4);
+\draw[arr] (o4.south) |- (inc.east);
+\end{tikzpicture}

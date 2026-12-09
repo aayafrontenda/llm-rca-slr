@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "arxiv:2607.22948",
+  "txt": "data/fulltext/txt/arxiv_2607.22948.txt",
+  "chars": 122286,
+  "title": "Building AI That Works: ESnet's Pragmatic Approach to AI-Driven Operational Excellence",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "NOC tasks are incident summarization, procedure retrieval and alarm-priority recommendation in a research WAN; no diagnosis evaluated (quality review ongoing). Caused-By-Change task mentioned only.",
+    "gemini_notes": "Production NOC ReAct+MCP+RAG deployment; organic chat adoption (6/7 operators) far exceeded ServiceNow UI Actions (12). Major caveat: formal output accuracy/quality evaluation is still ongoing and unreported. | Sec. 4.2, Table 1\u20132, Table 4: LangChain ReAct LLM agent with MCP tools and hybrid RAG performs alarm procedure guidance, priority triage, RFO proposal, and caused-by-change analysis on ESnet production incidents."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:b9d398fd705ae8d9d30c4edfdc77080b23639439",
+  "txt": "data/fulltext/txt/s2_b9d398fd705ae8d9d30c4edfdc77080b23639439.txt",
+  "chars": 88954,
+  "title": "gigiProfiler: Diagnosing Performance Issues by Uncovering Application Resource Bottlenecks",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Profiler for reproduced performance bugs in single applications (MySQL, PostgreSQL, MariaDB, Apache, LLAMA); LLM only analyses source code/docs offline to find resources. Developer-side debugging, not cloud runtime ops. Borderline.",
+    "gemini_notes": "Unnamed LLM used only offline with static analysis to identify resources/operators; online RCA uses hooks, perf, and buggy-vs-normal comparison. Diagnosed 2 unresolved MariaDB bugs confirmed by developers. | Sec. 3.3-3.4 & Fig. 5-8: CoT-prompted LLM + static analysis identifies resources for runtime profiling; Table 2 shows top-1 RCA in 9/12 cases across MySQL, MariaDB, PostgreSQL, Apache, LLAMA."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045823288",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045823288.txt",
+  "chars": 70992,
+  "title": "FaultWeave: Bounded Resilience Testing with Failure Diagnosis Capability for Microservice Applications",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "HYBRID",
+    "gemini": "WORKFLOW",
+    "claude_notes": "Resilience testing; bounded fault exploration yields Minimal Failure Sets fed with differential telemetry to RAG-based LLM diagnosis. Pre-production deployment; baseline only manual practice. LLM is a module, not core.",
+    "gemini_notes": "Pre-production enterprise deployment combining bounded fault injection with LLM differential-profiling diagnosis (DPGD). Lacks automated RCA baselines or ablations; 49/286 MFS were false positives from test-prod config differences."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2609.04483",
+  "txt": "data/fulltext/txt/arxiv_2609.04483.txt",
+  "chars": 64147,
+  "title": "Integrating Crash Report Mining and LLMs for Bug Localization and Repair: An Industrial Report",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Crash stack traces used for source-file bug localization and code repair vs developer commits; all issues code-related. Code-level debugging/APR -> EC4; borderline since crash reports come from production.",
+    "gemini_notes": "Manual validation against developer commits; explanation-prone Claude-3.5-sonnet outperformed prompt-compliant Gemini-1.5-pro; RoSFM helped with stack messages but slightly hurt with full stack traces; no automated patch integration. | Sec. II, III-A, Table VI: integrates production crash-report mining with 5 LLMs on two online Java Enterprise systems (>1.3M daily requests), achieving 71.05% Localization@bug and 52.63% Repair@bug on 38 crashes."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:3c81e65c7d280f07e67883981c63cc7b0d4587f9",
+  "txt": "data/fulltext/txt/s2_3c81e65c7d280f07e67883981c63cc7b0d4587f9.txt",
+  "chars": 49950,
+  "title": "CrossDiag: A Cross-Modal Consistent Framework for Hardware Fault Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Numerical, textual and synthesis agents with online context abstraction for hardware faults in data-centre servers. Results table (Table III) missing from digest; LLM unnamed.",
+    "gemini_notes": "Targets data-center hardware-firmware faults via SEL logs and metrics; private dataset; no ablation of fusion weights; minor editing artifacts (wrong Fig. 1 caption, stray refs [43]-[46])."
+   }
+  ]
+ },
+ {
+  "record_id": "other:n10",
+  "txt": "data/fulltext/txt/other_n10.txt",
+  "chars": 42659,
+  "title": "PRISM: Cost-Governed Adaptive Reasoning for Autonomous Recovery in Cloud-Native Lakehouse Pipelines",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "SSRN preprint. Multi-agent lakehouse recovery with lineage-aware RCA; LLM invoked on 7.3% of events. Diagnosis is one part of recovery; modalities inferred loosely; LLM name and Table I not in digest.",
+    "gemini_notes": "Not duplicate of n=90. Non-peer-reviewed SSRN preprint. ARG routes 7.3% events to GPT-4o (87.7% cost cut). Synthetic evaluation; repo anonymized. Documents compound lag and 5.4% LLM migration errors."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105053016366",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105053016366.txt",
+  "chars": 29361,
+  "title": "RCAgentOps: Evidence-Grounded LLM Agents for Root Cause Analysis in AIOPs",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE EC1",
+    "claude_notes": "LLM plans typed tool calls/drafts hypotheses; deterministic scoring and rule-based critic agent (could be WORKFLOW). Digest truncated: eval only one table; baselines are simple rankers.",
+    "gemini_notes": "Proposes an LLM agent framework, but Sec. IV.A and V.A evaluate only a deterministic statistical/rule-based prototype; no LLM is named or run, and baselines are self-ablations. | Sec. IV.A and V.A state RCAgentOps is implemented and evaluated as a deterministic tool-mediated prototype (Eq. 1 scoring and rule-based critic) with no LLM specified or evaluated."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105019053875",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105019053875.txt",
+  "chars": 129285,
+  "title": "LogEval: A comprehensive benchmark suite for LLMs in log analysis",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045053959",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045053959.txt",
+  "chars": 99277,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "acm:10.1145/3797069",
+  "txt": "data/fulltext/txt/acm_10.1145_3797069.txt",
+  "chars": 85191,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2506.02490",
+  "txt": "data/fulltext/txt/arxiv_2506.02490.txt",
+  "chars": 77598,
+  "title": "Simplifying Root Cause Analysis in Kubernetes with StateGraph and LLM",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047327449",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047327449.txt",
+  "chars": 73597,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105026748469",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105026748469.txt",
+  "chars": 67925,
+  "title": "AetherLog: Log-based Root Cause Analysis by Integrating Large Language Models with Knowledge Graphs",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/ICNP70509.2026.11783034",
+  "txt": "data/fulltext/txt/ieee_10.1109_ICNP70509.2026.11783034.txt",
+  "chars": 64445,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2407.08694",
+  "txt": "data/fulltext/txt/arxiv_2407.08694.txt",
+  "chars": 54206,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105044279003",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105044279003.txt",
+  "chars": 46802,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105040574472",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105040574472.txt",
+  "chars": 36000,
+  "title": "LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047323842",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047323842.txt",
+  "chars": 32655,
+  "title": "KubeAIOps: An AIOps Framework for Proactive Anomaly and Incident Detection and Root Cause Analysis in Kubernetes",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2512.19697",
+  "txt": "data/fulltext/txt/arxiv_2512.19697.txt",
+  "chars": 28140,
+  "title": "Automated Fault Detection in 5G Core Networks Using Large Language Models",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041631225",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105041631225.txt",
+  "chars": 20781,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

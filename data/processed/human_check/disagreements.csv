@@ -1,0 +1,6 @@
+record_id,claude,human,resolution,note
+arxiv:2607.22948,KEEP,DROP,,
+arxiv:2609.00050,DROP,KEEP,,
+scopus:2-s2.0-105034896675,KEEP,DROP,,
+scopus:2-s2.0-105038369111,KEEP,DROP,,
+scopus:2-s2.0-105051316914,KEEP,DROP,,

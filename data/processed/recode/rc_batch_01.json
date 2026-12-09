@@ -1,0 +1,217 @@
+[
+ {
+  "record_id": "acm:10.1145/3808143",
+  "txt": "data/fulltext/txt/acm_10.1145_3808143.txt",
+  "chars": 87404,
+  "title": "StepFly: Agentic Troubleshooting Guide Automation for Incident Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "TRIAGE",
+    "gemini": "RCL",
+    "claude_notes": "TSG-to-DAG scheduler-executor with query plugins; success = path and diagnostic conclusion match. Telemetry types queried not specified in digest. Task could also be E2E.",
+    "gemini_notes": "Deployed prototype at Microsoft (>170 monitors, >70 teams) cut median mitigation time by ~34%. Parallelization requires manual SRE TSG revision and can increase tokens if early steps succeed."
+   },
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "TSG-to-DAG scheduler-executor with query plugins; success = path and diagnostic conclusion match. Telemetry types queried not specified in digest. Task could also be E2E.",
+    "gemini_notes": "Deployed prototype at Microsoft (>170 monitors, >70 teams) cut median mitigation time by ~34%. Parallelization requires manual SRE TSG revision and can increase tokens if early steps succeed."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:b6e880ef05be2fb91535173ac0340fd9891b814b",
+  "txt": "data/fulltext/txt/s2_b6e880ef05be2fb91535173ac0340fd9891b814b.txt",
+  "chars": 81089,
+  "title": "PACE: Prompting and Augmentation for Calibrated Confidence Estimation with GPT-4 in Cloud Incident Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE DUP",
+    "claude_notes": "Confidence estimation for LLM-generated cloud incident root causes (COE + RCE scores, RAG over history). Digest omits numeric results. arXiv 2309.05833 (PACE-LM). Task coded RCL loosely (root-cause generation).",
+    "gemini_notes": "Duplicate of n=29 (scopus:2-s2.0-85199101710) and n=306 (arxiv:2309.05833); arXiv:2309.05833v3 preprint of FSE'24 LM-PACE paper with identical authors, dataset, and Table 2 ECE results. | Page 1 and Table 2: arXiv:2309.05833v3 by Zhang et al. is identical to n=306 and the preprint of n=29 (FSE'24 LM-PACE, Table 1)."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048597435",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048597435.txt",
+  "chars": 80605,
+  "title": "CAUSALDX: Diagnosing Long-Tail and Cascading Cloud Incidents With LLM-Guided Causal Reasoning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "E2E",
+    "claude_notes": "Anomaly-granular causal graph + AGRCS (expert rules + LLM agents) + variational self-verification (-17.9% hallucinated FPs). Spark-workload focus; modalities not explicit in digest; result tables missing.",
+    "gemini_notes": "Combines rule-based warm-start, multi-agent causal graph search (AGRCS), and ELBO self-verification (17.9% fewer false positives). Median latency 582s, cost $2.23/incident. Private Tencent Spark dataset; no public code/data."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035497973",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035497973.txt",
+  "chars": 58257,
+  "title": "Between Promise and Pain: The Reality of Automating Failure Analysis in Microservices with LLMs",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NA",
+    "gemini": "AGENT",
+    "claude_notes": "Empirical study of RCA agent failure modes (hallucinated API calls, inconsistent tool use, disruptive actions); also preliminary Q&A benchmark. Digest has no EVAL section: quantitative results missing.",
+    "gemini_notes": "Catalogs good/bad/ugly agent behaviors on AIOpsLab (only 4 fault cases in Table 4): >4x invalid tool calls in failures, 5x tokens/step on MongoDB startup false positives, shallow fixes."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2507.22800",
+  "txt": "data/fulltext/txt/arxiv_2507.22800.txt",
+  "chars": 57392,
+  "title": "The Multi-Agent Fault Localization System Based on Monte Carlo Tree Search Approach",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "KnowledgeMind: MCTS service-by-service exploration with rule-based knowledge-base rewards; ~one-tenth context length. Baselines CoT, mABC, RCAgent (reimplemented), Direct. Table IV numbers not in digest.",
+    "gemini_notes": "MCTS over Fault Mining Tree cuts max tokens/step (4362 vs 34348 for mABC) but increases latency (134s vs 94s); baselines re-implemented with added anomaly detectors; no code released."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105040826003",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105040826003.txt",
+  "chars": 34555,
+  "title": "Autonomous Performance Diagnosis Using LLMBased Agents in Cloud-Scale Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "E2E",
+    "claude_notes": "LLM model not named; only weak baselines (threshold, rule-based). Abstract and Table IV differ (rule-based MTTR 14.2). Telemetry table content missing in digest.",
+    "gemini_notes": "Severe quality caveats: no LLM model or dataset size specified, accuracy figures only in Abstract/3D plot, malformed Eq. 4, and several unrelated citations (e.g., medical/VR)."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779603",
+  "txt": "data/fulltext/txt/ieee_10.1109_GAISS66401.2026.11779603.txt",
+  "chars": 34151,
+  "title": "AI-Powered DevOps Troubleshooting Assistant Using RAG and Infrastructure Log Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NONAGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Headline metrics measure retrieval (keyword-based construction), not diagnosis accuracy; only 50 responses rubric-scored. Case source unclear.",
+    "gemini_notes": "Custom non-public testbed; Table III sums to 290 cases vs. 250 elsewhere; intermediate ablations identical (0.458 Precision); LLM output scored by automated proxy rubric only (Kappa 0.0)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:ba860412dba54b4dac209c0758990b8240360522",
+  "txt": "data/fulltext/txt/s2_ba860412dba54b4dac209c0758990b8240360522.txt",
+  "chars": 110794,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105036190435",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105036190435.txt",
+  "chars": 109806,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047324898",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047324898.txt",
+  "chars": 81070,
+  "title": "Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85191980033",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85191980033.txt",
+  "chars": 80683,
+  "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:8911df41ea8ffb0674bb0b78bb435afc1c638e3a",
+  "txt": "data/fulltext/txt/s2_8911df41ea8ffb0674bb0b78bb435afc1c638e3a.txt",
+  "chars": 70529,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045822904",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045822904.txt",
+  "chars": 70491,
+  "title": "Leveraging LLMs for Alert Summarization and Mitigation Plan Generation",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046382302",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105046382302.txt",
+  "chars": 61685,
+  "title": "Expansion-Contraction: A Multi-Agent Graph Traversal Pattern for Compound AI Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105021332562",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105021332562.txt",
+  "chars": 61258,
+  "title": "Leveraging multi-agent framework for root cause analysis",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:3603c3c80d2602e0820335d99e40ad01fe049243",
+  "txt": "data/fulltext/txt/s2_3603c3c80d2602e0820335d99e40ad01fe049243.txt",
+  "chars": 41451,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105003628099",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105003628099.txt",
+  "chars": 41145,
+  "title": "Diagnosing and Resolving Cloud Platform Instability with Multi-modal RAG LLMs",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779559",
+  "txt": "data/fulltext/txt/ieee_10.1109_GAISS66401.2026.11779559.txt",
+  "chars": 31328,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047904424",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047904424.txt",
+  "chars": 31180,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

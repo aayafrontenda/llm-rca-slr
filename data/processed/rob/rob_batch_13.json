@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105010564038",
+  "title": "Leveraging Large Language Model for Intelligent Log Processing and Autonomous Debugging in Cloud AI Platforms",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105010564038.txt",
+  "chars": 18702,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Loghub",
+  "metrics": "fault location accuracy, log analysis throughput, debugging recovery time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105043765429",
+  "title": "ORACL: Optimized Reasoning for Autoscaling via Chain of Thought with LLMs for Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105043765429.txt",
+  "chars": 65102,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "Murphy dataset on Hotel Reservation (RCA); Sock-Shop, Train-Ticket (autoscaling); 80GB curated traces/metrics",
+  "metrics": "RCA accuracy; QoS; training speedup"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105038687913",
+  "title": "LLM-based AIOps via Log Prioritization in Air-Gapped Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105038687913.txt",
+  "chars": 33419,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (production logs, air-gapped GPU cluster of 46 hosts, 24,452,958 lines, 12.8 GB)",
+  "metrics": "log/event volume reduction, LLM token reduction"
+ },
+ {
+  "record_id": "arxiv:2605.02906",
+  "title": "OpsLLM: Construction of Large Language Model for Software Operations with Multi-stage Learning",
+  "txt": "data/fulltext/txt_noref/arxiv_2605.02906.txt",
+  "chars": 54769,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "fault injection on Online Boutique (Easy/Mid); AIOps2025 Track 1 (Hard RCA); OpsEval (QA)",
+  "metrics": "accuracy (faulty component and fault type)"
+ },
+ {
+  "record_id": "s2:88d73fb8ee477b543c36ee8e107c90d7fd7951be",
+  "title": "ORCA: Observability-Grounded Program Repair for Microservice Incidents",
+  "txt": "data/fulltext/txt_noref/s2_88d73fb8ee477b543c36ee8e107c90d7fd7951be.txt",
+  "chars": 56265,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "575-case benchmark: 200 synthetic code (Online Boutique, Train-Ticket, RCAEval-style), 225 synthetic config (DeathStarBench, OpenTelemetry Demo, TiDB operator), 150 real-incident (56 reproduced + 94 mutations)",
+  "metrics": "file-level localization (File hit), patch validity, syntactic/semantic correctness, test-oracle integrity, telemetry replay (strict/mitigated), token cost"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105013968355",
+  "title": "A Multimodal Intelligent Change Assessment Framework for Microservice Systems Based on Large Language Models",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105013968355.txt",
+  "chars": 65135,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "deployed;prod-replay;testbed",
+  "datasets": "D1 private e-commerce microservice system (54 change cases); D2 Hipster Shop with injected changes (364 instances)",
+  "metrics": "precision, recall, F1 (ECD), weighted average F1 (FT), TopK and AVG@5 (RCCA)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055088475",
+  "title": "KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055088475.txt",
+  "chars": 61717,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Kuaishou, 300 real failures, nine failure types, Oct 2025-Mar 2026)",
+  "metrics": "AC@k, Avg@k, end-to-end latency, readability/usefulness ratings"
+ },
+ {
+  "record_id": "arxiv:2501.06706",
+  "title": "AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds",
+  "txt": "data/fulltext/txt_noref/arxiv_2501.06706.txt",
+  "chars": 50520,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab benchmark (48 problems; HotelReservation, SocialNetwork)",
+  "metrics": "Accuracy per task (detection, localization Acc@1/Acc@3, RCA, mitigation), time, steps, tokens"
+ },
+ {
+  "record_id": "s2:a286c7592d3ffe24065dfd82fa6e5bfdca833fae",
+  "title": "Heterogeneous Syslog Analysis: There Is Hope",
+  "txt": "data/fulltext/txt_noref/s2_a286c7592d3ffe24065dfd82fa6e5bfdca833fae.txt",
+  "chars": 36224,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private: ~196 thousand unique syslog messages from LANL Darwin heterogeneous test-bed cluster",
+  "metrics": "classification accuracy, explainability, inference time"
+ },
+ {
+  "record_id": "s2:829d1b23a7e057df4122910086b7417aa1d55a4a",
+  "title": "R-Log: Incentivizing Log Analysis Capability in LLMs via Reasoning-based Reinforcement Learning",
+  "txt": "data/fulltext/txt_noref/s2_829d1b23a7e057df4122910086b7417aa1d55a4a.txt",
+  "chars": 63148,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "LogLM open-source training data (2600+ samples); HDFS, Hadoop, Zookeeper, BGL, HPC, Linux, Proxifier (log parsing); real-world logs",
+  "metrics": "RandIndex, variable-level F1 (parsing), Precision/Recall/F1 (anomaly detection), task scores for interpretation subtasks"
+ },
+ {
+  "record_id": "ieee:10.1109/ICOSICS70095.2026.11746726",
+  "title": "Agentic Generative AI Framework for Intelligent Mainframe Operations with Policy-Governed Autonomous Incident Resolution and Self-Healing",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_ICOSICS70095.2026.11746726.txt",
+  "chars": 39631,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "synthetic telemetry corpus (z/OS batch, CICS, DB2, MQ); held-out test set n = 1,220",
+  "metrics": "MTTD, MTTR, incident-classification accuracy, RCA accuracy, policy-compliance accuracy, latency"
+ },
+ {
+  "record_id": "arxiv:2507.22800",
+  "title": "The Multi-Agent Fault Localization System Based on Monte Carlo Tree Search Approach",
+  "txt": "data/fulltext/txt_noref/arxiv_2507.22800.txt",
+  "chars": 47668,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "AIOPS 2022 (dataset A, 167 faults); TrainTicket (dataset B, 165 faults)",
+  "metrics": "fault service localization (FL), fault type localization (FT@k)"
+ },
+ {
+  "record_id": "arxiv:2605.03505",
+  "title": "LATS-RCA: Language Agent Tree Search for Root Cause Analysis in Microservices",
+  "txt": "data/fulltext/txt_noref/arxiv_2605.03505.txt",
+  "chars": 40865,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "LO2 (lo2-sample, 100 anomaly cases, 53 failure types); private (Zoner Oy production incidents)",
+  "metrics": "diagnostic accuracy, API calls, token consumption, wall-clock runtime, hypotheses explored, evidence items"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105004049947",
+  "title": "Anomaly Detection and Root Cause Analysis in Cloud-Native Environments Using Large Language Models and Bayesian Networks",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105004049947.txt",
+  "chars": 62860,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "Sock Shop on Kubernetes/Istio (EKS) with Chaos Mesh fault injection and Locust load",
+  "metrics": "accuracy, precision, recall, F1"
+ }
+]

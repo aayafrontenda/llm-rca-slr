@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-85215513082",
+  "title": "Building AI Agents for Autonomous Clouds: Challenges and Design Principles",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85215513082.txt",
+  "chars": 35490,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab prototype (live services, chaos-engineering fault injection)",
+  "metrics": "Success, Time-to-Detect (TTD), Time-to-Mitigate (TTM), efficiency (interactions, cost)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055175555",
+  "title": "OpsAgent: An Evolving Multi-agent System for Incident Management in Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055175555.txt",
+  "chars": 60145,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "OpenRCA (335 cases; Telecom, Bank, Market); Lenovo production deployment",
+  "metrics": "Correct, Partial (Top-1 match over AD/FT/RCL subtasks), s/case"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055062422",
+  "title": "eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055062422.txt",
+  "chars": 56544,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (Microsoft IcM, 180K historical incidents, 2900 test incidents)",
+  "metrics": "GPT-4-as-judge score (1-5), human evaluation (accuracy, readability)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105022650427",
+  "title": "Autonomous Recovery and Monitoring in AI Workflows with Generative AI",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105022650427.txt",
+  "chars": 23983,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "synthetic fault injection on Kubernetes (3 unnamed AI workflows: image classification, NLP, recommendation)",
+  "metrics": "Precision, Recall, F1-Score, MTTD, MTTR, Resource-Utilization Efficiency, Throughput (Sustained, Spiked)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105026991512",
+  "title": "GALR: Graph-Based Root Cause Localization and LLM-Assisted Recovery for Microservice Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105026991512.txt",
+  "chars": 61005,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "Customer Service; Power Grid Resource; SockShop (local Kubernetes + Chaos-Mesh)",
+  "metrics": "Top-1, Top-3, Top-10, MRR; recovery correctness"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041631225",
+  "title": "PRISM: Pipeline for Root-cause Investigation via Specialized Multi-agents",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105041631225.txt",
+  "chars": 18751,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own Online Boutique dataset (16 fault scenarios, 4 categories; Prometheus, Loki, Tempo)",
+  "metrics": "service localization accuracy, fault type classification accuracy"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035834757",
+  "title": "Integrating Large Language Models with Cloud-Native Observability for Automated Root Cause Analysis and Remediation",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035834757.txt",
+  "chars": 33346,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "Train-Ticket public fault injection dataset; Online Boutique (injected failures); 150 failure scenarios, 8 types",
+  "metrics": "precision, recall, F1, accuracy, MTTR, automation rate, CPU/memory overhead"
+ },
+ {
+  "record_id": "s2:f240457796eb761ca6c49dcbe6ae6a3ccea0ee73",
+  "title": "LLM-Driven Root Cause Analysis for Distributed System Incidents: A Reproducible Framework",
+  "txt": "data/fulltext/txt_noref/s2_f240457796eb761ca6c49dcbe6ae6a3ccea0ee73.txt",
+  "chars": 28885,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "120 injected scenarios (Google Hipster Shop, Istio, Chaos Mesh; six fault categories)",
+  "metrics": "Top-1, Top-3 RCA accuracy, time-to-diagnosis, blind SRE human evaluation"
+ },
+ {
+  "record_id": "arxiv:2610.08622",
+  "title": "Agentic RCA for Internet-Scale Services Using Constrained Creativity",
+  "txt": "data/fulltext/txt_noref/arxiv_2610.08622.txt",
+  "chars": 57817,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;testbed;benchmark",
+  "datasets": "OpenRCA Market-CB1, Bank, Telecom; ORCA-bench; custom DeathStarBench Social Network with simulated clients (64 incidents)",
+  "metrics": "Accuracy@k,i, cost per incident"
+ },
+ {
+  "record_id": "arxiv:2508.01136",
+  "title": "DBAIOps: A Reasoning LLM-Enhanced Database Operation and Maintenance System using Knowledge Graphs",
+  "txt": "data/fulltext/txt_noref/arxiv_2508.01136.txt",
+  "chars": 76259,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "own anomaly scenarios on Oracle (178), MySQL (114), PostgreSQL (127), DM8 (139); ground truth from DBA O&M reports",
+  "metrics": "precision, F1-score, root cause accuracy, human evaluation accuracy (HEval)"
+ },
+ {
+  "record_id": "s2:138ff0e55b02c1616118cfb8b4c0ae9e03b52092",
+  "title": "AgentFM: Role-Aware Failure Management for Distributed Databases with LLM-Driven Multi-Agents",
+  "txt": "data/fulltext/txt_noref/s2_138ff0e55b02c1616118cfb8b4c0ae9e03b52092.txt",
+  "chars": 19741,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "Apache IoTDB with 10 manually injected anomaly types (private)",
+  "metrics": "Precision, Recall, F1 (anomaly detection, failure diagnosis); manual review of mitigation"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045858576",
+  "title": "Aloha: Localizing Batch Failures in Large-scale Cloud Systems via Contrast Analysis and Human-in-the-Loop Agent",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045858576.txt",
+  "chars": 46292,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (real-world batch failure cases, Microsoft cloud)",
+  "metrics": "qualitative case walkthroughs and engineer feedback"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105032065939",
+  "title": "Digital Twin and LLM Assisted Online Diagnosis in Microservices Based Enterprise Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105032065939.txt",
+  "chars": 52709,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "synthetic 26-microservice online shopping platform (extended microservices-demo) on Kubernetes/Istio with injected network, configuration, data-corruption faults",
+  "metrics": "fault categorization accuracy, number of tests vs ideal, CPU/memory/storage overhead"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045025735",
+  "title": "Hypothesize-Then-Verify: Speculative Root Cause Analysis for Microservices with Pathwise Parallelism",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045025735.txt",
+  "chars": 21036,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "AIOps 2022",
+  "metrics": "Recall@1, Recall@3, Recall@5, MRR, speed (s/q)"
+ }
+]

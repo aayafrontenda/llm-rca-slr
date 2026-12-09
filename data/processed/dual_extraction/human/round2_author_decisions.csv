@@ -1,0 +1,2 @@
+record_id,field,final,reason,by,confirmed_by
+scopus:2-s2.0-105041760101,eval_setting,prod-replay (prod-replay),"Table I reports MTTR for every model, baselines and ablations included (QwenRCA 11.0, Llama-3-70B 17.5, DeepRCA 38.2 ...), so the 'Production deployment reduced MTTR by 74% (42->11 minutes)' figure comes from the offline test split (Sec. IV-A: 18,000 labeled incidents, 70/15/15 split); no outcome of live use (period, live incidents, users) is reported. Rule: claims are not evidence.",A,

@@ -1,0 +1,225 @@
+[
+ {
+  "record_id": "s2:60a55104b3f86f40baeba9c4fc4481ebd259b762",
+  "txt": "data/fulltext/txt/s2_60a55104b3f86f40baeba9c4fc4481ebd259b762.txt",
+  "chars": 67450,
+  "title": "LogLM: From Task-Based to Instruction-Based Automated Log Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "E2E",
+    "claude_notes": "Borderline: multi-task log LLM; RCA/solution capability judged by text overlap only. Deployment includes fault diagnosis via API log retrieval. Benchmark names and numbers not in digest.",
+    "gemini_notes": "Unified instruction-tuned LLM outperforms task-specific baselines and generalizes to unseen tasks (10/12 wins). Caveat: RCA/solution evaluated on only 76 Stack Overflow Apache Q&As via n-gram metrics; no cost/latency."
+   },
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Borderline: multi-task log LLM; RCA/solution capability judged by text overlap only. Deployment includes fault diagnosis via API log retrieval. Benchmark names and numbers not in digest.",
+    "gemini_notes": "Unified instruction-tuned LLM outperforms task-specific baselines and generalizes to unseen tasks (10/12 wins). Caveat: RCA/solution evaluated on only 76 Stack Overflow Apache Q&As via n-gram metrics; no cost/latency."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:e7b7fd159e08464387a463af64801759653ab155",
+  "txt": "data/fulltext/txt/s2_e7b7fd159e08464387a463af64801759653ab155.txt",
+  "chars": 82126,
+  "title": "Multi-Agent Collaborative Framework for Intelligent IT Operations: An AOI System with Context-Aware Compression and Dynamic Task Scheduling",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE DUP",
+    "claude_notes": "Observer/Probe/Executor agents with hierarchical memory compression. LLM backbone and baseline details not in digest; how diagnosis is scored on Loghub logs unclear.",
+    "gemini_notes": "Duplicate of n=314 (s2:ab991cd3630dedc3b6c399ae88403bc6fcee0fe4); identical PDF (arXiv:2512.13956v4) under earlier title in manifest. | Page 1: 387.pdf and 314.pdf are identical copies of arXiv:2512.13956v4 by Bai et al. (2026), making n=387 a duplicate of n=314."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105029560946",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105029560946.txt",
+  "chars": 76069,
+  "title": "Towards enterprise-specific question-answering for IT operations and maintenance based on retrieval-augmented generation mechanism",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "RAG QA over enterprise documents for O&M; mostly knowledge acquisition, troubleshooting answers from corpora, not diagnosis from runtime telemetry -> EC2 (Q&A rule). Borderline.",
+    "gemini_notes": "Covers log-based RCA troubleshooting (83 eval cases) with resolution guidance plus knowledge QA (236). Private cloud data; LLM-as-judge (GPT-4/5) only, no human eval or AIOps baselines. | Sec. 4.1-4.2, Table 2 & Table 8: Fine-tuned Qwen-14b-Base RAG system performs log-based root cause analysis and localization on enterprise cloud troubleshooting tasks (GPT-4 score 6.74)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:e4dc22325ffdd9f8f103868a5bf7ab36a41de172",
+  "txt": "data/fulltext/txt/s2_e4dc22325ffdd9f8f103868a5bf7ab36a41de172.txt",
+  "chars": 61274,
+  "title": "Using Large Language Models to Support Automation of Failure Management in CI/CD Pipelines: A Case Study in SAP HANA",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "CI/CD (Jenkins) build-failure management for SAP HANA delivery: console logs of failed builds, solutions include code modifications; development-time pipeline, not runtime ops. Borderline; 97.4% error-location accuracy, 92.1% exact solutions.",
+    "gemini_notes": "SAP HANA Jenkins CI/CD case study; RQ2 uses function-calling agent, RQ3 single-call RAG workflow. Historical records help most; combining all knowledge slightly hurts (69 vs 70 exact). | Sec. III-C/III-E, Fig. 3/7, Sec. IV-B/IV-C, Table I: GPT-4o agent and RAG workflow diagnose 76 production SAP HANA Jenkins CI/CD failures from console logs."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:7296fb174ef32b89e065d263e773ded2b10e7c10",
+  "txt": "data/fulltext/txt/s2_7296fb174ef32b89e065d263e773ded2b10e7c10.txt",
+  "chars": 54734,
+  "title": "Automated Processing of SAP Solution Manager Error Notifications Using Large Language Models: A RAG-Based Platform",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "TRIAGE",
+    "gemini": "E2E",
+    "claude_notes": "Paper in Turkish. RAG resolution recommendations for SAP SolMan monitoring alerts (ERP landscape); borderline system type and diagnosis depth. Authors call results preliminary pilot/simulation.",
+    "gemini_notes": "On-premise RAG for Turkish/English SAP alerts. Major reporting inconsistencies between Sec. IV.A/Table III (n=60, 28 docs, 218.5s) and Sec. III.D/Table II (n=217, 500 docs, 28.2s); no control group."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105050626478",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105050626478.txt",
+  "chars": 37610,
+  "title": "Capto: End-To-End Assurance for LLM Training and Inference in Datacenters",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE EC1",
+    "claude_notes": "Cross-layer telemetry, Granger causality ranking plus LLM few-shot troubleshooting (Shan et al. mechanism); LLM role thin. Digest METHOD nearly empty; only qualitative comparison with MicroRCA.",
+    "gemini_notes": "Abstract mentions LLM-driven reasoning, but Sec. II RCA uses only Granger causality, domain map tables, Pearson correlation, and PageRank; cites [5] once without naming or evaluating any LLM. | Sec. II.B.2, Fig. 1, Table I: RCA uses temporal dependency graph, Granger causality, domain tables, and PageRank with no LLM component; Sec. III.B only cites [5] once without LLM evaluation."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779672",
+  "txt": "data/fulltext/txt/ieee_10.1109_GAISS66401.2026.11779672.txt",
+  "chars": 33795,
+  "title": "Retrieval-Augmented Generation for Automated Incident Diagnosis in Cloud-Native DevOps Environments",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "TRIAGE",
+    "gemini": "RCL",
+    "claude_notes": "RAG over tickets/runbooks/post-mortems + LLM triage statement. Ablation: semantic chunking -10.9 pp, re-ranking -7.7 pp. Hallucination not measured. Weak runtime telemetry (alerts/tickets only).",
+    "gemini_notes": "Mentions Claude 3 Opus and Llama 3.1 70B in Sec. III-A without reporting their results; no per-dataset breakdown; text-only RAG (no raw metrics/traces); p95 latency 3,521 ms."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2603.00468",
+  "txt": "data/fulltext/txt/arxiv_2603.00468.txt",
+  "chars": 116758,
+  "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105053403222",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105053403222.txt",
+  "chars": 105902,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:f96792115efcc2c0708358214897f9639576e62e",
+  "txt": "data/fulltext/txt/s2_f96792115efcc2c0708358214897f9639576e62e.txt",
+  "chars": 83543,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055169307",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055169307.txt",
+  "chars": 79830,
+  "title": "OpsLens: Runbook-Free Root Cause Analysis via Multi-agent Collaboration and Tool Management",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:8f6b4e167907c65f98409844c7e56107e7234bbf",
+  "txt": "data/fulltext/txt/s2_8f6b4e167907c65f98409844c7e56107e7234bbf.txt",
+  "chars": 72383,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2501.06706",
+  "txt": "data/fulltext/txt/arxiv_2501.06706.txt",
+  "chars": 69328,
+  "title": "AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051029887",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051029887.txt",
+  "chars": 62773,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048949930",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048949930.txt",
+  "chars": 58295,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:ac72fa1b2180bcb67f528abfe4306de97f62e523",
+  "txt": "data/fulltext/txt/s2_ac72fa1b2180bcb67f528abfe4306de97f62e523.txt",
+  "chars": 44184,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048605890",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048605890.txt",
+  "chars": 39305,
+  "title": "VerifyRCA: LLM-Guided but Evidence-Verified Root Cause Analysis for Microservice Backends",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046390618",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105046390618.txt",
+  "chars": 31633,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:921accbc1f2f2ead14070f54e808d0319080a894",
+  "txt": "data/fulltext/txt/s2_921accbc1f2f2ead14070f54e808d0319080a894.txt",
+  "chars": 29161,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037878701",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105037878701.txt",
+  "chars": 17570,
+  "title": "Agentic Correlation Engine: Dynamic Incident Generation Based on Knowledge Graphs",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

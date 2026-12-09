@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\caption{Inclusion and exclusion criteria (screening protocol v2). Records had to meet IC1--IC3; the first applicable exclusion code was recorded.}
+\label{tab:criteria}
+\small
+\begin{tabularx}{\linewidth}{l >{\raggedright\arraybackslash}X}
+\toprule
+Code & Criterion \\
+\midrule
+\multicolumn{2}{l}{\textit{Inclusion (all must hold)}} \\
+IC1 & A generative LLM or LLM-based agent is a core part of the method, or the object of the benchmark or empirical study. Encoder-only models (e.g., BERT) used only to embed logs do not qualify. \\
+IC2 & The task is failure diagnosis: root cause analysis, fault localization, failure-type identification, technical incident triage, or end-to-end diagnosis and mitigation. \\
+IC3 & The target is a cloud, microservice, distributed or online-service software system (including Kubernetes platforms, AI/GPU clusters, running data pipelines and cloud databases), and the input is runtime operational data. \\
+\midrule
+\multicolumn{2}{l}{\textit{Exclusion (any one)}} \\
+EC1 & Without the use of LLM components (classical ML, deep learning, GNN, causal discovery or statistics only). \\
+EC2 & Not a diagnosis task (anomaly detection only, log parsing only, autoscaling, scheduling, summarisation only, help-desk routing, security/CTI, offline database tuning). \\
+EC3 & Not a software/cloud system (industrial equipment, power grids, vehicles, telecom radio networks). \\
+EC4 & Development-time debugging without runtime data (test-based fault localization, program repair). \\
+EC5 & Failure analysis of general-purpose LLM agents outside cloud operations. \\
+EC6 & Not a research contribution (front matter, keynote, tutorial, abstract only). \\
+EC7 & Conceptual paper without empirical evaluation. \\
+\midrule
+SEC & Secondary study (survey, SoK, mapping study): excluded from the corpus, used in Table~\ref{tab:surveys}. \\
+\bottomrule
+\end{tabularx}
+\end{table}

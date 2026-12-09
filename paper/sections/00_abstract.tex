@@ -1,0 +1,14 @@
+% Abstract, included from main.tex inside \begin{abstract} ... \end{abstract}. Target 200--250 words.
+Diagnosing failures in cloud and microservice systems requires engineers to find a root cause in heterogeneous telemetry
+under time pressure. Since 2023, large language models (LLMs) and LLM-based agents have been applied to this task at a rapidly
+growing rate, but the literature has not been reviewed systematically. We report a PRISMA 2020 systematic review of LLM-based
+failure diagnosis. We searched five sources (Scopus, Web of Science, IEEE Xplore, ACM Digital Library and arXiv) and complemented
+the search with citation searching. Title and abstract screening was assisted by an LLM and validated against the authors'
+decisions on a 20\% sample, and data were extracted independently by two models, with disagreements adjudicated by the authors.
+We include \nCorpus{} primary studies published between 2023 and November 2026 and classify them by architectural paradigm
+(non-agentic, workflow-guided, autonomous agents, and hybrids with graph or causal models) and operational task (triage, root
+cause localization, end-to-end diagnosis). Hybrids are the largest group and dominate localization, while autonomous agents
+grew fastest and matched hybrids in 2026. Structured knowledge such as operating procedures and dependency graphs carries much
+of the reported accuracy. Evaluation is fragmented: only \nEvalDeployedPct\% of the studies report outcomes of real production use, most use
+private data or one-off testbeds, metrics differ, and few
+artefacts are released, so reported results are not comparable. Empirical studies report low scores on realistic benchmarks, mainly because of poor handling of evidence, such as unfinished investigations, misinterpretation and anchoring on prominent symptoms; there is also a gap between diagnosis and safe mitigation. The paper ends with an outline for future research centred on comparable, process-aware evaluation and on diagnosis that is verified and supervised by humans.

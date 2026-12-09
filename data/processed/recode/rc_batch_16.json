@@ -1,0 +1,226 @@
+[
+ {
+  "record_id": "s2:39811762a19327ada4fc5291b2f7f57deee75a8c",
+  "txt": "data/fulltext/txt/s2_39811762a19327ada4fc5291b2f7f57deee75a8c.txt",
+  "chars": 95552,
+  "title": "Towards Robust LLM Post-Training: Automatic Failure Management for Reinforcement Fine-Tuning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "RFT-FM diagnoses RL fine-tuning training-dynamics faults with non-LLM fingerprinting; LLM only does diagnosis-conditioned remediation (pure-remediation rule). Training-algorithm faults, not system runtime faults. RFT-FaultBench.",
+    "gemini_notes": "LLM (qwen-plus) used only in remediation agent; detection/diagnosis are non-LLM. Remediation unstable (overall MSC -5.84%). Method formulas in Sec. V are high-level; base RFT model unnamed. | Sec. V & VI-A: RFT-FM diagnoses 16 OpenRLHF GPU training faults from telemetry and uses a qwen-plus agent for closed-loop remediation (Tables IV\u2013V)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:9348e92bb109ec26b7efdfbe33067c2a95bed911",
+  "txt": "data/fulltext/txt/s2_9348e92bb109ec26b7efdfbe33067c2a95bed911.txt",
+  "chars": 91911,
+  "title": "Dasheng: LLM-powered Reliability Engineering Assistant for Cloud Overlay Networks",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "State-machine tool selection plus expert-experience library mapping anomaly items to root causes and resolutions; tasks include alert triage, change risk, failure recovery. Virtual overlay network, not RAN.",
+    "gemini_notes": "Deployed 2 years at Alibaba Cloud (1,450 engineers, 139 MCP tools); no external LLM-agent baseline comparison; notes dead loops, long-prompt attention degradation, and missing tenant topology."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:8afcd11c1565e0cfa4bba0059d6b07527d2c061c",
+  "txt": "data/fulltext/txt/s2_8afcd11c1565e0cfa4bba0059d6b07527d2c061c.txt",
+  "chars": 68814,
+  "title": "HG-InsightLog: Context Prioritization and Reduction for Question Answering with Non-Natural Language Construct Log Data",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "General log question answering (fact, summarization, temporal, analytical, causal...) on OpenSSH/Zookeeper/Journal logs; diagnosis is only one question category, not the target task. Borderline per Q&A grey-zone rule.",
+    "gemini_notes": "Hypergraph + multi-step PPR reduces context to 11.2K tokens (75.6s/query) preserving temporal order. QA pairs are GPT-4o-generated (8,427) plus 30 expert complex queries per dataset; no code/data released. | Sec. 3.2-3.5 & Tables 1-3, 8-9: hypergraph and multi-step PPR retrieve temporal log context for Llama3.1-8B/Mistral-7B/GPT-4o RCA QA on ZooKeeper, OpenSSH, and Journal logs."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2508.02721",
+  "txt": "data/fulltext/txt/arxiv_2508.02721.txt",
+  "chars": 67569,
+  "title": "Blueprint First, Model Second: A Framework for Deterministic LLM Workflow",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "General deterministic-workflow agent framework evaluated on TravelPlanner/ScienceWorld/ALFWorld; Java OOM and Android crash-triage production diagnosis appear only as anecdotal case studies (~5 vs ~30 min to draft ticket).",
+    "gemini_notes": "General deterministic code-workflow framework evaluated on planning benchmarks (Sec. IV), with two Alibaba production incident-diagnosis deployments (Sec. V, Table VI); no controlled RCA benchmark or public code. | Sec. V and Table VI report two production incident-diagnosis deployments (Java OOM RCA on JVM fleet and Android crash triage) using deterministic blueprints with bounded LLM calls."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:a88be4cd93a0ff7ffae77d2f7db720b43e84010b",
+  "txt": "data/fulltext/txt/s2_a88be4cd93a0ff7ffae77d2f7db720b43e84010b.txt",
+  "chars": 48139,
+  "title": "FunPilot: Runtime Performance Diagnosis and Remediation for Serverless Applications with LLMs",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "FunPilot: serverless performance diagnosis + knob remediation, fast/slow path, LLM judge, guardrails. Borderline with config tuning (EC2) but diagnoses firing alerts/symptoms. Overconfidence main failure mode. Digest truncated mid-eval.",
+    "gemini_notes": "Fast/slow-path multi-agent design with tiered Cerebras/Google Cloud routing; 11.3% of knob updates briefly worsened alerts (mostly traffic shifts); smaller models failed; no LLM-agent baselines or code."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/ICOSICS70095.2026.11746726",
+  "txt": "data/fulltext/txt/ieee_10.1109_ICOSICS70095.2026.11746726.txt",
+  "chars": 45788,
+  "title": "Agentic Generative AI Framework for Intelligent Mainframe Operations with Policy-Governed Autonomous Incident Resolution and Self-Healing",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Mainframe (z/OS) enterprise ops, borderline IC3. 20-agent orchestration + RL remediation + policy engine. Synthetic data only; LLM model name cut off in digest.",
+    "gemini_notes": "Unnamed 7B LLM and generic baselines; evaluated only on synthetic mainframe data. Storage contention often mislabeled as CICS/DB2. Text/Fig. 4 mismatch on Conventional AIOps MTTD/MTTR."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2506.23322",
+  "txt": "data/fulltext/txt/arxiv_2506.23322.txt",
+  "chars": 24298,
+  "title": "GaussMaster: An LLM-based Database Copilot System",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "Demo paper: expert diagnosis trees guide LLM tool orchestration, root-cause report and repair for GaussDB. EVAL section essentially empty in digest; multi-agent only from Figure 1 label.",
+    "gemini_notes": "4-page demo paper for Huawei GaussDB; distinct from D-Bot (n=74). Reports tool invocation and Q&A metrics, but lacks end-to-end RCA accuracy, baseline comparisons, and limitations."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2605.09222",
+  "txt": "data/fulltext/txt/arxiv_2605.09222.txt",
+  "chars": 18785,
+  "title": "Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Krone-viz demo: HDFS log sequence anomaly detection, localizing abnormal log segments plus LLM explanation; no root cause/faulty-component diagnosis and no own evaluation (defers to Krone ICDE 2026).",
+    "gemini_notes": "4-page demo paper for KRONE-VIZ (UI for KRONE [4], ICDE 2026); showcases HDFS walkthrough with human-in-the-loop knowledge revision; no new experiments, cites [4] for evaluation. | Sec. 2.1\u20132.2 & Fig. 4: KRONE-VIZ combines pattern matching with selective LLM (ChatGPT 3.5) reasoning to detect, localize, and explain anomalies on HDFS logs."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010186300",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105010186300.txt",
+  "chars": 92170,
+  "title": "OPENRCA: CAN LARGE LANGUAGE MODELS LOCATE THE ROOT CAUSE OF SOFTWARE FAILURES?",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2607.22165",
+  "txt": "data/fulltext/txt/arxiv_2607.22165.txt",
+  "chars": 87529,
+  "title": "DBA-Bench: A Production-Fidelity Benchmark for LLM-Based Database Operations Agents",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2601.00339",
+  "txt": "data/fulltext/txt/arxiv_2601.00339.txt",
+  "chars": 75901,
+  "title": "Bio-inspired Agentic Self-healing Framework for Resilient Distributed Computing Continuum Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85198654519",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85198654519.txt",
+  "chars": 75461,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105044996144",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105044996144.txt",
+  "chars": 66355,
+  "title": "ProfRCA: LLM-Enabled Fine-Grained Root Cause Analysis with Continuous Profiling Data",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2611.19448",
+  "txt": "data/fulltext/txt/arxiv_2611.19448.txt",
+  "chars": 65412,
+  "title": "CLEW: Log-Anchored Backward Tracing for Root-Cause Code Localization",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:683ce48d4dd042be0cde1cb9c3dd0523cee195b5",
+  "txt": "data/fulltext/txt/s2_683ce48d4dd042be0cde1cb9c3dd0523cee195b5.txt",
+  "chars": 51708,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105009220149",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105009220149.txt",
+  "chars": 49848,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033356227",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033356227.txt",
+  "chars": 33704,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046368144",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105046368144.txt",
+  "chars": 33145,
+  "title": "Evidence-Verified Root Cause Localization for Microservice Incidents under Tool and Telemetry Noise",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105003863980",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105003863980.txt",
+  "chars": 22722,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105054685584",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105054685584.txt",
+  "chars": 22357,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

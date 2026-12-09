@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "other:n9",
+  "txt": "data/fulltext/txt/other_n9.txt",
+  "chars": 108155,
+  "title": "TRAC-RCA: A Tool-Augmented Framework for Microservice Root Cause Analysis via Temporal Anomaly Clustering and RAG",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Research Square preprint; Version of Record in Scientific Reports (Dec 2026). CAMEL tool agent + RAG over postmortems + TranAD anomaly detection. Table 5 numbers missing from digest; multi-agent status not stated.",
+    "gemini_notes": "Uses relaxed hit-based multi-candidate evaluation (any matching cluster counts); 0% CORRECT on Hard tasks; <20% of RCA-agent tokens; Market suffers from missing fault-free data; published in Scientific Reports."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2610.08622",
+  "txt": "data/fulltext/txt/arxiv_2610.08622.txt",
+  "chars": 90802,
+  "title": "Agentic RCA for Internet-Scale Services Using Constrained Creativity",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "E4: LLM restricted to loop-free DSL dataflow programs over operator library and playbooks (constrained creativity); LLM never sees raw telemetry. Baselines LLM-only, RCA-Agent, Terminus-2.",
+    "gemini_notes": "LLM never sees raw telemetry (privacy + low token cost); relies on binary analyst feedback to escalate stages; only evaluated with Gemini-3.1-Pro; small 6-incident production pilot (5/6 solved)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:2354549b570e56b517b22dad8342153e3caacac6",
+  "txt": "data/fulltext/txt/s2_2354549b570e56b517b22dad8342153e3caacac6.txt",
+  "chars": 69720,
+  "title": "MonitorAssistant: Simplifying Cloud Service Monitoring via Large Language Models",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM for anomaly-detection model configuration and alarm interpretation reports; no localization/root-cause shown. Digest has only OPENING and END (METHOD/EVAL missing).",
+    "gemini_notes": "Deployed at Microsoft; combines ML/DL detectors and GPT-4 Turbo for config recommendation, RCA/troubleshooting reports, and feedback patching. Qualitative single-case study only; no quantitative metrics or baselines. | Sec. 4.3 & Table 2: GPT-4 Turbo generates anomaly reports with root cause analysis and troubleshooting guides from Microsoft production metrics and historical incidents (Sec. 5 case study)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:50bcb331c41b4c5f732626c75e1660969a8b0e3b",
+  "txt": "data/fulltext/txt/s2_50bcb331c41b4c5f732626c75e1660969a8b0e3b.txt",
+  "chars": 64361,
+  "title": "Causal-Dependency State Space Prompting: bounded-memory long-horizon reasoning for streaming IT incidents",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "CSSP (frozen Mistral-7B-Instruct) outputs root-cause hypotheses, but evaluation is binary anomaly-session detection only (P/R/F1 on BGL, HDFS, OpenStack); diagnosis not evaluated. Borderline.",
+    "gemini_notes": "Quantitative benchmark evaluates binary anomaly-session F1 on log-only inputs; root-cause hypotheses and mitigations are assessed via verifier/readability. Smaller OpenStack gains stem from missing trace IDs and noisy weak links. | Sec. 3 & 4.5: Frozen Mistral-7B-Instruct consumes state tokens to generate anomaly labels, root-cause hypotheses, and mitigation plans; Tables 5\u20137 report F1 on BGL, HDFS, and OpenStack."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:34f721457b92155a5f5ccaf5201c1a9f0f6f99be",
+  "txt": "data/fulltext/txt/s2_34f721457b92155a5f5ccaf5201c1a9f0f6f99be.txt",
+  "chars": 49560,
+  "title": "An Assessment of ChatGPT on Log Data",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "gpt-3.5-turbo on Loghub for log parsing, analytics (API/anomaly detection) and summarization; no root cause or failure-type diagnosis evaluated in digest. Digest omits per-task results.",
+    "gemini_notes": "Early zero-shot ChatGPT log study covering parsing, RCA, anomaly detection, security, summarization. Tiny manual samples (5\u201350 logs for RCA), no baselines, 190\u2013200 log token cap, high latency. | Sec. 3.1 (RQ2), Sec. 4.2, Fig. 7, Table 1: empirical study evaluating GPT-3.5-turbo on error detection and root cause analysis from Loghub system logs."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2601.04709",
+  "txt": "data/fulltext/txt/arxiv_2601.04709.txt",
+  "chars": 44862,
+  "title": "Bridging Temporal and Textual Modalities: A Multimodal Framework for Automated Cloud Failure Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "TRIAGE",
+    "claude_notes": "Time-series encoder with gated cross-attention aligned to LLM embedding space plus RAG over historical incidents. Claims six datasets but only five named in digest; backbone LLM and baselines not visible.",
+    "gemini_notes": "Aligns time-series patches to frozen LLM space via gated cross-attention plus RAG reflection. Underperforms baselines on short-term datasets (SockShop, AIOpsArena); no ablation study, latency/cost analysis, or public code."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779688",
+  "txt": "data/fulltext/txt/ieee_10.1109_GAISS66401.2026.11779688.txt",
+  "chars": 27243,
+  "title": "Explainable Agentic LLM Framework for Autonomous Cloud Security, Compliance Monitoring, and Self-Healing Operations",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "X-ALSO: security threat detection and compliance; incidents are attacks/misconfigurations (privilege escalation, credential abuse), not operational failure diagnosis -> EC2.",
+    "gemini_notes": "Distinct from n=202 (different framework/data). Focuses on cloud security/compliance with E2E self-healing; RCA accuracy is not separately evaluated, and Llama 3.1 size/baseline implementations are unspecified. | Sec. III.B & Algorithm 1: six Llama 3.1 agents perform monitoring, compliance, RCA, and self-healing; Tables II\u2013III report 96.3% accuracy, 94.7% healing success, and 16.8 min MTTR."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.28545",
+  "txt": "data/fulltext/txt/arxiv_2607.28545.txt",
+  "chars": 142333,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:56d0630cd263f915fba19292d831fbcce0fff046",
+  "txt": "data/fulltext/txt/s2_56d0630cd263f915fba19292d831fbcce0fff046.txt",
+  "chars": 95029,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:d76fcaf11e0324a2b8cb143e4031d4660adda29b",
+  "txt": "data/fulltext/txt/s2_d76fcaf11e0324a2b8cb143e4031d4660adda29b.txt",
+  "chars": 87163,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055147108",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055147108.txt",
+  "chars": 76470,
+  "title": "Enhancing Trace-Based Root Cause Analysis for Microservice Systems via Code Change Understanding",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105021064251",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105021064251.txt",
+  "chars": 75120,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85214556222",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85214556222.txt",
+  "chars": 67099,
+  "title": "Large Language Models Can Provide Accurate and Interpretable Incident Triage",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105038686545",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105038686545.txt",
+  "chars": 65127,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/DSN69566.2026.00018",
+  "txt": "data/fulltext/txt/ieee_10.1109_DSN69566.2026.00018.txt",
+  "chars": 52623,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105042173860",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105042173860.txt",
+  "chars": 47960,
+  "title": "OpsAgent: A Governance-Aware Agentic AI Framework for Autonomous Operational Reliability",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045814066",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045814066.txt",
+  "chars": 33998,
+  "title": "Rethinking Performance Debugging: From Optimization to Collaborative Reasoning",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/IoTCCT71357.2026.11781073",
+  "txt": "data/fulltext/txt/ieee_10.1109_IoTCCT71357.2026.11781073.txt",
+  "chars": 32838,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035151282",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035151282.txt",
+  "chars": 25503,
+  "title": "HeteroAgent: A Confidence-Driven Heterogeneous Multi-Agent Framework for Complexity-Aware Task Coordination",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105056502426",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105056502426.txt",
+  "chars": 21536,
+  "title": "Fine-Tuned Multi-Task Small Language Models for IT Incident Management",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

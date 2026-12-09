@@ -1,0 +1,167 @@
+[
+ {
+  "record_id": "other:n3",
+  "title": "MARCA: Multi-Agent Root Cause Analysis with Multi-Modal Data",
+  "txt": "data/fulltext/txt_noref/other_n3.txt",
+  "chars": 54974,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "self-built payment system (chaos experiments); TrainTicket; MicroSS",
+  "metrics": "Acc@1 (Acc@k), F1 (fault type), token usage"
+ },
+ {
+  "record_id": "acm:10.1145/3797069",
+  "title": "MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3797069.txt",
+  "chars": 72733,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "RCAEval RE2-OB, RE2-SS, RE2-TT; private (59 production failures, China Unicom); RCAEval-RE1 and AIOPS2022 for evidence",
+  "metrics": "AC@3 service-level, AC@3 metric-level, time overhead"
+ },
+ {
+  "record_id": "s2:29e72451cb428a73b1f0153ec048906c9a12a4e9",
+  "title": "Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning",
+  "txt": "data/fulltext/txt_noref/s2_29e72451cb428a73b1f0153ec048906c9a12a4e9.txt",
+  "chars": 56081,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "deployed",
+  "datasets": "private (eight production database incidents in a message-dispatch engine, PostgreSQL/PgBouncer on Kubernetes)",
+  "metrics": "qualitative: false starts, fix commits/reverts, reasoning × access matrix"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048949930",
+  "title": "CausaLLM-Graph: An Explainable LLM-based Fault Diagnosis Framework for Microservice Applications with Causal Graphs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105048949930.txt",
+  "chars": 53014,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "self-built Train-Ticket dataset (847 ChaosBlade fault injection experiments, 156 multi-fault scenarios)",
+  "metrics": "F1-Score, Acc@1, diagnosis time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037379395",
+  "title": "PreventativeTestPro: A Scalable Hybrid Testing Framework Utilizing Observability and Generative AI for Proactive Software Quality Engineering",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105037379395.txt",
+  "chars": 54609,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed",
+  "datasets": "Private production deployments (GazonTech, Lopa Engineering, Afour Technologies, QJ Technologies); beta study (SecureLayer7, 49 engineers); sample inputs on GitHub",
+  "metrics": "MTTD, MTTA, MTTR, MTTP, SLA compliance, test/code coverage, automated tests executed/created, beta-tester survey"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035600041",
+  "title": "TAMO-FoA: Tool-Augmented AIOps for Reliable RCA in Cloud-Native Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035600041.txt",
+  "chars": 38502,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "real-world microservice failures; GCP failure scenarios; 3-month production deployment (details not stated)",
+  "metrics": "RCA Acc. (%), token efficiency, MTTR, hallucination detection F1"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85208398902",
+  "title": "RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85208398902.txt",
+  "chars": 41430,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Alibaba Cloud Realtime Compute for Apache Flink: 161 annotated anomalous jobs from 15,616)",
+  "metrics": "METEOR, NUBIA, BLEURT, BARTScore, EmbScore, G-Correctness, G-Helpfulness, human evaluation"
+ },
+ {
+  "record_id": "s2:60a55104b3f86f40baeba9c4fc4481ebd259b762",
+  "title": "LogLM: From Task-Based to Instruction-Based Automated Log Analysis",
+  "txt": "data/fulltext/txt_noref/s2_60a55104b3f86f40baeba9c4fc4481ebd259b762.txt",
+  "chars": 53129,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "not stated (five benchmarks from public logs and technical-community posts); Huawei O&M platform deployment",
+  "metrics": "ROUGE-1, ROUGE-2, ROUGE-L, BLEU; parsing and anomaly detection metrics"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047904424",
+  "title": "LogNexus: Autonomous Log Analytics Engine for Cloud-Native Distributed Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047904424.txt",
+  "chars": 28692,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "HDFS; BGL; synthetic logs; Linux system logs; Kubernetes microservice deployment (no ground truth)",
+  "metrics": "Precision, Recall, F1, AUC (anomaly detection); MTTD, MTTRCA, RCA confidence"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85199101710",
+  "title": "LM-PACE: Confidence Estimation by Large Language Models for Effective Root Causing of Cloud Incidents",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85199101710.txt",
+  "chars": 63347,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "prod-replay",
+  "datasets": "private: 121,308 Microsoft incidents (98,308 retrieval, 2,000 validation, 3,000 test)",
+  "metrics": "ECE, reliability diagrams, human evaluation"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045823891",
+  "title": "LLM Based Cognitive AIOps Autonomous Cloud Incident Management",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045823891.txt",
+  "chars": 33482,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;testbed",
+  "datasets": "lab: 340 incident scenarios on 5-node Kubernetes cluster with 40 microservices; production: 847 PagerDuty incidents (AWS EKS, private)",
+  "metrics": "MTTR, automation rate, resolution correctness, engineer interruption rate"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105022419839",
+  "title": "Intelligent Site Reliability Engineering: A Multi-agent LLM Framework for Automated Incident Analysis and Root Cause Determination",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105022419839.txt",
+  "chars": 66152,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "7-microservice IoT sensor network testbed (150 injected scenarios); 50+ microservice production-replica environment (200 scenarios)",
+  "metrics": "root cause identification accuracy, MTTD, historical incident matching precision, FP/FN rates, agent response time"
+ },
+ {
+  "record_id": "s2:c78e392360f9798b80c7b3809fa4a5f2fae2f552",
+  "title": "DataLineage RCA: Root Cause Diagnosis for Data Lineage Issues Using Large Language Model-Based Agents",
+  "txt": "data/fulltext/txt_noref/s2_c78e392360f9798b80c7b3809fa4a5f2fae2f552.txt",
+  "chars": 30224,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own synthetic TPC-H data lineage anomaly dataset (100 cases, 4 anomaly types)",
+  "metrics": "share of cases resolved"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034648214",
+  "title": "KAIOPS: A Platform Solution of End-to-End Multi-Modal AIOps for AI Training at Scale",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034648214.txt",
+  "chars": 58285,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "Train-Task-Ops (private, Kuaishou production training clusters, 10,592 samples)",
+  "metrics": "precision, recall, F1, FNR, FPR"
+ },
+ {
+  "record_id": "other:n4",
+  "title": "Agent-MIRUPD: Operationalizing LLM Agents for Microservices Incident Response Under Performance Degradation",
+  "txt": "data/fulltext/txt_noref/other_n4.txt",
+  "chars": 79278,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab (Social Network, Hotel Reservation, Astronomy Shop); Banking System (Mifos/Fineract)",
+  "metrics": "accuracy per phase, success rate, mitigation accuracy, time, tokens, steps, cost, format-error rate"
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105013968355",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105013968355.txt",
+  "chars": 75725,
+  "title": "A Multimodal Intelligent Change Assessment Framework for Microservice Systems Based on Large Language Models",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "RCL",
+    "gemini": "E2E",
+    "claude_notes": "SCELM: RAG LLM for erroneous change detection, failure triage and root cause change analysis; 11 months in production. METHOD digest contains unrelated PatternMatcher text (digest contamination).",
+    "gemini_notes": "Deployed >11 months in production, cutting resolution time 90%. Caveats: exact 7B/2B LLM names omitted; no LLM baselines; minor D2 F1 discrepancies across Tables 2, 4, and 6."
+   },
+   {
+    "field": "paradigm",
+    "claude": "NONAGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "SCELM: RAG LLM for erroneous change detection, failure triage and root cause change analysis; 11 months in production. METHOD digest contains unrelated PatternMatcher text (digest contamination).",
+    "gemini_notes": "Deployed >11 months in production, cutting resolution time 90%. Caveats: exact 7B/2B LLM names omitted; no LLM baselines; minor D2 F1 discrepancies across Tables 2, 4, and 6."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:6a689d5d2a4ba4f60c90b907447282820b67c63e",
+  "txt": "data/fulltext/txt/s2_6a689d5d2a4ba4f60c90b907447282820b67c63e.txt",
+  "chars": 82122,
+  "title": "ARBITER: Guarded Agentic Control for SLO-Oriented Kubernetes Remediation",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "SLO remediation control plane; bottleneck identified deterministically from trace graph; LLM (Sonnet) is an optional replaceable planner choosing typed remediation actions. Remediation-focused, LLM not core. Borderline.",
+    "gemini_notes": "Causal graph builds DiagnosisContext for deterministic or single-call Claude planners behind deterministic safety gates; live LLM tested only on critical-path fault (5 runs); no LLM-AIOps baselines compared. | Sec. 4.2-4.4 & 8.2/8.5: OTel causal graph feeds DiagnosisContext to Claude Sonnet/Haiku/Opus planners for K8s SLO diagnosis and guarded remediation; Fig. 8 shows 5/5 downstream targeting on DeathStarBench."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034696788",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034696788.txt",
+  "chars": 76477,
+  "title": "ErrorPrism: Reconstructing Error Propagation Paths in Cloud Service Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Static call graph + log-string mapping prunes search; LLM agent does iterative backward search from production error log to origin. Baselines' numbers and LLM name missing from digest.",
+    "gemini_notes": "Solves error obfuscation from Go error wrapping via static call-graph pruning + ReAct agent. 3% failures stem from Drain3 misparsing; tailored to explicit-return languages; no public artefacts."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/ICNP70509.2026.11783048",
+  "txt": "data/fulltext/txt/ieee_10.1109_ICNP70509.2026.11783048.txt",
+  "chars": 60620,
+  "title": "SlaRepair: Service-Aware Closed-Loop Network Fault Repair via Constrained LLM Arbitration",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC3",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Backbone IP network fault mitigation/repair simulated in ns-3 (link failures, MTU mismatches); network-layer, not a cloud/software system. Mainly remediation focus.",
+    "gemini_notes": "Evaluated only in 11-node ns-3 Abilene simulation; does not dominate simple single-faults; Top-1 diagnosis accuracy reported only as normalized ablation ratios; no other LLM baselines. | Sec. IV.B & V.A: Llama 3-8B constrained arbitrator diagnoses and repairs network faults from telemetry/probes; Table II & Fig. 7 evaluate SLA recovery and Top-1 diagnosis on Abilene."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:817055c7923edf5188c2b4bc7ca6ecd4997ac612",
+  "txt": "data/fulltext/txt/s2_817055c7923edf5188c2b4bc7ca6ecd4997ac612.txt",
+  "chars": 55983,
+  "title": "TriageGPT for DataOps: Large Language Models as Intelligent Incident Classification and Resolution Agents in Data Pipeline Operations",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "yes",
+    "gemini": "no",
+    "claude_notes": "Classification agent + tool-use resolution agent + guardrails. Main benchmark synthetic; trial setting thinly described. LLM backbone not named in digest. Low-tier venue.",
+    "gemini_notes": "Blast-radius-tiered guardrails, isotonic calibration, and 2-hop lineage grounding enable safe rollback (4/650 wrong actions reversed). Major caveat: exact LLM and judge models are never named; synthetic-only, no code."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/IEEEIEMCON202670252.2026.11794656",
+  "txt": "data/fulltext/txt/ieee_10.1109_IEEEIEMCON202670252.2026.11794656.txt",
+  "chars": 35685,
+  "title": "Scalability Guardrails for Multi-Agent AI Diagnostics in High-Throughput Kafka & Microservice Architectures",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC1",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Seven 'AI agents' with guardrails; digest never states agents are LLMs (only 'agent inference', 24 GB GPU). IC1 not demonstrated; method section truncated in digest. Borderline.",
+    "gemini_notes": "Specific LLM model/size unnamed; agent prompts omitted. Guardrails cut messages 67.5% and resource overhead 26.7%->15.6%. Cascading faults hardest (87.9% Macro-F1). Minor paper issues (unrelated refs, broken eq. ref). | Sec. III.C\u2013F & Fig. 1: seven locally deployed instruction-tuned LLM agents diagnose Kafka-microservice faults from logs, metrics, and traces with guardrail-controlled remediation; Table III reports 93.6% Top-1 RCA accuracy."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:f54bf96f6698cba472136c51cee953d13d501392",
+  "txt": "data/fulltext/txt/s2_f54bf96f6698cba472136c51cee953d13d501392.txt",
+  "chars": 33878,
+  "title": "SREGym: A Live Training Ground for AI SRE Agents with High-Fidelity Failure Drills",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE DUP",
+    "claude_notes": "6-page CAIS benchmark/demo paper (diagnosis+mitigation drills, OS/hardware faults, compound drills, noise). Digest [EVAL] section empty: no agent results or release statement visible; artefacts coded no for that reason.",
+    "gemini_notes": "Duplicate of n=409 (s2:22e9c3d3b34aa9442cb5c639998be48c03248f09). 6-page CAIS '26 demo overview of the same SREGym benchmark and GitHub repo, without empirical evaluation results. | Sec. 1, Fig. 1, Table 1, and Sec. 5 (github.com/SREGym/SREGym) present the same SREGym framework and core authors as n=409, as a 6-page CAIS '26 demo paper without empirical evaluation."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:74c2cfc4d8242bab2218fe1652c968b009ef4887",
+  "txt": "data/fulltext/txt/s2_74c2cfc4d8242bab2218fe1652c968b009ef4887.txt",
+  "chars": 115194,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2609.36686",
+  "txt": "data/fulltext/txt/arxiv_2609.36686.txt",
+  "chars": 106423,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2611.06099",
+  "txt": "data/fulltext/txt/arxiv_2611.06099.txt",
+  "chars": 82578,
+  "title": "SWEOps-Bench: Evaluating Agents for End-to-End Resolution of Software-Induced Cloud Incidents",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055184940",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055184940.txt",
+  "chars": 79960,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:9765fc458b7fef4841216d2ae10b357f8fa187c2",
+  "txt": "data/fulltext/txt/s2_9765fc458b7fef4841216d2ae10b357f8fa187c2.txt",
+  "chars": 72187,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2608.01975",
+  "txt": "data/fulltext/txt/arxiv_2608.01975.txt",
+  "chars": 69971,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2608.23084",
+  "txt": "data/fulltext/txt/arxiv_2608.23084.txt",
+  "chars": 62538,
+  "title": "ARGUS: MCP-Grounded Root Cause Analysis for Kubernetes Incidents",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051072087",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051072087.txt",
+  "chars": 58923,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105036158055",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105036158055.txt",
+  "chars": 42325,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2609.23766",
+  "txt": "data/fulltext/txt/arxiv_2609.23766.txt",
+  "chars": 39316,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048945074",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048945074.txt",
+  "chars": 31446,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049166497",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049166497.txt",
+  "chars": 29841,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035718888",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035718888.txt",
+  "chars": 16406,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

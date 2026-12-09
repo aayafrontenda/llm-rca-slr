@@ -1,0 +1,190 @@
+{
+  "identification": {
+    "scopus": 501,
+    "wos": 225,
+    "ieee": 266,
+    "acm": 85,
+    "arxiv": 318,
+    "total": 1395
+  },
+  "duplicates_removed": 477,
+  "duplicates_detail": {
+    "scopus->scopus by title": 1,
+    "scopus->scopus by doi": 2,
+    "scopus->scopus by fuzzy-title": 1,
+    "wos->scopus by doi": 203,
+    "wos->scopus by title": 7,
+    "wos->scopus by fuzzy-title": 1,
+    "ieee->scopus by doi": 134,
+    "ieee->scopus by title": 2,
+    "ieee->wos by doi": 1,
+    "acm->scopus by doi": 61,
+    "acm->scopus by title": 6,
+    "arxiv->ieee by title": 1,
+    "arxiv->scopus by title": 38,
+    "arxiv->scopus by fuzzy-title": 1,
+    "arxiv->scopus by doi": 14,
+    "arxiv->acm by title": 3,
+    "arxiv->acm by doi": 1
+  },
+  "after_dedup": 695,
+  "auto_excluded": 101,
+  "auto_excluded_detail": {
+    "AF1-proceedings-front-matter": 60,
+    "AF6-short-paper": 17,
+    "AF2-editorial": 1,
+    "AF7-out-of-window": 23
+  },
+  "to_title_abstract_screening": 817,
+  "title_abstract_screening": {
+    "screened": 817,
+    "decisions": {
+      "EXCLUDE": 504,
+      "INCLUDE": 186,
+      "UNSURE": 127
+    },
+    "exclusion_codes": {
+      "EC3": 99,
+      "EC4": 68,
+      "SECONDARY": 18,
+      "EC1": 100,
+      "EC2": 168,
+      "EC7": 21,
+      "EC6": 4,
+      "EC5": 26
+    },
+    "to_full_text": 313,
+    "domains_of_kept": {
+      "MS": 95,
+      "CLOUD": 192,
+      "DB": 7,
+      "PIPE": 8,
+      "GPU": 11
+    },
+    "missing": 0
+  },
+  "other_sources": {
+    "identified": 29,
+    "excluded_title": 15,
+    "duplicates": 6,
+    "to_full_text": 8,
+    "note": "Scopus preprint index, non-arXiv repositories (SSRN, Research Square, TechRxiv); title screening log in data/raw/other/"
+  },
+  "full_text_progress": {
+    "retrieved": 307,
+    "not_retrieved_yet": 6,
+    "assessed": 442,
+    "included_so_far": 286,
+    "excluded_so_far": 156,
+    "excluded_codes": {
+      "EC2": 73,
+      "EC5": 1,
+      "EC1": 27,
+      "EC3": 13,
+      "EC4": 13,
+      "EC7": 11,
+      "DUP": 16,
+      "EC6": 1,
+      "SECONDARY": 1
+    },
+    "included_without_result": 22
+  },
+  "human_check": {
+    "sample": 163,
+    "per_reviewer": 100,
+    "overlap": 37,
+    "sheets": "sheet_A_aldiyar_v2.csv, sheet_B_bekarys_v2.csv",
+    "ab_po": 0.946,
+    "ab_kappa": 0.871,
+    "ab_ac1": 0.907,
+    "po": 0.969,
+    "kappa": 0.934,
+    "ac1": 0.942,
+    "recall": 0.983,
+    "precision": 0.935,
+    "confusion": {
+      "tp": 58,
+      "fn": 1,
+      "fp": 4,
+      "tn": 100
+    }
+  },
+  "full_text": {
+    "assessed": 307,
+    "excluded": 90,
+    "included": 286,
+    "excluded_codes": {
+      "EC2": 46,
+      "EC5": 1,
+      "EC1": 15,
+      "EC3": 7,
+      "EC4": 7,
+      "EC7": 6,
+      "DUP": 8
+    },
+    "sought": 313,
+    "not_retrieved": 6,
+    "snowball": 69,
+    "included_databases": 217
+  },
+  "snowball": {
+    "seeds": 8,
+    "source": "Semantic Scholar Graph API, 1 backward + 1 forward iteration",
+    "retrieved": 1087,
+    "out_of_window": 135,
+    "seeds_themselves": 7,
+    "already_in_records": 233,
+    "screened": 712,
+    "ta_excluded": 581,
+    "ta_include": 38,
+    "ta_unsure": 93,
+    "to_full_text": 131,
+    "ta_exclusion_codes": {
+      "EC2": 271,
+      "EC1": 190,
+      "EC3": 52,
+      "EC4": 41,
+      "SECONDARY": 11,
+      "EC5": 10,
+      "EC7": 6
+    }
+  },
+  "snowball_fulltext_progress": {
+    "note": "interim, not yet in numbers.tex: open-access part only",
+    "sought": 131,
+    "retrieved_open_access": 85,
+    "paywalled_pending": 45,
+    "pdf_error": 1,
+    "assessed": 85,
+    "included": 42,
+    "excluded": 43,
+    "excluded_codes": {
+      "EC2": 20,
+      "EC4": 7,
+      "EC3": 5,
+      "EC1": 4,
+      "DUP": 4,
+      "EC7": 3
+    },
+    "other_sources_preprints_pending": 8
+  },
+  "other_methods_fulltext": {
+    "assessed": 135,
+    "excluded": 66,
+    "included": 69,
+    "excluded_codes": {
+      "EC3": 6,
+      "EC1": 12,
+      "EC2": 27,
+      "DUP": 8,
+      "EC7": 5,
+      "EC4": 6,
+      "EC6": 1,
+      "SECONDARY": 1
+    },
+    "sought": 139,
+    "not_retrieved": 4,
+    "included_citation": 62,
+    "included_preprint": 7
+  }
+}

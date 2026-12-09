@@ -1,0 +1,146 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-85195268012",
+  "title": "Autonomous Monitors for Detecting Failures Early and Reporting Interpretable Alerts in Cloud Operations",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85195268012.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 5.2.2 Post-deployment evaluation: \"the evaluation period of the autonomous monitors deployed in the operations environment of the system under study was only three weeks ... the operations teams reviewed reported alert notifications during the remaining two weeks\" (case company, Azure cloud system; GPT-3 log interpretation)",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055088475",
+  "title": "KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055088475.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: KRCA 'has been deployed in Kuaishou's production environment for over six months, reducing the average diagnosis time by 77.3%'; Sec. 4: 'a real-world failure dataset ... contains 300 system-related failures'",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034696788",
+  "title": "ErrorPrism: Reconstructing Error Propagation Paths in Cloud Service Systems",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034696788.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. I: \"We have deployed ErrorPrism in our production environment at ByteDance, where it monitors a suite of cloud infrastructure services\"; Sec. V.D \"Case Study From Production Deployment\" (one live incident); main eval \"on 67 production microservices at ByteDance ... 102 real-world errors\"",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "acm:10.1145/3808143",
+  "title": "StepFly: Agentic Troubleshooting Guide Automation for Incident Diagnosis",
+  "txt": "data/fulltext/txt/acm_10.1145_3808143.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 7 Discussion: \"A prototype of StepFly is deployed where it is automatically triggered by incoming incidents... The prototype's weekly usage, triggered hundreds of times by over 170 monitors from more than 70 teams, has reduced the median incident mitigation time by\u223c34%\"; offline eval Sec. 5.1: \"80 real incidents sampled from a large-scale production system at Microsoft\"",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "arxiv:2606.04799",
+  "title": "UModel: An Agent-Ready Observability Data Modeling Method at Scale",
+  "txt": "data/fulltext/txt/arxiv_2606.04799.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. V: \"UModel has been deployed in the production environment of Alibaba Cloud for over a year. It serves tens of thousands of workspaces\"; RCA eval on \"2025 AIOps Challenge\" dataset (\"138 faults injected using ChaosMesh\"). Caveat: deployment outcomes are platform usage/latency, not LLM-agent RCA results in production; prod outcomes of RCA not reported.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034655168",
+  "title": "Triangle: Empowering Incident Triage with Multi-Agent",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034655168.txt",
+  "settings": "deployed;prod-replay;benchmark",
+  "evidence": "Table I: 'Average triage accuracy per services after deploying TRIANGLE ... comparing the three months before and after deployment'; Sec. IV-A: 'we collected 15 months of real incident data'; also 'MSR 2013 Bug Dataset'",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047327449",
+  "title": "MagmaScope: Identifying Root-Cause Changes for Emergency Incident in Large-Scale Cloud Infrastructure",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047327449.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 6.1: \"We deployed MagmaScope within the ByteDance emergency platform for over a year ... While primarily utilized by the cloud infrastructure team, we extended our capabilities to over ten additional business groups\"; offline evaluation on \"a dataset of 55 real-world\" emergency incidents; Sec. 6.2 case study.",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047318126",
+  "title": "Intelligent Triage: Interpretable Incident Triage Workflow using LLM Extracted Triage Reasoning",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047318126.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Intro: \"We have deployed Intelligent Triage workflow across various services in continuous operation for more than six months in Microsoft Azure. The offline and online evaluations have shown that it achieves an accuracy rate 10% higher and reduced Time to Mitigation (TTM)\"; offline: \"one-year dataset from two large production service systems in Microsoft Azure\" (Sec. 3.1.1); on-call engineer satisfaction ratings (Table 5).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037379395",
+  "title": "PreventativeTestPro: A Scalable Hybrid Testing Framework Utilizing Observability and Generative AI for Proactive Software Quality Engineering",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105037379395.txt",
+  "settings": "deployed",
+  "evidence": "Industry case study results: 'The framework has been integrated into their ecosystem ... The statistics presented cover the period from April 2024 to August 2024' (Case Study 1, Table 2); abstract: 'four production deployments and a beta group of 49 engineers'",
+  "set_by": "B quick pass (suggestion accepted)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045858760",
+  "title": "An Agentic Framework for Triaging Incidents in Production Cloud Infrastructure",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045858760.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: 'Comfey has been running in Azure production for 22 months, where it has triaged around 19,500 incidents with 91.5% accuracy (validated by on-call engineers)'; plus 'an offline ablation study on \u223c1,300' incidents (Sec. 4.5)",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049966038",
+  "title": "Networked Agent Memory and Causality Representation: Experiences towards Interpretable Cloud-Scale Root-Causing",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049966038.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 8: 'We have deployed XiHe in our global production cloud network for the past 12 months, during which 20+ on-call operators routinely used XiHe to analyze 3,000+ incidents'; Sec. 9: 'replaying incidents collected from our production cloud network'",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033356227",
+  "title": "Hyper-Automated AIOps for Unified Operations Orchestration in Industry",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033356227.txt",
+  "settings": "deployed;testbed",
+  "evidence": "Sec. IV: 'Twelve shipping, e-commerce, supply chain, and retail companies evaluated the framework over six months'; metrics 'before and after deployment among all the companies involved'; also 'Using a testbed environment, controlled experiments' with 'injected network, compute, and dependency faults'. Deployment details are thin (companies unnamed).",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "ieee:10.1109/DSN69566.2026.00018",
+  "title": "LLMGuard: Multi-Agent Fault Diagnosis for Reliable Language-Model-as-a-Service",
+  "txt": "data/fulltext/txt/ieee_10.1109_DSN69566.2026.00018.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. VI: \"We deployed LLMGuard in one of production LMaaS infrastructure of Company H, monitoring over 10,000 AI accelerators\" with a live incident (512-accelerator job, 40% throughput degradation); quantitative eval on \"84 real-world incidents\" over 3 months (Sec. V). Deployment outcomes are qualitative case reports.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:ac72fa1b2180bcb67f528abfe4306de97f62e523",
+  "title": "Loom: Weaving Diagnostic Strands into Free-Text Consensus via Embedding-Space Reweighting",
+  "txt": "data/fulltext/txt/s2_ac72fa1b2180bcb67f528abfe4306de97f62e523.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. 4.1: 'We deployed Loom in NVIDIA production datacenters to diagnose both hard distributed job failures and silent networking performance degradations' with two qualitative case studies of handled incidents; quantitative results only on OpenRCA (Sec. 4.2, Table 1). Live-use outcomes are qualitative only.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:2840f68ce8fc0a432e042c66ec308e648d187911",
+  "title": "SiriusHelper: An LLM Agent-Based Operations Assistant for Big Data Platforms",
+  "txt": "data/fulltext/txt/s2_2840f68ce8fc0a432e042c66ec308e648d187911.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: \"Experiments and online deployment on Tencent Big Data platform show that SiriusHelper outperforms representative alternatives and reduces online ticket volume by 20.8%.\"; Sec. 6.1 \"Our framework has been deployed in production on the company's internal big-data platform\"; offline eval on \"the 100 challenging ticket cases\" (Sec. 7)",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:f5a37b7e117a959920e4455720112b5dc6eea66d",
+  "title": "Collaborative Knowledge Distillation and Reinforcement Learning for Automated Ticket Triage in Large-Scale Production Systems",
+  "txt": "data/fulltext/txt/s2_f5a37b7e117a959920e4455720112b5dc6eea66d.txt",
+  "settings": "deployed;prod-replay;benchmark",
+  "evidence": "Sec. 6.1: \"CoTriage has been deployed in the ticket management system of ByteDance's STE team\"; RQ4 (Sec. 5.5): \"With the adoption of CoTriage, the average triage time per ticket is reduced to 15.0 seconds\". Accuracy eval on \"1,678 tickets from the production environment of ByteDance from Q1 2023 to Q3 2025\" (Sec. 5.1.1); generalization on MSR 2013 Bug dataset (Sec. 5.9).",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:fa3a4914e1d625eaa180dc1e65d51b969f984481",
+  "title": "Expanding Guard Reach: Online Learning-Driven Incremental Kernel Panic Diagnosis",
+  "txt": "data/fulltext/txt/s2_fa3a4914e1d625eaa180dc1e65d51b969f984481.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 5.1: 'PanicGuard has been deployed within a sub-system of ByteDance's production infrastructure, comprising millions of servers' and 'processing thousands of cases monthly'; Sec. 4.1.1: 'two real-world datasets' of 'authentic production records; the datasets remain proprietary'",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "s2:26fc5af2162a4779a46e3253f13ba86faa5aaa59",
+  "title": "LLM-Powered Multi-Agent Collaboration for Intelligent Industrial On-Call Automation",
+  "txt": "data/fulltext/txt/s2_26fc5af2162a4779a46e3253f13ba86faa5aaa59.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: 'OncallX has been successfully deployed in production for two months, during which it has substantially enhanced on-call efficiency, reducing average incident response time to just 21 seconds and average triage time to 4 seconds'; offline test set of 70 tickets + 145 triage tickets (Sec. V-A).",
+  "set_by": "model (medium confidence)"
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105054337968",
+  "title": "Evaluating Self-Reflective LLM Agents for Autonomous Kubernetes Troubleshooting",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105054337968.txt",
+  "chars": 91248,
+  "task": "EMPIRICAL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "10 injected Kubernetes fault scenarios (8 single-fault from Kubernetes troubleshooting benchmarks, 2 multi-fault); 1,500 runs",
+  "metrics": "success rate, cost, runtime"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034896675",
+  "title": "A Pedagogical Approach For Evaluating AIOps",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034896675.txt",
+  "chars": 42587,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "own question set on a Kubernetes cluster (fact-finding and reasoning questions, Bloom levels 1-2)",
+  "metrics": "pass@k, pass∧k, fraction of correct answers"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046368144",
+  "title": "Evidence-Verified Root Cause Localization for Microservice Incidents under Tool and Telemetry Noise",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105046368144.txt",
+  "chars": 24441,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "benchmark",
+  "datasets": "RCAEval RE2 OnlineBoutique (90 cases); TrainTicket (80 incidents)",
+  "metrics": "A@1, A@3, MRR, Evidence Faithfulness, verification cost, robustness drop"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049169128",
+  "title": "Context-RCA: A Context-Controlled Multi-Agent Framework for Root Cause Analysis in Microservice Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105049169128.txt",
+  "chars": 26517,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "2025 International AIOps Challenge validation set (400 fault cases, HipsterShop + TiDB)",
+  "metrics": "official challenge score (LA, TA, efficiency, explainability), component localization accuracy, keyword hit rate, joint hit rate"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105009594846",
+  "title": "InsightAI: Root Cause Analysis in Large Log Files with Private Data Using Large Language Model",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105009594846.txt",
+  "chars": 52268,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "prod-replay",
+  "datasets": "private (Ciena internal logs: 65 log types, 20 expert QA pairs)",
+  "metrics": "precision, recall, F1 score, input token reduction, API/pipeline latency"
+ },
+ {
+  "record_id": "acm:10.1145/3842744",
+  "title": "ChatRCA: A Root Cause Analysis Method via LLMs-based Multi-Agent with Human-in-the-Loop",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3842744.txt",
+  "chars": 93783,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "TrainTicket (45 faults); private CMCC cloud-operation dataset (60 incidents); GAIA (MicroSS)",
+  "metrics": "service/component localization, root-cause category Top-1/Top-3 accuracy, BLEU-4, BERTScore, human evaluation"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033455826",
+  "title": "LLM-Enhanced Failure Localization in Microservices: Integrating Multi-Modal Data and Expert Interpretation",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105033455826.txt",
+  "chars": 71780,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay;testbed;benchmark",
+  "datasets": "GAIA; CCB Cloud; AIOpsLab",
+  "metrics": "Top-k accuracy (Top-5), interpretability/reasoning quality, latency"
+ },
+ {
+  "record_id": "ieee:10.1109/DSN69566.2026.00018",
+  "title": "LLMGuard: Multi-Agent Fault Diagnosis for Reliable Language-Model-as-a-Service",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_DSN69566.2026.00018.txt",
+  "chars": 42132,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "prod-replay;demo",
+  "datasets": "private (Company H production LMaaS, 84 incidents: 46 training, 38 inference)",
+  "metrics": "Location Accuracy, Type Accuracy, Average Path Length, Total Diagnostic Time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105038686545",
+  "title": "Graph-Augmented Multi-Agent Robust Root Cause Analysis in AIOps",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105038686545.txt",
+  "chars": 59410,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "Train Ticket (73 faults); OnlineBoutique (56 faults); MSDS (80+); AIOps Challenge 2025 (400); OpenTelemetry Demo (45, self-collected)",
+  "metrics": "Precision, Recall, F1-score"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047323842",
+  "title": "KubeAIOps: An AIOps Framework for Proactive Anomaly and Incident Detection and Root Cause Analysis in Kubernetes",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105047323842.txt",
+  "chars": 28173,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "three-node Kubernetes v1.29 cluster with nginx, 48-hour run, five injected fault scenarios",
+  "metrics": "fault detection / escalation per scenario (Table I)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105040574472",
+  "title": "LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105040574472.txt",
+  "chars": 28715,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "prod-replay;testbed",
+  "datasets": "self-built 8-service e-commerce testbed on AWS (12 failure types, 120 experiments); anonymized production logs from three organizations (45 incidents)",
+  "metrics": "Accuracy, Precision, Recall, MTTR, latency, cost, hallucination rate, SRE explanation ratings"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105041662075",
+  "title": "Root Cause Analysis Method Based on Large Language Models with Anchor-Guided Hierarchical Fusion",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105041662075.txt",
+  "chars": 38484,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "CCF AIOps 2025 RCA Challenge dataset (HipsterShop-based)",
+  "metrics": "root cause localization accuracy, inference efficiency (exact metrics not stated)"
+ },
+ {
+  "record_id": "s2:4a10ce694613378fda3543a14819c48546479f2b",
+  "title": "Breaking the Cycle of Recurring Failures: Generative AI and Root Cause Analysis in Legacy Banking Systems",
+  "txt": "data/fulltext/txt_noref/s2_4a10ce694613378fda3543a14819c48546479f2b.txt",
+  "chars": 16205,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (HSBC historical incident records, problem descriptions, change requests; 5,000 projects)",
+  "metrics": "share of root causes reattributed, reduction in major incidents, change failure rate, lead time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105013152389",
+  "title": "LEMAD: LLM-Empowered Multi-Agent System for Anomaly Detection in Power Grid Services",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105013152389.txt",
+  "chars": 51077,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "private (State Grid Corporation of China, 1289 services, 28.88M invocations)",
+  "metrics": "precision, recall, F1, inference latency"
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "s2:846e6f950669fa1386bc0abae6d83429a3d48c6e",
+  "txt": "data/fulltext/txt/s2_846e6f950669fa1386bc0abae6d83429a3d48c6e.txt",
+  "chars": 159032,
+  "title": "STRATUS: A Multi-agent System for Autonomous Reliability Engineering of Modern Clouds",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Detection/diagnosis/mitigation/undo agents in a state machine; Transactional No-Regression safety with undo. Digest lacks results tables and LLM names; code release not stated in digest.",
+    "gemini_notes": "Formalizes Transactional No-Regression (TNR) with stack-based undo and safe retries. Caveat: exploits non-persistent pod-restart faults in 8/18 ITBench cases; direct raw metrics disabled; higher latency/cost."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034693221",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034693221.txt",
+  "chars": 84964,
+  "title": "LogPilot: Intent-aware and Scalable Alert Diagnosis for Large-scale Online Service Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "Three-phase pipeline: PromQL-intent log scoping agent, request log chains, clustering then LLM RCA + summary agents. Deployed. Exact LLM version cut off in digest; no code release stated.",
+    "gemini_notes": "Uses PromQL alert intent to generate/refine log-filtering tools and HAC-clusters request log chains; surfaces logging quality gaps. Private dataset only; no public code; single LLM family (Doubao)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:2840f68ce8fc0a432e042c66ec308e648d187911",
+  "txt": "data/fulltext/txt/s2_2840f68ce8fc0a432e042c66ec308e648d187911.txt",
+  "chars": 72720,
+  "title": "SiriusHelper: An LLM Agent-Based Operations Assistant for Big Data Platforms",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "E2E",
+    "gemini": "RCL",
+    "claude_notes": "Router + specialized DeepSearch agents for big-data troubleshooting (SQL diagnosis, OOM, Flink failures). Includes non-diagnostic consultation too. Accuracy numbers not in digest; results table truncated.",
+    "gemini_notes": "Deployed at Tencent with open-weights LLMs for privacy; hierarchical KB, reflection filter, and multi-agent SOP distillation. Caveats: small private benchmark (100 tickets), generic baselines only, no released artefacts."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:29e72451cb428a73b1f0153ec048906c9a12a4e9",
+  "txt": "data/fulltext/txt/s2_29e72451cb428a73b1f0153ec048906c9a12a4e9.txt",
+  "chars": 62065,
+  "title": "Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "not stated",
+    "gemini": "no",
+    "claude_notes": "Single-author participant-observation field study; 27 sessions, ~3,000 tool calls, 22 fix commits. Wrong hypotheses were evidence-consistent, not fabrications. Proposes forensics layer. No baselines.",
+    "gemini_notes": "Field study (27 sessions, ~3,000 tool calls) of Claude Code; wrong hypotheses were evidence-consistent false starts, not fabrications. Single-coder, no controlled baseline; proposes safe forensics layer."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.27290",
+  "txt": "data/fulltext/txt/arxiv_2607.27290.txt",
+  "chars": 52773,
+  "title": "EvoCause: LLM-Guided Evolution of Causal Graphs for Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC3",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM proposes causal-graph edits for alarm RCA; evaluation only on synthetic graphs and a telecom network alarm dataset, no cloud/microservice system -> EC3 (borderline).",
+    "gemini_notes": "Offline LLM-guided DAG refinement with zero test-time LLM calls; no code/dataset URL despite claiming TeleRCA release; no LLM cost/latency analysis; TeleRCA lacks ground-truth DAG. | Sec. 3.4, Fig. 1, Table 2: Qwen3-32B iteratively refines alarm causal DAGs from expert labels; evaluated on 10,922 production TeleRCA incidents and synthetic DAGs."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2308.05481",
+  "txt": "data/fulltext/txt/arxiv_2308.05481.txt",
+  "chars": 39616,
+  "title": "LLM As DBA",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE DUP",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Earlier arXiv vision paper of D-Bot; the full peer-reviewed D-Bot paper (PVLDB 2024, arXiv 2312.01454) entered via snowballing (s2:c3bc547fc48ab9557457be003feea036adec1b4b) and is kept.",
+    "gemini_notes": "Early arXiv vision/preliminary D-Bot paper (distinct from SIGMOD'25 demo n=74). Qualitative dot-only Table 1 evaluation on 11 PostgreSQL single-cause cases; no numeric metrics reported. | Sec. 7\u20139 & Table 1: GPT-4 multi-agent D-Bot uses tree-of-thought and PostgreSQL/Prometheus metrics to diagnose 11 database root causes."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105032700334",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105032700334.txt",
+  "chars": 32649,
+  "title": "Simulation Analysis of an Intelligent Operations and Monitoring Data Indicator Warning and Diagnosis System Based on a Large Language Model-Enhanced Transformer",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Anomaly Transformer detects anomalous segments, then zero-shot prompted LLM explains root cause. Digest EVAL section empty (truncated): LLM, baselines and RCA ground truth on SMD not visible.",
+    "gemini_notes": "Prompt template, window size, and threshold omitted; RCA compared only to attention and correlation baselines; no cost/latency measurements or error analysis; uses public SMD production data."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105043514583",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105043514583.txt",
+  "chars": 125627,
+  "title": "Toward In-Depth Root Cause Localization for Microservices With Multi-Agent Recursion-of-Thought",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2610.02297",
+  "txt": "data/fulltext/txt/arxiv_2610.02297.txt",
+  "chars": 104648,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:c3bc547fc48ab9557457be003feea036adec1b4b",
+  "txt": "data/fulltext/txt/s2_c3bc547fc48ab9557457be003feea036adec1b4b.txt",
+  "chars": 84564,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105043765429",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105043765429.txt",
+  "chars": 79046,
+  "title": "ORACL: Optimized Reasoning for Autoscaling via Chain of Thought with LLMs for Microservices",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2610.35767",
+  "txt": "data/fulltext/txt/arxiv_2610.35767.txt",
+  "chars": 73011,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010301698",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105010301698.txt",
+  "chars": 68653,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "other:n3",
+  "txt": "data/fulltext/txt/other_n3.txt",
+  "chars": 63788,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105025885742",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105025885742.txt",
+  "chars": 57391,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034377378",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034377378.txt",
+  "chars": 46388,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010815648",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105010815648.txt",
+  "chars": 38571,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105018453456",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105018453456.txt",
+  "chars": 32194,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:138ff0e55b02c1616118cfb8b4c0ae9e03b52092",
+  "txt": "data/fulltext/txt/s2_138ff0e55b02c1616118cfb8b4c0ae9e03b52092.txt",
+  "chars": 28666,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/CAIT70489.2026.11553922",
+  "txt": "data/fulltext/txt/ieee_10.1109_CAIT70489.2026.11553922.txt",
+  "chars": 20488,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

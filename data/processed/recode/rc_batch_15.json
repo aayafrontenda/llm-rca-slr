@@ -1,0 +1,226 @@
+[
+ {
+  "record_id": "s2:f5a37b7e117a959920e4455720112b5dc6eea66d",
+  "txt": "data/fulltext/txt/s2_f5a37b7e117a959920e4455720112b5dc6eea66d.txt",
+  "chars": 99413,
+  "title": "Collaborative Knowledge Distillation and Reinforcement Learning for Automated Ticket Triage in Large-Scale Production Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NONAGENT",
+    "gemini": "WORKFLOW",
+    "claude_notes": "CoTriage: LLM reasoning distilled into SLM triager, which serves as RL reward for a ticket summarizer; routes incident tickets (kernel, network, OS) to teams. Accuracy tables missing from digest; text-only tickets.",
+    "gemini_notes": "Deployed at ByteDance STE; Qwen3-8B CoTriage beats Qwen3-8B baselines and cuts tokens 72.9% vs Triangle, but trails GPT-3.5 TickIt/Triangle on ACC@1 and struggles on overlapping tail team (F1=0.087)."
+   }
+  ]
+ },
+ {
+  "record_id": "acm:10.1145/3797149",
+  "txt": "data/fulltext/txt/acm_10.1145_3797149.txt",
+  "chars": 91516,
+  "title": "TSGuard: Automated User-Centric Incident Diagnosis for AI Workloads in the Cloud",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "TRIAGE",
+    "gemini": "RCL",
+    "claude_notes": "User-centric multi-agent: historical incident RAG, hierarchical root-cause taxonomy, rulebase, iterative verification scripts. Output is root-cause category label. Inputs mostly ticket text plus stack traces.",
+    "gemini_notes": "User-centric pre-ticket multi-agent diagnosis with active verification; $0.102/incident online cost; struggles on user-side errors and unseen complex multi-fault incidents (42.5% to 0%); code/data not released."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:88d73fb8ee477b543c36ee8e107c90d7fd7951be",
+  "txt": "data/fulltext/txt/s2_88d73fb8ee477b543c36ee8e107c90d7fd7951be.txt",
+  "chars": 68826,
+  "title": "ORCA: Observability-Grounded Program Repair for Microservice Incidents",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Telemetry-grounded localization of faulty code/config then agentic patching; borderline EC4 but input is paired runtime telemetry. Benchmark 'will be made publicly available'. LLM backbone not named in digest; main result tables missing.",
+    "gemini_notes": "Hybrid SBFL+repair-graph agents bridge telemetry RCA and APR. Manual inspection confirms 31/45 real-incident C4 mitigations address faults; 94/150 real-incident cases are mutations. No public artefact URL yet."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2509.15635",
+  "txt": "data/fulltext/txt/arxiv_2509.15635.txt",
+  "chars": 67281,
+  "title": "MicroRCA-Agent: Microservice Root Cause Analysis Method Based on Large Language Model Agents",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "HYBRID",
+    "claude_notes": "Technical report: Drain log templates, Isolation Forest trace anomalies, symmetric-ratio metric filtering, two-stage LLM summarization, then cross-modal prompt. EVAL section empty in digest; ablation numbers and LLM missing.",
+    "gemini_notes": "Technical report; LLM backbone and score formula unstated. Despite 'Agent' title, uses fixed ML+LLM pipeline (Drain, Isolation Forest, 3-stage prompting). Bad-case analysis shows trace hallucination; log+metric beats full fusion."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035836353",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035836353.txt",
+  "chars": 48941,
+  "title": "HybridLog: LLM-Powered Log Anomaly Analysis with Heterogeneous Semantic Collaboration Training",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Log anomaly detection (normal/abnormal) on supercomputer logs; LLM-extracted anomaly features give category-level interpretability only, no localization/RCA. Digest lacks result numbers.",
+    "gemini_notes": "Hybrid BERT+Grok 3+Decision Tree; quantitative eval is binary detection on 50k downsampled logs (baselines copied from papers); RCA explanations only qualitatively shown on 3 BGL logs. | Sec. 3.1, Fig. 2, and Sec. 4.5 (Fig. 3\u20134): Grok 3 extracts anomaly types/features and generates RCA explanations for detected log anomalies; Table 2 evaluates F1 on BGL and Thunderbird."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035600041",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035600041.txt",
+  "chars": 45211,
+  "title": "TAMO-FoA: Tool-Augmented AIOps for Reliable RCA in Cloud-Native Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "SOP-enhanced ReAct agent + CNN/BERT+LSTM/GNN multimodal encoder + HDM-2 hallucination detector. Paper mixes survey-style synthesis; dataset and backbone LLM unclear in digest.",
+    "gemini_notes": "Distinct from TAMO (n=65). Caveats: lacks per-dataset breakdown, conflicting production accuracy (78.4% Table III vs 76.3% Sec. V.E.2), truncated sentence (p.6), and placeholder DOIs/pages in references."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105004793362",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105004793362.txt",
+  "chars": 27052,
+  "title": "RELA: An Online-Offline Framework for Rules Enhanced Logs Analysis Based on Large Language Models",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Log anomaly detection plus free-text anomaly explanation; no root cause localization or failure-type diagnosis -> EC2. Borderline under 'explains root cause' grey rule. Digest truncated in results.",
+    "gemini_notes": "Private 2000-log dataset lacks class balance and external baselines; WizardLM-13B unexpectedly improved on Random_1 (+8.7%) over Top1 (+1.0%); abstract's 3% gain conflicts with Table II. | Sec. III.B & IV: GPT-4 induces 20 rules for offline RAG with Vicuna-13B/WizardLM-13B on service logs; Table II detection accuracy and Fig. 4 expert explanation evaluation."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.07052",
+  "txt": "data/fulltext/txt/arxiv_2607.07052.txt",
+  "chars": 17076,
+  "title": "Progressive Crystallization: Turning Agent Exploration into Deterministic, Lower-Cost Workflows in Production",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Contribution is cost/workflow lifecycle (agent traces -> deterministic playbooks); no diagnosis accuracy evaluated. Borderline: production incident-handling agent could argue INCLUDE CLOUD E2E.",
+    "gemini_notes": "Distills LLM agent traces into hybrid/deterministic playbooks with automatic demotion on drift. Short 4-page industry paper; LLM model, telemetry modalities, and controlled baselines omitted; companion to arXiv:2606.09122. | Sec. III\u2013IV, Table I\u2013II, and Sec. VIII (Fig. 2\u20133): LLM agent platform for Azure cloud network incident resolution crystallizes traces into deterministic playbooks in production."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:f82679788ce158ce6c7c25be70b16eae01c0f694",
+  "txt": "data/fulltext/txt/s2_f82679788ce158ce6c7c25be70b16eae01c0f694.txt",
+  "chars": 92253,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "other:n4",
+  "txt": "data/fulltext/txt/other_n4.txt",
+  "chars": 87192,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055175555",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055175555.txt",
+  "chars": 76349,
+  "title": "OpsAgent: An Evolving Multi-agent System for Incident Management in Microservices",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85199055027",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85199055027.txt",
+  "chars": 75132,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055062422",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055062422.txt",
+  "chars": 66369,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2607.04623",
+  "txt": "data/fulltext/txt/arxiv_2607.04623.txt",
+  "chars": 65285,
+  "title": "Can LLMs Really Recover Microservice Failures? A Recovery-Aware Evaluation of Diagnosis-to-Action Reasoning",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "acm:10.1145/3799682.3840085",
+  "txt": "data/fulltext/txt/acm_10.1145_3799682.3840085.txt",
+  "chars": 52225,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2605.03505",
+  "txt": "data/fulltext/txt/arxiv_2605.03505.txt",
+  "chars": 47966,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046391084",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105046391084.txt",
+  "chars": 33838,
+  "title": "VeriTrail-RCA: Evidence-Verified Root Cause Localization for Microservice Backends",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2607.11357",
+  "txt": "data/fulltext/txt/arxiv_2607.11357.txt",
+  "chars": 32838,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85214714619",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85214714619.txt",
+  "chars": 24923,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:31f0384ad9fa37a6e6d70c1599b08fef01f1d767",
+  "txt": "data/fulltext/txt/s2_31f0384ad9fa37a6e6d70c1599b08fef01f1d767.txt",
+  "chars": 21575,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

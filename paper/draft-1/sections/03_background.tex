@@ -1,0 +1,224 @@
+\section{Background and problem formulation}
+\label{sec:background}
+
+This section sets the terms used in the rest of the review. It describes how failures are handled in cloud operations and which telemetry is available for diagnosis, defines the diagnosis task and the metrics used to evaluate it, summarises the methods that were used before language models, and introduces the LLM techniques on which the reviewed papers are based. Readers familiar
+with AIOps and with LLM agents can continue with Section~\ref{sec:taxonomy}.
+
+\subsection{Incident management and the place of diagnosis}
+\label{sec:bg-incident}
+
+Cloud service providers and large web companies handle failures through incident management. An \emph{incident} is an unexpected disruption or deterioration of a service. It is opened by a monitor that fires an alert or by a customer report,
+and it is closed when the service is restored and the cause is understood
+\citep{chen2020towards}.
+We divide the life cycle of an incident into four stages, which surveys of AIOps describe in similar, if differently named,
+steps \citep{zhang2024survey,zhang2025survey}:
+
+\begin{enumerate}
+\item \emph{Detection.} An anomaly detector or a threshold on a service-level indicator, such as latency, error rate or
+availability, raises an alert, and related alerts are grouped into one incident.
+\item \emph{Triage.} The incident is assigned a severity and a category and routed to the team that owns the affected
+component. A wrong assignment adds hand-overs and delays every later stage.
+\item \emph{Diagnosis.} On-call engineers locate the faulty component and determine what went wrong. This is root cause
+analysis in the narrow sense.
+\item \emph{Mitigation.} The service is restored, for example by rolling back an app version, restarting or scaling out components, or failing over to another region; this stage also includes a post-incident report documenting what went wrong and how it was fixed.
+\end{enumerate}
+
+The stages may not occur in this sequence. Before the diagnosis is finished, engineers often try a mitigation; if it fails, they go back to diagnosis. The key point for this review is that diagnosis lies between two stages which are already mostly automated, detection via monitoring and mitigation through scripting, and it still requires a lot more human judgement than either of them. The scope of the review follows from this. Pure anomaly detection is excluded
+unless the method also localizes the fault, and pure remediation from a known root cause is excluded as well
+(Section~\ref{sec:criteria}). Triage is included because routing an incident already requires a coarse diagnosis of where
+the fault lies. Of the \nCorpus{} included studies, \nTaskTriage{} address triage, \nTaskRCL{} root cause localization and
+\nTaskEtoE{} end-to-end diagnosis that also proposes or executes a mitigation.
+
+\subsection{Observability of cloud and microservice systems}
+\label{sec:bg-observability}
+
+\paragraph{Why failures propagate}
+A microservice application is split into many small services that communicate over the network, are deployed
+independently and usually run as containers on an orchestrator, in practice most often Kubernetes. A user request enters
+at a front-end service and fans out along a call graph to tens of other services, databases and caches. This structure
+makes failures travel. A fault in one service, such as a memory leak, a slow query or a faulty configuration change,
+increases latency or errors for every service that calls it; retries and timeouts amplify the load; and services that share
+a node, a network link or a database are affected even if they never call each other. Therefore, the component that raises the first or loudest alert is often a victim rather than the cause, which is the main problem for root cause analysis of these systems and explains why the anchoring errors discussed in Section~\ref{sec:synthesis} are so expensive.
+
+\paragraph{Telemetry}
+The operators monitor these systems by means of various types of telemetry, as shown in Table~\ref{tab:telemetry}. The three
+classical signals are \emph{metrics}, numeric time series such as CPU use, memory, request rate, latency and error rate per
+service or container; \emph{logs}, semi-structured text records written by the application and the platform; and
+\emph{traces}, which follow a single request through the services it visits as a tree of timed spans. Alerts and events
+(for instance, a pod restart or a deployment) mark points in time where something changed. Two further sources are not
+telemetry in the strict sense but are central for language models: \emph{incident tickets and post-incident reports}, which
+engineers write in natural language, and \emph{code and configuration}, including the history of changes. Section~\ref{sec:telemetry}
+analyses which of these sources the reviewed systems use.
+
+\begin{table}[t]
+\centering
+\caption{Sources of diagnostic information in cloud and microservice systems and what they mean for a language model.}
+\label{tab:telemetry}
+\small
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+Source & What it shows & Difficulty for an LLM \\
+\midrule
+Metrics & Usage, load level, latency and error rates over time for each component & Numeric series are poorly represented as tokens; an incident has thousands of series \\
+Logs & Events and errors as written by developers, including stack traces & Huge volume and highly repetitive templates; only a few lines are relevant \\
+Traces & Paths and timings of individual requests across services & Large trees; the signal is in the structure and timing rather than in the text \\
+Alerts and events & The time and place where a threshold was crossed or the system changed & Many correlated alerts per incident; the first alert is usually only a symptom \\
+Tickets and reports & Symptoms, impact and the history of past fixes, described by engineers & Easy for an LLM to read, but written after the fact and of uneven quality \\
+Code and configuration & What the system is supposed to do and what changed recently & Needs access to the repositories; large and specific to each system \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Testbeds}
+Because production telemetry is rarely shared, much of the research is done on open-source demonstration applications
+deployed on a Kubernetes cluster, into which faults are injected with chaos engineering tools \citep{hatami2025automated}.
+The most frequent are Online Boutique, a demonstration online shop published by Google; Train-Ticket, a railway booking
+system built as a research benchmark
+\citep{zhou2018fault};
+Sock Shop; and the SocialNetwork and HotelReservation applications that AIOpsLab uses \citep{chen2025aiopslab}. More recent
+benchmarks add the OpenTelemetry demonstration shop \citep{gong2026orca} and telemetry from enterprise systems
+\citep{xu2025openrca}. Section~\ref{sec:evaluation} reports how often each is used. Two properties of testbeds matter for
+interpreting results. They are small compared with production systems, and their faults are injected one at a time from a
+fixed catalogue, so the root cause is clean and labelled, while production incidents often have several contributing
+causes and a label that is decided only in the post-incident review.
+
+\subsection{The failure diagnosis task}
+\label{sec:bg-task}
+
+Let $C=\{c_1,\dots,c_n\}$ be the components of a system at the granularity of interest (services, pods, nodes, or
+individual metrics and code locations), and let $G=(C,E)$ be the dependency or call graph between them, when it is known.
+For an incident detected at time $t_d$, the diagnosis receives the telemetry $\mathcal{T}_W$ of a time window $W$ around
+$t_d$ (metrics, logs, traces and alerts) and possibly additional knowledge $\mathcal{K}$, such as tickets, runbooks,
+documentation or code. We describe a diagnosis method as a mapping
+\begin{equation}
+f:\ (\mathcal{T}_W,\, G,\, \mathcal{K}) \;\mapsto\; (\hat{R},\, \hat{\phi},\, \hat{m}),
+\label{eq:diagnosis}
+\end{equation}
+where $\hat{R}=(\hat{c}_1,\dots,\hat{c}_k)$ is a ranked list of candidate root-cause components, $\hat{\phi}\in\Phi$ is the
+fault type from a set $\Phi$ (for example CPU exhaustion, memory leak, network delay, misconfiguration or a code defect), and
+$\hat{m}$ is an optional mitigation. The ground truth is a root-cause component $c^\ast\in C$, or a set $V\subseteq C$ when
+several components are faulty, together with a fault type $\phi^\ast$. The three operational tasks of
+Section~\ref{sec:taxonomy} are special cases of~\eqref{eq:diagnosis}. \emph{Root cause localization} predicts $\hat{R}$, and
+often $\hat{\phi}$. \emph{Incident triage} is a classification problem: it predicts a category or the responsible team,
+which corresponds to a coarse $\hat{\phi}$ or to a coarse partition of $C$. \emph{End-to-end diagnosis} predicts all three
+outputs and is judged also by whether $\hat{m}$ restores the service. Language models add a fourth kind of output that
+classical methods did not produce: a natural-language explanation of why $\hat{c}_1$ is the cause, which is useful to
+engineers but hard to score.
+
+\paragraph{Metrics}
+Let $\mathcal{F}$ be a set of failure cases and, for a case $a$, let $\hat{R}_a$ be the ranked prediction and $c^\ast_a$
+the true root cause. The ranking metrics used most often in root cause analysis are top-$k$ accuracy, its average over
+$k$, and the mean reciprocal rank:
+\begin{equation}
+\begin{gathered}
+\mathrm{AC@}k=\frac{1}{|\mathcal{F}|}\sum_{a\in\mathcal{F}}\mathbb{1}\!\left[c^\ast_a\in\{\hat{c}_{a,1},\dots,\hat{c}_{a,k}\}\right],
+\qquad
+\mathrm{Avg@}k=\frac{1}{k}\sum_{j=1}^{k}\mathrm{AC@}j,
+\\[4pt]
+\mathrm{MRR}=\frac{1}{|\mathcal{F}|}\sum_{a\in\mathcal{F}}\frac{1}{\mathrm{rank}_a(c^\ast_a)} .
+\end{gathered}
+\label{eq:metrics}
+\end{equation}
+AC@1 is the share of cases in which the top-ranked component is the root cause; studies that return a single answer, as
+most LLM-based systems do, effectively report AC@1, often under the name \emph{accuracy}. Fault-type identification and
+triage are scored as classification, with accuracy, precision, recall and F1. Agent benchmarks usually report a
+\emph{success rate}, the share of tasks in which the final answer meets all requirements of the task; OpenRCA, for example,
+counts a prediction as correct only when every required element of the root cause matches the label and reports partially
+correct predictions separately \citep{xu2025openrca}. Generated explanations are scored with text-similarity metrics, with a
+second LLM acting as judge, or by engineers. Finally, deployed systems report operational measures, above all the
+\emph{mean time to repair}
+\begin{equation}
+\mathrm{MTTR}=\frac{1}{|I|}\sum_{i\in I}\left(t^{\mathrm{res}}_i-t^{\mathrm{det}}_i\right),
+\label{eq:mttr}
+\end{equation}
+the average time from detection to resolution over a set of incidents $I$ (some organisations measure from the onset of
+the failure instead of its detection). All of these metrics score the final answer only. Section~\ref{sec:evaluation}
+discusses how inconsistently they are used and which benchmarks also score the investigation that leads to the answer.
+
+\subsection{Pre-LLM approaches and their limits}
+\label{sec:bg-prellm}
+
+Root cause analysis for cloud and microservice systems was an active field before language models, and earlier surveys
+cover it in detail \citep{wang2024comprehensive,zhang2025failure}. We summarise the main families only as far as they serve
+as baselines or as components of the hybrid methods in Section~\ref{sec:taxonomy}.
+
+\emph{Statistical and causal methods} work mainly on metrics. They detect which series changed at the time of the failure and
+rank components by the strength of the change, or they learn a causal graph between metrics and search it for the variable
+whose change explains the others. CIRCA, for instance, builds a causal graph from the system architecture and treats the
+root cause as an intervention on that graph
+\citep{li2022causal}.
+\emph{Graph-based methods} exploit the dependency structure directly: they construct a graph of services and hosts,
+weight its edges by the correlation of anomalies, and rank candidates with random walks or PageRank-style propagation.
+MicroRCA is a typical example, which models anomaly propagation on an attributed graph of services and machines
+\citep{wu2020microrca}.
+\emph{Deep and graph neural models} learn representations of the system state from several modalities at once and are
+trained on labelled failures. Eadro, for example, combines traces, logs and metrics and learns anomaly detection and
+localization jointly
+\citep{lee2023eadro}.
+Log analysis forms a further line of work, in which log parsing into templates is followed by anomaly detection on
+template sequences.
+
+These methods are fast, cheap and work well on the telemetry they were designed for. Four limitations motivated the move to
+language models, and they recur as design goals throughout the corpus. First, they need complete and well-structured
+telemetry: a metric-based method cannot use a log message, and a trace-based method fails when traces are missing or
+sampled. Second, the learned models need labelled failures from the target system, which are rare, and they transfer poorly
+to systems they were not trained on. Third, their output is a ranked list of components without an explanation, which
+engineers must still verify by hand. Fourth, they cannot use the large body of unstructured knowledge that engineers rely
+on, such as past tickets, runbooks, documentation and code. Language models address the third and fourth limitation
+directly; whether they also address the first two is less clear, and the hybrid methods of Section~\ref{sec:tax-hybrid}
+keep classical localizers precisely because they remain strong on structured telemetry.
+
+\subsection{Language models and agents}
+\label{sec:bg-llm}
+
+\paragraph{Models}
+The reviewed systems are built on decoder-only transformer language models trained on large text and code corpora and then
+tuned to follow instructions. Two properties shape every design in the corpus. The model reads a bounded \emph{context
+window} of tokens, so telemetry must be selected or compressed before it reaches the model
+(Section~\ref{sec:tel-context}); and its output is generated token by token, so a fluent explanation can be produced without
+evidence for it, the behaviour usually called hallucination. GPT-family models are the most frequently used, in \nLLMGPT{} studies (\nLLMGPTPct\%), followed by Qwen (\nLLMQwen), Claude (\nLLMClaude), Llama
+(\nLLMLlama) and DeepSeek (\nLLMDeepSeek). \nLLMOpen{} studies use at least one open-weight model, \nLLMClosedOnly{} rely on
+closed models only, and \nLLMNotStated{} (\nLLMNotStatedPct\%) do not name the model they use, a reporting gap we return to in
+Section~\ref{sec:evaluation}.
+
+\paragraph{Prompting and retrieval}
+The simplest way to apply an LLM to diagnosis is to place the incident description and selected telemetry in a prompt and
+ask for the root cause, without examples (zero-shot) or with a few solved cases (few-shot or in-context learning). Prompts
+that ask the model to reason step by step before answering, known as chain-of-thought prompting
+\citep{wei2022chain},
+are common. \emph{Retrieval-augmented generation} (RAG)
+\citep{lewis2020retrieval}
+adds a retrieval step: the system searches a store of past incidents, runbooks or documentation for entries similar to the
+current incident and adds them to the prompt. \citet{zhang2024automated} showed early that in-context learning over
+retrieved historical incidents can outperform fine-tuned models on incident tickets. Retrieval is used in \nKnowRAG{} papers of our corpus.
+
+\paragraph{Fine-tuning}
+A pretrained model can also be adapted by training it further on labelled diagnosis data. \citet{ahmed2023recommending} fine-tuned GPT-3.x models
+on historical incidents; later work uses parameter-efficient fine-tuning of open models \citep{zhang2025llm} or combines
+supervised fine-tuning with reinforcement learning to train small models specifically for diagnosis
+\citep{he2026opsllm,xie2026foundroot,lee2026fault}. Fine-tuning is used in \nKnowFT{} papers. It removes the dependence on
+an external API, which matters for privacy and cost, but brings back the need for labelled data that limited the pre-LLM
+methods.
+
+\paragraph{Tools and agents}
+An \emph{LLM agent} is a model that runs in a loop, decides on an action, observes its result and decides again. In the
+ReAct pattern
+\citep{yao2023react},
+the model alternates a written reasoning step with a tool call and reads the tool output before the next step. To diagnose problems, agents usually query the monitoring stack (metrics, log search and traces), run commands on the orchestrator, and write and execute code to analyse the data. \citet{roy2024exploring} and
+RCAgent \citep{wang2024rcagent} were among the first to apply such agents to cloud incidents, and tool access is now the
+most common addition to the base model in the corpus (\nKnowTools{} studies). Agents differ in how much freedom they
+receive. In \emph{workflow} systems the model follows a process written by engineers, often taken from standard operating procedures (SOPs) or troubleshooting manuals \citep{chen2024automatic}, whereas in \emph{autonomous} agents it conducts the investigation on its own. Memory of past investigations and reflection on unsuccessful attempts are common extensions.
+
+\paragraph{Multi-agent systems}
+Several agents can share the work, each with its own role, tools and prompt, for instance one agent per telemetry modality,
+a planner and several executors, or agents that propose and agents that check a hypothesis. mABC lets agents vote on the
+root cause \citep{zhang2024mabc}, and Flow-of-Action combines a main agent with auxiliary agents that are constrained by
+SOPs \citep{pei2025flow}. Multi-agent designs appear in \nMultiAgent{} studies (\nMultiAgentPct\%). They make it easier to
+keep each context small and to specialise prompts, at the price of coordination: information can be lost between agents,
+and an error of one agent propagates to the others (Section~\ref{sec:synthesis}).
+
+\paragraph{From techniques to paradigms}
+These techniques are combined in many ways, and the label a study gives itself (agent, copilot, framework) is not a reliable
+guide to what it does. The taxonomy of Section~\ref{sec:taxonomy} therefore classifies studies by how much control over the
+diagnosis process the model has, from a single model call over a fixed context to an autonomous agent, and separately
+records the hybrids in which a graph, causal or statistical model carries part of the reasoning.

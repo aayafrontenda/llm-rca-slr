@@ -1,0 +1,94 @@
+\section{Introduction}
+\label{sec:intro}
+
+Microservice-based cloud services suffer from failures which are hard to diagnose. A request passes
+through dozens of services, each with its own deployment, configuration and resource limits, and a fault in one of them
+propagates along call chains, retries and shared infrastructure until it surfaces as an alert in a different place. Site
+reliability engineers must then find the root cause under time pressure, from heterogeneous telemetry: logs, metric series,
+distributed traces, alerts, and incident tickets written by other engineers. The time spent on this diagnosis is a large part
+of the time to repair, and therefore of the cost of an outage.
+
+Root cause analysis (RCA) for such systems has a long history before language models. Statistical and causal-discovery methods,
+random walks on dependency graphs and deep and graph neural models localize faulty components from metrics, logs and traces
+\citep{wang2024comprehensive,zhang2025failure}. These methods work well on the telemetry they were designed for, but they
+need complete and well-structured data, often labelled failures, and they give engineers a ranked list of components rather
+than an explanation. They also transfer poorly to systems other than the ones they were trained on.
+
+Large language models (LLMs) change several of these constraints. They read logs, tickets and documentation as text, can
+explain their conclusions in the language engineers use, and, when equipped with tools, can query telemetry themselves. Since
+2023 they have been applied to failure diagnosis in three broad waves: first to incident tickets at large cloud providers,
+generating root causes and mitigation steps from incident descriptions \citep{ahmed2023recommending,zhang2024automated} and
+predicting root cause categories \citep{chen2024automatic}; then as tool-using and multi-agent systems that investigate
+telemetry on their own \citep{roy2024exploring,wang2024rcagent,zhang2024mabc,pei2025flow}; and, most recently, together with
+dedicated benchmarks that measure how well such agents actually diagnose failures \citep{xu2025openrca,chen2025aiopslab,wang2026cloud,gong2026orca}.
+The pace is high: of the \nCorpus{} primary studies we include, \nYearD{} were published in the first eleven months of 2026.
+
+\paragraph{The gap}
+Existing reviews cover parts of this landscape (Table~\ref{tab:surveys}). Surveys of root cause analysis and failure
+diagnosis in microservices \citep{wang2024comprehensive,zhang2025failure,li2026surveying,sahebjade2026systematic} treat LLMs
+as one technique among many, and were in part written before the agentic systems and benchmarks of 2025--2026 appeared.
+Surveys of LLMs for AIOps \citep{zhang2024survey,zhang2025survey,shi2026why} cover the whole operations lifecycle, of which
+diagnosis is one task. Other reviews address a single modality \citep{ma2026llm4log,arfanuddin2026microservice}, a single
+technique \citep{erdos2026from}, self-healing and remediation \citep{bonilla2026ai}, or agentic operations including networks
+\citep{zhao2026from,bilal2026large}. To our knowledge, no systematic review focuses on LLM-based failure diagnosis itself and
+covers the recent wave of agentic RCA systems, benchmarks, and empirical studies of why these agents fail.
+
+\begin{table}[!htbp]
+\centering
+\caption{Comparison with existing reviews. Method as declared by the authors; period and number of reviewed papers as
+stated in each review (n/s: not stated); LLM and diagnosis focus verified against each review.}
+\label{tab:surveys}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.05cm} c >{\raggedright\arraybackslash}p{1.35cm} >{\centering\arraybackslash}p{1.25cm} r c c >{\raggedright\arraybackslash}X}
+\toprule
+Review & Year & Method & Period & Papers & LLM & Diag & Scope relative to this review \\
+\midrule
+\citet{wang2024comprehensive} & 2024 & Survey & n/s & n/s & partial & yes & RCA methods in general; precedes most agentic RCA work \\
+\citet{zhang2025failure} & 2025 & Survey & past 20 years & 98 & partial & yes & Failure diagnosis in microservices; LLMs not the focus \\
+\citet{li2026surveying} & 2026 & Review & 2017--2025 & 97 & partial & yes & RCA techniques for multi-service applications \\
+\citet{sahebjade2026systematic} & 2026 & Systematic survey & 2017--2026 & 110 & partial & yes & Microservice RCA, LLMs one of several families \\
+\citet{zhang2024survey} & 2024 & Survey & n/s & n/s & yes & partial & LLMs for failure management, whole lifecycle \\
+\citet{zhang2025survey} & 2025 & Survey & 2020--2024 & 183 & yes & partial & LLMs for AIOps as a whole \\
+\citet{shi2026why} & 2026 & Systematic review & from 2017 & 196 & yes & partial & Transformers and LLMs across AIOps tasks \\
+\citet{ma2026llm4log} & 2026 & Systematic review & 2020--2025 & 145 & yes & partial & Log analysis only \\
+\citet{arfanuddin2026microservice} & 2026 & SLR & 2018--2025 & 82 & partial & partial & Microservice log analysis only \\
+\citet{erdos2026from} & 2026 & PRISMA SLR & to Jan.\ 2026 & 31 & yes & partial & GraphRAG for AIOps only \\
+\citet{bonilla2026ai} & 2026 & SLR & 2021--2026 & 99 & partial & partial & Self-healing in the edge--cloud continuum \\
+\citet{zhao2026from} & 2026 & Survey & to Aug.\ 2026 & n/s & yes & partial & Agentic service operations, capability and authority \\
+\citet{bilal2026large} & 2026 & Survey (PRISMA-style) & to Aug.\ 2026 & 185 & yes & partial & Agentic NetOps and AIOps, including networks \\
+\midrule
+This review & 2026 & PRISMA 2020 SLR & 2022--2026 & \nCorpus & yes & yes & LLM-based failure diagnosis \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Research questions}
+The paper is built around four research questions that are addressed in Sections~\ref{sec:taxonomy} to \ref{sec:challenges} and summarised in Section~\ref{sec:conclusion}.
+
+\begin{itemize}
+\item \textbf{RQ1 (Architectures):} How have LLM-based approaches for diagnosing failures in cloud and microservice systems evolved across architectural paradigms, and which operational tasks does each of them handle?
+\item \textbf{RQ2 (Telemetry and knowledge):} How do these systems ingest and reason over heterogeneous runtime telemetry, and what is the impact of structured priors such as SOPs, dependency graphs, causal models and retrieved past incidents on diagnosis?
+\item \textbf{RQ3 (Evaluation):} What benchmarks, datasets and metrics are used, and can the reported results be compared with each other?
+\item \textbf{RQ4 (Open challenges):} Which barriers (context overload, latency and cost, reasoning failures, privacy and safety of autonomous actions) remain for production use?
+\end{itemize}
+
+\paragraph{Contributions}
+The review makes four contributions.
+\begin{enumerate}
+\item A PRISMA 2020 systematic review of LLM-based failure diagnosis in cloud and microservice systems, from
+\nIdentified{} records in five sources plus citation searching to \nCorpus{} primary studies published between 2023 and
+November 2026.
+\item A transparent, validated protocol for LLM-assisted screening and dual LLM extraction, with human checks and released
+decisions, scripts and data, that other reviewers can reuse.
+\item A two-dimensional taxonomy, architectural paradigm by operational task, together with an analysis of how the
+systems handle telemetry and external knowledge.
+\item A synthesis of the empirical evidence on why LLM-based diagnosis fails, an analysis of evaluation fragmentation, and a
+roadmap of open challenges for research and practice.
+\end{enumerate}
+
+\paragraph{Structure}
+Section~\ref{sec:method} describes the review method. Section~\ref{sec:background} introduces observability, the diagnosis
+task and pre-LLM approaches. Section~\ref{sec:taxonomy} presents the taxonomy (RQ1), Section~\ref{sec:telemetry} telemetry and
+knowledge (RQ2), and Section~\ref{sec:evaluation} benchmarks and evaluation practice (RQ3). Section~\ref{sec:synthesis}
+synthesises the empirical evidence on why LLM-based diagnosis fails, Section~\ref{sec:challenges} discusses open challenges
+and threats to validity (RQ4), and Section~\ref{sec:conclusion} concludes.

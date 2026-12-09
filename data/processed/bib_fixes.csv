@@ -1,0 +1,9 @@
+record_id,field,value,source
+scopus:2-s2.0-105035361859,author,"Liu, Leyi and Ning, Yongqian and Sun, Zhendong and Liu, Yan","first page of the paper (Scopus swapped family and given names)"
+scopus:2-s2.0-105032700334,author,"Pan, Hui and Pang, Peng and Deng, Churan and Zhao, Shuang and Ma, Guanxiong and Luo, Xuan","first page of the paper (Scopus swapped family and given names)"
+scopus:2-s2.0-105010186300,title,"{OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?}","title case of the Scopus title; tool name as written by the authors"
+arxiv:2605.12729,type,article,"Web of Science record: journal article"
+arxiv:2605.12729,booktitle,,"Web of Science record: journal article"
+arxiv:2605.12729,journal,Computer Science Review,"Web of Science record"
+arxiv:2605.12729,volume,63,"arXiv journal_ref: Computer Science Review 63 (2027) 101075"
+arxiv:2605.12729,pages,101075,"arXiv journal_ref (article number)"

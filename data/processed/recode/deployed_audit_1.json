@@ -1,0 +1,154 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105034666082",
+  "title": "TrioXpert: An Automated Incident Management Framework for Microservice System",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034666082.txt",
+  "settings": "deployed;benchmark",
+  "evidence": "Sec. IV: \"TrioXpert has been deployed in Lenovo's production-grade microservice platform ... it requires 26 seconds on average to produce a diagnosis, and identifies the correct root cause within two prediction attempts\"; quantitative results are on datasets D1/D2 from the AIOps community (Table II).",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85208398902",
+  "title": "RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85208398902.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 6.1: 'We evaluate the performance of RCAgent on OoD jobs in the first two weeks of the system's deployment' (SRE Helpfulness scores); Sec. 4.2: 'a dataset of 15, 616 anomalous jobs of one-month cloud system history'",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85191980033",
+  "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85191980033.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 1: \"has been actively deployed by an incident management team at Microsoft for a period spanning several months\"; deployment section: running time per handler across teams (Table 4), \"The root cause prediction module has also been rolled out in the Transport service\", \"According to the collected feedback, most OCEs expressed satisfaction with RCACopilot\". Offline: \"one-year dataset of 653 incidents from Microsoft's Transport service\" (Sec. 5.1).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047312964",
+  "title": "Scaling Mobile Chaos Testing with AI-Driven Test Execution",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047312964.txt",
+  "settings": "deployed",
+  "evidence": "Abstract: 'Since Q1 2024, our system has executed over 180,000 automated chaos tests across 47 critical flows in Uber\u2019s Rider, Driver, and Eats applications'; 'Automated root cause analysis reduced debugging time from hours to minutes, achieving 88% precision@5' (Table 5). Faults injected by uHavoc in production on test-tenancy requests; outcomes reported from production use.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "acm:10.1145/3799682.3840085",
+  "title": "GraphMind: From Operational Traces to Self-Evolving Workflow Automation",
+  "txt": "data/fulltext/txt/acm_10.1145_3799682.3840085.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 7 Deployment and Usage Study: \"field study of GraphMind's production deployment across four cloud database services at Microsoft, covering 194 real-world investigation conversations over a 12-week period ... All conversations were initiated by on-call engineers during live incident triage\". Also offline \"Evaluated on 93 held-out incidents\" (Sec. 6.2).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "arxiv:2604.26805",
+  "title": "Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations",
+  "txt": "data/fulltext/txt/arxiv_2604.26805.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 3.2 Table 2: 'Online production deployment results over a six-month window'; 'achieves 80% root-cause analysis accuracy'; offline: 104 'operational events sampled from production logs' annotated by SREs",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049721683",
+  "title": "AIDA: Accelerating Root Cause Analysis for Multi-Vendor Device Failures with LLM-Powered Reasoning",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049721683.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: \"Deployed for over a year, AIDA has achieved 95.4% precision with interpretable output and reduced the median RCA time from 72.6 hours to 1.6 minutes\" (Sec. 4 Deployment Experience); Sec. 5: \"a dataset of 180 real-world, non-trivial failures from our production network\" (Alibaba Cloud).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85214556222",
+  "title": "Large Language Models Can Provide Accurate and Interpretable Incident Triage",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85214556222.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Abstract: \"We deployed COMET on multiple cloud services within Microsoft, where it has operated continuously for over six months\"; Sec. IV (Table IV): online incidents \"within a one-month timeframe\", \"improves accuracy by 30% and reduces the TTM by 35%\". Offline eval (Sec. V) on Microsoft incidents.",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045858576",
+  "title": "Aloha: Localizing Batch Failures in Large-scale Cloud Systems via Contrast Analysis and Human-in-the-Loop Agent",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045858576.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 4: \"We deployed the proof-of-concept version of Aloha in Microsoft's cloud service system. It has been running for over three month.\" Engineers reported time per case \"decreased from ~10 hours to ~0.5 hours\"; 127 real-world batch failure cases piloted, true root cause in top-5 for 93.7%.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055169307",
+  "title": "OpsLens: Runbook-Free Root Cause Analysis via Multi-agent Collaboration and Tool Management",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055169307.txt",
+  "settings": "deployed;prod-replay;benchmark",
+  "evidence": "Sec. 5: 'Since June 2025, OpsLens has been deployed in four production systems of Platform A in Huawei ... When a production alert is triggered, the alert metadata ... are automatically passed to OpsLens' with a production case study (Sec. 5.1, Fig. 10) and lessons learned; offline on two Huawei production datasets (31 cases; 259 network alerts, Sec. 4.6) and OpenRCA.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033606990",
+  "title": "RAG-Based Code Intelligence for Real-Time Fault Diagnosis in Enterprise Systems",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033606990.txt",
+  "settings": "deployed;prod-replay;testbed;benchmark",
+  "evidence": "Sec. V: 'Three real-world enterprise deployments demonstrate the practical effectiveness' (FinTech, HealthTech, e-commerce case studies); Sec. VI-B: '6-month controlled study: Baseline (months 1\u20132, 347 incidents), RAG intervention (months 3\u20134)'; also 'Partner Data' from three organizations, 'Synthetic Dataset ... using JMeter v5.5 and Gatling', and 'Public MSR-Bugs dataset'. Deployment details are thin",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048891891",
+  "title": "DLRover-LM: LLM Pre-Training Framework With Thousands of Accelerators in AntGroup",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048891891.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. V-C: 'DLROVER-LM has been deployed in AntGroup's production cluster since January 2024' with goodput/fault-tolerance/MTTR Jan 2024-Jan 2025 (Fig. 13); diagnosis on '30 real-world anomaly cases' (Fig. 15)",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105013968355",
+  "title": "A Multimodal Intelligent Change Assessment Framework for Microservice Systems Based on Large Language Models",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105013968355.txt",
+  "settings": "deployed;prod-replay;testbed",
+  "evidence": "Sec. 6: \"SCELM has been operational for over 11 months, monitoring thousands of changes weekly. Feedback from OCEs indicates that it detects nearly all erroneous changes\"; D1 from \"an e-commerce company serving over 100 million users\" (not public); D2 Hipster Shop with injected changes",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "acm:10.1145/3842744",
+  "title": "ChatRCA: A Root Cause Analysis Method via LLMs-based Multi-Agent with Human-in-the-Loop",
+  "txt": "data/fulltext/txt/acm_10.1145_3842744.txt",
+  "settings": "deployed;prod-replay;benchmark",
+  "evidence": "Sec. 5.7.2: \"we invited 15 operations engineers who frequently used ChatRCA to evaluate its output similarity and human-in-the-loop interaction experience\" (abstract: \"Deployment feedback further indicates its practical usefulness\"); D2 \"private dataset collected from the core system of a large enterprise cloud platform\" (CMCC, 100 real + 20 drill incidents); D1 TrainTicket and D3 GAIA public datasets. Deployment evidence is user feedback only (no period/incident counts): prod-replay if that is judged insufficient.",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:f486ba4fbb277fba777eff8f30d1223f8bd3dbc5",
+  "title": "Plumbline: When the Loss Lies, Validating LLM Training Correctly",
+  "txt": "data/fulltext/txt/s2_f486ba4fbb277fba777eff8f30d1223f8bd3dbc5.txt",
+  "settings": "deployed",
+  "evidence": "Sec. 4.1: \"At Amazon, Plumbline runs in production in two agentic use cases ... From September to October 2026, Day-0 onboarding found 61 problems at the versions we tested\".",
+  "set_by": "B quick pass (suggestion accepted)"
+ },
+ {
+  "record_id": "s2:29e72451cb428a73b1f0153ec048906c9a12a4e9",
+  "title": "Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning",
+  "txt": "data/fulltext/txt/s2_29e72451cb428a73b1f0153ec048906c9a12a4e9.txt",
+  "settings": "deployed",
+  "evidence": "Abstract: \"We report a field observation of one such agent (Claude Code) as it diagnosed eight database incidents in a production message-dispatch engine\"; \"27 agent sessions\" with fixes shipped via production deployments (Table 1)",
+  "set_by": "model (medium confidence)"
+ },
+ {
+  "record_id": "s2:d76fcaf11e0324a2b8cb143e4031d4660adda29b",
+  "title": "DBAgent: An RL-Based Agent for Autonomous Database Operations and Maintenance",
+  "txt": "data/fulltext/txt/s2_d76fcaf11e0324a2b8cb143e4031d4660adda29b.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 6.5: \"DBAgent was deployed in two real-world scenarios in 2025\" (Huawei ERP Feb-Jun; bank Jul-Sep); \"It reduced Average Handling Time (AHT) by 87%\". Offline: DWS benchmark from O&M tickets that \"originate from real production incidents\" (Sec. 6.1).",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "s2:6e22f08192daaf04c029e1480898b8a0172c1649",
+  "title": "From Bug Report to Pull Request: An Autonomous Agent Pipeline for Production Issue Resolution",
+  "txt": "data/fulltext/txt/s2_6e22f08192daaf04c029e1480898b8a0172c1649.txt",
+  "settings": "deployed",
+  "evidence": "Sec. 5: \"Sherlock is deployed in our production environment, where it processes real issue tickets across over 120 microservices ... The evaluation metrics below are drawn from this production deployment\"; Table 1: 100 production tickets, 41% full autonomous resolution.",
+  "set_by": "model (high confidence)"
+ },
+ {
+  "record_id": "s2:f96792115efcc2c0708358214897f9639576e62e",
+  "title": "When LLMs Listen to Experts: Accurate Failure Diagnosis in Operating Systems",
+  "txt": "data/fulltext/txt/s2_f96792115efcc2c0708358214897f9639576e62e.txt",
+  "settings": "deployed;prod-replay",
+  "evidence": "Sec. 6.1 Deployment: 'We have deployed OScope within the Foresight operations and maintenance (O&M) system at Alibaba for trial implementation across three teams. During a stable operational period spanning over three months, OScope successfully diagnosed 67 OS failures'; offline eval on '101 failure cases from the production' (Sec. 5.1.1).",
+  "set_by": "model (high confidence)"
+ }
+]

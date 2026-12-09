@@ -1,0 +1,96 @@
+{"record_id": "arxiv:2602.15362", "decision": "UNSURE", "code": "", "domain": "MS", "reason": "Correlates browser, API and server logs in microservice apps and uses LLMs to explain errors; unclear whether root cause is diagnosed and whether there is an evaluation."}
+{"record_id": "arxiv:2602.09937", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Process-level failure analysis of LLM RCA agents on the OpenRCA benchmark (1,675 runs, five LLMs) for cloud RCA."}
+{"record_id": "arxiv:2602.08804", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "RC-LLM uses an LLM to reason over fused metrics, logs and traces for microservice root cause localization, evaluated on CCF-AIOps."}
+{"record_id": "arxiv:2602.08426", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Block-sparse attention for LLM pre-filling efficiency; not failure diagnosis."}
+{"record_id": "arxiv:2602.06751", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Inter-procedural vulnerability detection in source code, no runtime data."}
+{"record_id": "arxiv:2603.29878", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Evaluates LLMs for RDF triple extraction from OpenStack logs; knowledge-graph generation, not diagnosis."}
+{"record_id": "arxiv:2602.04428", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Activation steering of LLM behavior; not failure diagnosis."}
+{"record_id": "arxiv:2601.23257", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Repository-level automated program repair on SWE-Bench Lite."}
+{"record_id": "arxiv:2601.13713", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Training LLMs to generate issue reproduction tests; development-time testing."}
+{"record_id": "arxiv:2601.09929", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "General hallucination detection and mitigation framework for LLMs in finance/law."}
+{"record_id": "arxiv:2601.09258", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "LatencyPrism profiles LLM inference latency anomalies; LLMs are the monitored workload, not part of the diagnosis method."}
+{"record_id": "arxiv:2601.07342", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "ReAct LLM agent does RCA over telecom/datacenter digital-twin graphs with unstructured evidence on synthetic scenarios; unclear if input is runtime operational data and how telecom-specific it is."}
+{"record_id": "arxiv:2601.04709", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Aligns time-series metrics into language model space with a retrieval-augmented diagnostic pipeline for cloud failure RCA, evaluated on six cloud benchmarks."}
+{"record_id": "arxiv:2601.00339", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "LM-powered agents interpret logs, infer root causes and recover faults in distributed computing continuum systems, evaluated on public fault datasets."}
+{"record_id": "arxiv:2601.03263", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Detects sycophancy in general LLM reasoning; general LLM failure analysis outside cloud operations."}
+{"record_id": "arxiv:2512.04474", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LLM-based log template extraction; log parsing only."}
+{"record_id": "arxiv:2512.03870", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "KV cache fusion for transformer efficiency; not failure diagnosis."}
+{"record_id": "arxiv:2512.00969", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Causal foundation model for prescriptive maintenance on production lines; no generative LLM."}
+{"record_id": "arxiv:2512.19697", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Fine-tuned GPT-4.1 nano classifies injected generic Kubernetes faults (pod kill, network delay, disk I/O) from pod logs and events in a 5G core test network."}
+{"record_id": "arxiv:2511.12916", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM multi-agent system for power grid / transformer fault diagnosis."}
+{"record_id": "arxiv:2511.02248", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Operator-level autoscaling for serving generative models; LLMs are the workload, not the method."}
+{"record_id": "arxiv:2511.00651", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Multi-agent LLM troubleshooting for telecom RAN and core networks."}
+{"record_id": "arxiv:2510.20333", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Benchmark of mobile GUI agents under environmental injection with judge-LLM failure analysis; outside cloud operations."}
+{"record_id": "arxiv:2510.15490", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Ripple builds service dependency graphs via TCP metadata injection; no LLM."}
+{"record_id": "arxiv:2510.12033", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Neurosymbolic causal RCA agent for smart manufacturing, evaluated on a rocket assembly testbed."}
+{"record_id": "arxiv:2510.10460", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Robustness and failure analysis of code-generation multi-agent systems."}
+{"record_id": "arxiv:2510.05733", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM-based few-shot industrial fault diagnosis on CWRU/SEU bearing datasets."}
+{"record_id": "arxiv:2510.01654", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "SoK and metric for closed-loop cybersecurity agents; security, not failure diagnosis."}
+{"record_id": "arxiv:2509.25676", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "LLM-guided fault localization in programming assignment source code and Defects4J."}
+{"record_id": "arxiv:2509.25370", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Error taxonomy and debugging for general LLM agents on ALFWorld, GAIA and WebShop."}
+{"record_id": "arxiv:2509.23735", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Empirical study of failures in low-code agentic workflow platforms, outside cloud operations."}
+{"record_id": "arxiv:2510.02334", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Attributes undesirable LLM behaviors to training data; general LLM failure analysis."}
+{"record_id": "arxiv:2509.19117", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "LLM vulnerability discovery in source code analyzed via code metrics."}
+{"record_id": "arxiv:2509.18458", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Synthetic long-context reasoning benchmark for LLMs; not failure diagnosis."}
+{"record_id": "arxiv:2509.15635", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "LLM agents fuse logs, traces and metrics to localize fault components and root causes in microservices."}
+{"record_id": "arxiv:2510.21717", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Multi-agent assistant for CERN UNICOS industrial control system operators."}
+{"record_id": "arxiv:2509.05936", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLM-assisted log anomaly detection with LLM-driven root cause explanations post-detection; unclear whether explanation is evaluated and whether target is network security or online services."}
+{"record_id": "arxiv:2509.03018", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Mycroft traces collective communication for RCA in LLM training; no LLM in the method."}
+{"record_id": "arxiv:2508.20370", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "RCLAgent uses multi-agent recursion-of-thought LLM reasoning over traces and metrics for microservice root cause localization on public datasets."}
+{"record_id": "arxiv:2508.12472", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "GALA combines statistical causal inference with LLM iterative reasoning over metrics, logs and traces for microservice RCA, evaluated on an open benchmark."}
+{"record_id": "arxiv:2508.07935", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Exception handling and root-cause linking inside LLM agentic workflows (AutoPR case study), outside cloud operations."}
+{"record_id": "arxiv:2508.02121", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Survey on operating LLM agent systems and their intra/inter-agent anomalies, not cloud/microservice diagnosis."}
+{"record_id": "arxiv:2508.01136", "decision": "INCLUDE", "code": "IC", "domain": "DB", "reason": "DBAIOps uses a reasoning LLM with knowledge graphs to infer root causes of database metric anomalies, evaluated on four database systems."}
+{"record_id": "arxiv:2508.02721", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "Deterministic LLM workflow framework evaluated mainly on TravelPlanner, but mentions two production incident-diagnosis deployments; scope unclear from abstract."}
+{"record_id": "arxiv:2507.22800", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "KnowledgeMind LLM multi-agent system with MCTS for service-by-service root cause localization in microservices."}
+{"record_id": "arxiv:2507.21974", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Reasoning LLMs for RCA in 5G wireless mobile networks (TeleLogs)."}
+{"record_id": "arxiv:2507.22937", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LLM expert-routing for general AIOps/DevOps question answering on DevOps-EVAL, not diagnosis of failures from runtime data."}
+{"record_id": "arxiv:2507.08177", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Vision paper advocating causal learning for cyber-physical anomaly detection; no LLM component."}
+{"record_id": "arxiv:2507.02226", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Decoding strategy for LLM RTL code generation; not failure diagnosis."}
+{"record_id": "arxiv:2506.23322", "decision": "INCLUDE", "code": "IC", "domain": "DB", "reason": "GaussMaster LLM copilot analyzes metrics and logs of abnormal database instances with tree-of-thought to identify root causes and repair, deployed in banking."}
+{"record_id": "arxiv:2506.18824", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Empirical trajectory study of program-repair SE agents, not cloud RCA agents."}
+{"record_id": "arxiv:2506.18315", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Property-based feedback for LLM code refinement; development-time debugging."}
+{"record_id": "arxiv:2506.15567", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM planning agent for semiconductor failure analysis labs."}
+{"record_id": "arxiv:2506.09713", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Manual empirical study of bugs mined from LLM inference engine repositories; no LLM-based method."}
+{"record_id": "arxiv:2506.08311", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Empirical study of automated program repair agents on SWE-bench tasks."}
+{"record_id": "arxiv:2506.02490", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "SynergyRCA uses LLMs with graph retrieval for Kubernetes incident RCA, evaluated on two production clusters."}
+{"record_id": "arxiv:2506.00900", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Benchmark of LLM social intelligence; not failure diagnosis."}
+{"record_id": "arxiv:2505.23184", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LoRA mixture-of-experts gating method; not failure diagnosis."}
+{"record_id": "arxiv:2505.08903", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Review of 291 benchmarks for LLMs across all SE tasks; not focused on failure diagnosis."}
+{"record_id": "arxiv:2504.07634", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "LLM agent for vulnerability repair using debugger state; development-time."}
+{"record_id": "arxiv:2504.01373", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Fault diagnosis foundation model pretrained on bearing data; not a generative LLM."}
+{"record_id": "arxiv:2503.12185", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Framework to collect LLM service incident reports and compute trends/MTTR/MTBF; aggregate reliability analytics, LLM only assists interpretation."}
+{"record_id": "arxiv:2503.12085", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM decision support for highway traffic incident management."}
+{"record_id": "arxiv:2501.12461", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "Proposes combining predictive ML and LLMs over logs and incident reports for AIOps; task and presence of evaluation unclear."}
+{"record_id": "arxiv:2501.06706", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "AIOpsLab deploys microservice clouds, injects faults and evaluates LLM agents on fault localization, RCA and mitigation."}
+{"record_id": "arxiv:2412.16098", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "TFT and VAE visual analytics for power grid event diagnosis; no LLM."}
+{"record_id": "arxiv:2412.14492", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM-based fault explanation for the Tennessee Eastman chemical process."}
+{"record_id": "arxiv:2412.12340", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Fine-tuned LLMs classify flaky test root causes at code level."}
+{"record_id": "arxiv:2412.05586", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Compares LLMs and neuro-symbolic models on Raven's matrices abstract reasoning; not failure diagnosis."}
+{"record_id": "arxiv:2412.01218", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "FD-LLM diagnoses machine faults from vibration sensor data."}
+{"record_id": "arxiv:2411.17375", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Studies verifiability vs utility of LLM vs search engine answers; not failure diagnosis."}
+{"record_id": "arxiv:2411.11560", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Topology-aware preemptive scheduling for co-located LLM workloads; LLMs are the workload, no LLM in the method."}
+{"record_id": "arxiv:2410.03223", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Multi-round LLM prompting for industrial machine fault diagnosis."}
+{"record_id": "arxiv:2409.17604", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "RmGPT foundation model for rotating machinery fault diagnosis and prognosis."}
+{"record_id": "arxiv:2409.13642", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "LLM4FL multi-agent fault localization on Defects4J using test coverage."}
+{"record_id": "arxiv:2409.13707", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "RAG system recommending IT support case solutions; help-desk ticket resolution without system telemetry."}
+{"record_id": "arxiv:2409.00899", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "MarsCode Agent LLM bug fixing evaluated on SWE-bench."}
+{"record_id": "arxiv:2408.04870", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Security vulnerabilities of RAG-based Copilot; attack analysis, not failure diagnosis."}
+{"record_id": "arxiv:2407.08694", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Atlas uses LLMs to synthesize causal graphs from documentation and telemetry for cloud fault localization, evaluated on fault scenarios."}
+{"record_id": "arxiv:2407.07472", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Repairing LLM code translation errors; development-time."}
+{"record_id": "arxiv:2407.01896", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "LogEval benchmark evaluates LLMs on log analysis tasks including log fault diagnosis for AIOps."}
+{"record_id": "arxiv:2406.11213", "decision": "EXCLUDE", "code": "SECONDARY", "domain": "-", "reason": "Survey of LLM-based AIOps for failure management in distributed software systems."}
+{"record_id": "arxiv:2405.17741", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Efficient dynamic LoRA adapter inference; not failure diagnosis."}
+{"record_id": "arxiv:2404.14786", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLM-guided temporal causal discovery for RCA in AIOps; unclear whether LLM is core and whether industrial datasets are software systems."}
+{"record_id": "arxiv:2404.12226", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Cooperative protocol for diagnosing quality violations in multiagent service systems; no LLM."}
+{"record_id": "arxiv:2403.16362", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "AgentFL ChatGPT-based fault localization on Defects4J."}
+{"record_id": "arxiv:2402.15627", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "MegaScale LLM training system with diagnosis tools; LLM is the workload, not the diagnosis method."}
+{"record_id": "arxiv:2402.06695", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM explanations of physics-based fault diagnosis for nuclear/molten salt facilities."}
+{"record_id": "arxiv:2311.15516", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Contrastive transformer foundation model for electrical motor fault diagnosis; no generative LLM."}
+{"record_id": "arxiv:2310.17025", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "netFound network traffic foundation model; not a generative LLM and not failure diagnosis."}
+{"record_id": "arxiv:2310.07637", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "OpsEval benchmarks LLMs on Ops multi-choice/QA including root cause analysis; unclear share of diagnosis questions and whether runtime data is used."}
+{"record_id": "arxiv:2310.06320", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "LLM test case generation from bug reports on Defects4J."}
+{"record_id": "arxiv:2309.14236", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Model-based RL for real-world robot manipulation; no LLM."}
+{"record_id": "arxiv:2309.05833", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "PACE-LM prompts retrieval-augmented GPT-4 to estimate confidence of root cause predictions for cloud incidents."}
+{"record_id": "arxiv:2308.05481", "decision": "INCLUDE", "code": "IC", "domain": "DB", "reason": "D-Bot LLM DBA uses tree-of-thought and multi-LLM collaboration to diagnose root causes in database instances."}
+{"record_id": "arxiv:2307.16891", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Self-supervised neural backbone for electrical motor fault diagnosis; no LLM."}

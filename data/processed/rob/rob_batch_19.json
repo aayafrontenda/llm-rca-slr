@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "arxiv:2508.02721",
+  "title": "Blueprint First, Model Second: A Framework for Deterministic LLM Workflow",
+  "txt": "data/fulltext/txt_noref/arxiv_2508.02721.txt",
+  "chars": 59366,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "TravelPlanner; ScienceWorld; ALFWorld; private production (Alibaba Java OOM and Android crash pipelines)",
+  "metrics": "MTTR, unsafe-action incidents, false-positive rate, draft acceptance, correct-team routing, LLM calls/incident; benchmark Final Pass, Success (%), steps"
+ },
+ {
+  "record_id": "s2:31f0384ad9fa37a6e6d70c1599b08fef01f1d767",
+  "title": "Root-Cause Diagnosis with Remediation Recommendations for ETL Pipelines via LLM-Based Reasoning",
+  "txt": "data/fulltext/txt_noref/s2_31f0384ad9fa37a6e6d70c1599b08fef01f1d767.txt",
+  "chars": 18738,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "demo",
+  "datasets": "production IBM DataStage pipelines (no dataset size stated)",
+  "metrics": "not stated"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105043578089",
+  "title": "BPHM: A large language model-enabled bio-inspired prognostics and health management framework for autonomous reliability assurance in cloud-edge systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105043578089.txt",
+  "chars": 64176,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "own campus intelligent-traffic edge deployment (Raspberry Pi nodes + cloud)",
+  "metrics": "Accuracy, Precision, Recall, F1, inference latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049166497",
+  "title": "AI-Driven Root Cause Analysis for Kubernetes Clusters",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105049166497.txt",
+  "chars": 25705,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "Kubernetes testbed (modified Hipster Shop, Chaos Mesh faults); replayed KubeFault (2000 labeled Kubernetes failures)",
+  "metrics": "diagnosis accuracy, precision, recall, F1, MTTR, multi-intervention incidents"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034696788",
+  "title": "ErrorPrism: Reconstructing Error Propagation Paths in Cloud Service Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034696788.txt",
+  "chars": 59624,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;demo",
+  "datasets": "private (67 ByteDance production microservices, Go, 988k LOC; 102 real-world errors with post-mortem reports)",
+  "metrics": "path reconstruction accuracy, inference time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034377378",
+  "title": "RCAFlow: A Workflow-Informed Hierarchical Planning Multi-Agent System for Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034377378.txt",
+  "chars": 38017,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "OpenRCA (Bank, Market, Telecom)",
+  "metrics": "Correct accuracy, Partial accuracy"
+ },
+ {
+  "record_id": "s2:846e6f950669fa1386bc0abae6d83429a3d48c6e",
+  "title": "STRATUS: A Multi-agent System for Autonomous Reliability Engineering of Modern Clouds",
+  "txt": "data/fulltext/txt_noref/s2_846e6f950669fa1386bc0abae6d83429a3d48c6e.txt",
+  "chars": 157901,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab; ITBench",
+  "metrics": "success rate of failure mitigation"
+ },
+ {
+  "record_id": "s2:ed4605544ee176a00b8ec079f3594fb1e6be3b44",
+  "title": "NetArena: Dynamic Benchmarks for AI Agents in Network Automation",
+  "txt": "data/fulltext/txt_noref/s2_ed4605544ee176a00b8ec079f3594fb1e6be3b44.txt",
+  "chars": 105871,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "NetArena dynamic queries: Capacity Planning, Routing Misconfiguration (Mininet), K8s network policy (Google microservice demo)",
+  "metrics": "correctness, safety, latency (commands/iterations), confidence-interval overlap"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055147108",
+  "title": "Enhancing Trace-Based Root Cause Analysis for Microservice Systems via Code Change Understanding",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055147108.txt",
+  "chars": 63348,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "self-built 200 fault cases on OnlineBoutique and TrainTicket (change-induced, no-change, benign-change scenarios)",
+  "metrics": "Top-1, Top-3 accuracy"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105056502426",
+  "title": "Fine-Tuned Multi-Task Small Language Models for IT Incident Management",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105056502426.txt",
+  "chars": 19859,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "private (internal incident corpus, Atlassian); public incident corpus (status pages, PIRs); 20,755 incidents",
+  "metrics": "token-level F1, ROUGE-L F1, length ratio, dual LLM-judge score"
+ },
+ {
+  "record_id": "ieee:10.1109/IoTCCT71357.2026.11781073",
+  "title": "Multi-Modal Evidence Fusion for Automated Incident Diagnosis and Self-Healing in Cloud Backends",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_IoTCCT71357.2026.11781073.txt",
+  "chars": 23352,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "Online Boutique on K8s, 100 Chaos Mesh fault trials (AIOpsLab workflow, RCAEval labels)",
+  "metrics": "Top-1 accuracy, MTTR, repair success rate, false-operation rate, cross-modal consistency score"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048597435",
+  "title": "CAUSALDX: Diagnosing Long-Tail and Cascading Cloud Incidents With LLM-Guided Causal Reasoning",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105048597435.txt",
+  "chars": 64362,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (real-world incidents, Tencent Data Platform / TEG; Spark, YARN, HDFS)",
+  "metrics": "automated diagnostic success rate, recall (long-tail), precision (cascading), false positives, user feedback"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035592151",
+  "title": "HealNet-Auto: A Generative AI-Driven Self-Healing Framework Using Adaptive AutoML Pipelines",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035592151.txt",
+  "chars": 28641,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "unspecified simulated multi-service application (10 synthetic/real-life failure types)",
+  "metrics": "ADA (anomaly detection accuracy), PSR (patch success rate), ART (average recovery time), RTR (rollback trigger rate)"
+ },
+ {
+  "record_id": "arxiv:2506.02490",
+  "title": "Simplifying Root Cause Analysis in Kubernetes with StateGraph and LLM",
+  "txt": "data/fulltext/txt_noref/arxiv_2506.02490.txt",
+  "chars": 61388,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "prod-replay",
+  "datasets": "private (two production Kubernetes clusters, dataset-1 and dataset-2)",
+  "metrics": "precision (correctly explained examples), time, token cost"
+ }
+]

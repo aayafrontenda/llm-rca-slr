@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-85195268012",
+  "title": "Autonomous Monitors for Detecting Failures Early and Reporting Interpretable Alerts in Cloud Operations",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85195268012.txt",
+  "chars": 56358,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (case company cloud PIM system on Azure; 3-month metrics for training, 14-day evaluation)",
+  "metrics": "F1, precision (operations-team feedback on alerts)"
+ },
+ {
+  "record_id": "s2:a37d8826c4ba0e44b7044c15e546f2814b62f3b4",
+  "title": "LogReasoner: Empowering LLMs with Expert-like Coarse-to-Fine Reasoning for Automated Log Analysis",
+  "txt": "data/fulltext/txt_noref/s2_a37d8826c4ba0e44b7044c15e546f2814b62f3b4.txt",
+  "chars": 83508,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "LogHub (BGL, Spirit); Huawei and H3C network device logs",
+  "metrics": "Precision/Recall/F1 (AD); Accuracy/Weighted-F1 (RCA, semantic matching); F1 (failure prediction)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85212414340",
+  "title": "The Potential of One-Shot Failure Root Cause Analysis: Collaboration of the Large Language Model and Small Classifier",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85212414340.txt",
+  "chars": 65917,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "AIOps challenge datasets A, B, C (Hipstershop, 10 microservices, 300 training + 241 test fault injections)",
+  "metrics": "AC@1, AC@3, AC@5 (localization); MiPr, MaPr, MiRe, MaRe, MiF1, MaF1 (fault type classification)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035378919",
+  "title": "Real-Time Topology-Aware Log-Metric Correlation for LLM-based Root Cause Analysis in Distributed Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035378919.txt",
+  "chars": 20735,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "demo",
+  "datasets": "single induced OOM fault on 8-GPU cluster running BERT pretraining",
+  "metrics": "not stated (qualitative case study)"
+ },
+ {
+  "record_id": "acm:10.1145/3845965.3845966",
+  "title": "Intelligent Multi-Agent Troubleshooting for AWS-Hosted Kubernetes Clusters Using LLM-Assisted Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3845965.3845966.txt",
+  "chars": 39169,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "demo",
+  "datasets": "controlled AWS EKS sandbox with injected failures (case study: pod CrashLoopBackOff from S3/IAM policy)",
+  "metrics": "Precision, Recall, F1, MTTD, MTTR, human-in-the-loop expert assessment"
+ },
+ {
+  "record_id": "arxiv:2607.22165",
+  "title": "DBA-Bench: A Production-Fidelity Benchmark for LLM-Based Database Operations Agents",
+  "txt": "data/fulltext/txt_noref/arxiv_2607.22165.txt",
+  "chars": 74182,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "DBA-Bench (231 bounded + 10 persistent scenarios; PostgreSQL 16, TiDB 8.1.0)",
+  "metrics": "Outcome Pass, Diagnosis Pass, Safe Pass, safety risk, efficiency, estimated token cost (pass@1)"
+ },
+ {
+  "record_id": "arxiv:2606.08590",
+  "title": "Auditable Graph-Guided Root Cause Analysis for Kubernetes Incidents",
+  "txt": "data/fulltext/txt_noref/arxiv_2606.08590.txt",
+  "chars": 35242,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "ITBench OpenTelemetry-demo snapshots (23-scenario and 19-scenario subsets)",
+  "metrics": "root-cause-entity F1 (fixed qwen-plus judge)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105016225074",
+  "title": "Towards LLM-Based Failure Localization in Production-Scale Networks",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105016225074.txt",
+  "chars": 77026,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (17 months of real Alibaba Cloud network incidents)",
+  "metrics": "accuracy of error device ranking, time to root causing, latency"
+ },
+ {
+  "record_id": "arxiv:2509.15635",
+  "title": "MicroRCA-Agent: Microservice Root Cause Analysis Method Based on Large Language Model Agents",
+  "txt": "data/fulltext/txt_noref/arxiv_2509.15635.txt",
+  "chars": 66557,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "2025 (8th) CCF International AIOps Challenge dataset",
+  "metrics": "challenge final score; ablation per modality"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105053403222",
+  "title": "Cloud–Edge Collaborative Hardware Sensing with Dynamic Reliability Estimation and Evidence-Constrained Large Language Model Reasoning",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105053403222.txt",
+  "chars": 95255,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "private (IT operational data, headquarters and disaster-recovery data centers of a commercial bank, 2024-2025)",
+  "metrics": "accuracy, precision, recall, F1, AUC; root-cause accuracy, Top-3, MRR, event-relation F1, temporal localization error; evidence support rate, unsupported statement rate"
+ },
+ {
+  "record_id": "s2:cd8758b9ee3db62c3d14d091f0ca72666a6da263",
+  "title": "Adapting Large Language Models to Log Analysis with Interpretable Domain Knowledge",
+  "txt": "data/fulltext/txt_noref/s2_cd8758b9ee3db62c3d14d091f0ca72666a6da263.txt",
+  "chars": 51566,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "LogHub_2k; BGL; Spirit; LogEval (Alibaba Cloud, China Mobile); Apache; OpenStack; NLPLog (new)",
+  "metrics": "F1-score, RandIndex (RI), Usefulness, Readability, ROUGE-1, ROUGE-L"
+ },
+ {
+  "record_id": "arxiv:2602.09937",
+  "title": "Why Do AI Agents Systematically Fail at Cloud Root Cause Analysis?",
+  "txt": "data/fulltext/txt_noref/arxiv_2602.09937.txt",
+  "chars": 27960,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "OpenRCA (Telecom, Bank, Market; 335 tasks, 1,675 runs)",
+  "metrics": "perfect/partial accuracy, pitfall prevalence (12 types), execution time, tokens, cost"
+ },
+ {
+  "record_id": "acm:10.1145/3797149",
+  "title": "TSGuard: Automated User-Centric Incident Diagnosis for AI Workloads in the Cloud",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3797149.txt",
+  "chars": 69091,
+  "task": "TRIAGE",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (778 Microsoft Azure GPU-cluster incident tickets 2023-04 to 2024-03; 208 test)",
+  "metrics": "Precision, Recall, Micro/Macro F1, verification time, LLM invocation overhead"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046491098",
+  "title": "Towards Autonomous O&M: An Agent Framework for Cloud Infrastructure Incident Management",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105046491098.txt",
+  "chars": 30905,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;testbed",
+  "datasets": "dedicated physical testbed (3 injected fault scenarios); private real-world historical tickets (China Unicom)",
+  "metrics": "diagnostic accuracy, fault resolution in testbed"
+ }
+]

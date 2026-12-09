@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "arxiv:2609.36686",
+  "title": "Where Root Cause Analysis Fails: A Retrieval-Reranking Decomposition",
+  "txt": "data/fulltext/txt_noref/arxiv_2609.36686.txt",
+  "chars": 105621,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "RCAEval RE1-OB, RE1-SS, RE1-TT; WADI; SWaT; HVAC",
+  "metrics": "top@1, top@3, top@5, Avg@5, Retrieval@K, Rerank@k"
+ },
+ {
+  "record_id": "s2:0b3e7f624e1ec7e0591a540399ff639780dc2bc8",
+  "title": "OpenRCA 2.0: From Outcome Labels to Causal Process Supervision",
+  "txt": "data/fulltext/txt_noref/s2_0b3e7f624e1ec7e0591a540399ff639780dc2bc8.txt",
+  "chars": 110083,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "OpenRCA 2.0 (500 instances; TrainTicket, OTel Demo, DeathStarBench Hotel Reservation; 27 fault types)",
+  "metrics": "Exact Match, F1, Precision, Recall, AnySvc, Path Reachability, Node F1, Edge F1, SQL Exec"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105044940626",
+  "title": "LLMaaD: LLM-Based Multi-Agent Framework for Interpretable Log Anomaly Detection",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105044940626.txt",
+  "chars": 30022,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "HDFS (10,000 sampled logs); BGL (10,000 sampled logs)",
+  "metrics": "Precision, Recall, F1-score, throughput (logs/s), speedup, LLM call reduction, qualitative case study"
+ },
+ {
+  "record_id": "acm:10.1145/3834680.3834691",
+  "title": "AgentGraph: Knowledge-Graph Augmented Agent Framework for Multi-Step Association Analysis",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3834680.3834691.txt",
+  "chars": 58516,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "CypherBench (500 queries); 100 microservice fault cases (graph from a production platform); supply-chain prototype (50 NL-SQL pairs)",
+  "metrics": "Execution Accuracy, Executable Rate, attribution time, Steps@Correct, Top-3, SUS"
+ },
+ {
+  "record_id": "s2:8f6b4e167907c65f98409844c7e56107e7234bbf",
+  "title": "HyperDBDiag: Multi-Root-Cause Identification and Operator-Level Localization for Database Performance Anomalies",
+  "txt": "data/fulltext/txt_noref/s2_8f6b4e167907c65f98409844c7e56107e7234bbf.txt",
+  "chars": 60922,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "DB-MAGS-defined anomalies reproduced under TPC-C on MySQL (single- and mixed-root scenarios)",
+  "metrics": "Exact, Precision, Recall, F1 (set-level); graph size, traversal time"
+ },
+ {
+  "record_id": "ieee:10.1109/ACCESS.2026.3710824",
+  "title": "CausalOpsBench: A Reproducible Interventional-Replay Benchmark for Topology-Aware Operational Incident Response",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_ACCESS.2026.3710824.txt",
+  "chars": 75064,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "CausalOpsBench (2,500 native synthetic episodes); RCAEval RE2; LBNL fault-detection episodes (780 external)",
+  "metrics": "native replay composite, External Portability Score, detection, RCA localization, evidence matching, ECE, MCE"
+ },
+ {
+  "record_id": "s2:683ce48d4dd042be0cde1cb9c3dd0523cee195b5",
+  "title": "LLM for Automated Root Cause Analysis in Microservices Architectures",
+  "txt": "data/fulltext/txt_noref/s2_683ce48d4dd042be0cde1cb9c3dd0523cee195b5.txt",
+  "chars": 51498,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "not stated",
+  "metrics": "classification precision, recall; RCA latency; human qualitative accuracy"
+ },
+ {
+  "record_id": "arxiv:2611.02416",
+  "title": "Fault-Free Profiles and Decision-Level Training for Root Cause Analysis via Small Language Models",
+  "txt": "data/fulltext/txt_noref/arxiv_2611.02416.txt",
+  "chars": 75431,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "OpenRCA Telecom, Bank, Market; AIOps 2025; held-out DejaVu-A, DejaVu-B, Eadro-SN, GAIA",
+  "metrics": "RCA accuracy (component, fault type, time), deployment overhead"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051758935",
+  "title": "ReAct Ops: A Plan-and-Execute ReAct Agent Framework for Autonomous Distributed Cluster Diagnosis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105051758935.txt",
+  "chars": 27657,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "private: 12 fault scenarios (config, network, resource exhaustion, dependency) on Sock Shop in 3-node Kubernetes cluster",
+  "metrics": "diagnosis accuracy, MTTD, silent failure rate"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049966038",
+  "title": "Networked Agent Memory and Causality Representation: Experiences towards Interpretable Cloud-Scale Root-Causing",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105049966038.txt",
+  "chars": 73152,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (replayed production cloud network incidents, Alibaba Cloud; >3,000 incidents in deployment)",
+  "metrics": "accuracy, error rate, interpretability, stability, token cost, latency, operator root-causing time, satisfaction"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035361859",
+  "title": "Multi Source Alarm Root Cause Localization and Self Generated Work Order Method Based on Big Language Model and Dynamic Knowledge Graph",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035361859.txt",
+  "chars": 16877,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "public AIOps operation and maintenance dataset (name truncated) plus second source not stated",
+  "metrics": "Precision, Recall, F1, BLEU, ROUGE, manual evaluation, processing time, MTTR"
+ },
+ {
+  "record_id": "arxiv:2610.05009",
+  "title": "Rethinking Tool Design for Agentic RCA: A Controlled Empirical Study",
+  "txt": "data/fulltext/txt_noref/arxiv_2610.05009.txt",
+  "chars": 59390,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "RCAEval RE1 (375 cases: Online Boutique, Sock Shop, Train Ticket)",
+  "metrics": "AC@1-5, Avg@5, Type Accuracy, completion, L3 usage rate, token usage, API cost, latency"
+ },
+ {
+  "record_id": "arxiv:2609.19825",
+  "title": "EviRCA: Decoupling Evidence Extraction from Reasoning for Microservice Root-Cause Analysis",
+  "txt": "data/fulltext/txt_noref/arxiv_2609.19825.txt",
+  "chars": 53060,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "OpenRCA Bank, Telecom, Market",
+  "metrics": "Correct rate, Partial, token consumption, execution time"
+ },
+ {
+  "record_id": "arxiv:2611.06099",
+  "title": "SWEOps-Bench: Evaluating Agents for End-to-End Resolution of Software-Induced Cloud Incidents",
+  "txt": "data/fulltext/txt_noref/arxiv_2611.06099.txt",
+  "chars": 66812,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "SWEOps-Bench (new): 55 incident tasks from historical defects in 16 Kubernetes operator projects",
+  "metrics": "paired detection, file/function/joint RCA accuracy, build/deploy/fault-cleared/test pass rates, overall recovery, TTD, TTI, TTRem, TTR, token consumption"
+ }
+]

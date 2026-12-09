@@ -1,0 +1,167 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105032700334",
+  "title": "Simulation Analysis of an Intelligent Operations and Monitoring Data Indicator Warning and Diagnosis System Based on a Large Language Model-Enhanced Transformer",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105032700334.txt",
+  "chars": 27724,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "SMD (Server Machine Dataset)",
+  "metrics": "F1 (anomaly detection), Precision@1 (root cause diagnosis)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85217621176",
+  "title": "MABC: Multi-Agent Blockchain-inspired Collaboration for Root Cause Analysis in Micro-Services Architecture",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85217621176.txt",
+  "chars": 35548,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "AIOps challenge dataset; Train-Ticket dataset (created, ChaosBlade fault injection)",
+  "metrics": "Root Cause Result Accuracy (RA), Root Cause Path Accuracy (PA)"
+ },
+ {
+  "record_id": "arxiv:2608.25661",
+  "title": "From General Agents to RCA Experts: A Self-Evolving Harness for Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/arxiv_2608.25661.txt",
+  "chars": 57732,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "OpenRCA; RCAEval; private (Company A production change-anomaly dataset, 88 anomalies)",
+  "metrics": "top-1 accuracy (A@1, Final A@1), cost/overhead"
+ },
+ {
+  "record_id": "arxiv:2506.23322",
+  "title": "GaussMaster: An LLM-based Database Copilot System",
+  "txt": "data/fulltext/txt_noref/arxiv_2506.23322.txt",
+  "chars": 21872,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;demo",
+  "datasets": "private (GaussDB banking deployments, e.g. Agricultural Bank of China; 1614 real bank questions for Q&A)",
+  "metrics": "Q&A answer correctness, tool orchestration accuracy"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105003628099",
+  "title": "Diagnosing and Resolving Cloud Platform Instability with Multi-modal RAG LLMs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105003628099.txt",
+  "chars": 34308,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "800 bug tickets with descriptions, logs and performance metrics (source not stated; 700 knowledge base, 100 test)",
+  "metrics": "triage accuracy, system accuracy, cost per query (cents), time (s)"
+ },
+ {
+  "record_id": "s2:f5a37b7e117a959920e4455720112b5dc6eea66d",
+  "title": "Collaborative Knowledge Distillation and Reinforcement Learning for Automated Ticket Triage in Large-Scale Production Systems",
+  "txt": "data/fulltext/txt_noref/s2_f5a37b7e117a959920e4455720112b5dc6eea66d.txt",
+  "chars": 78467,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (1,678 ByteDance production tickets, Q1 2023-Q3 2025, 12 teams; 30 tickets from two new teams)",
+  "metrics": "ACC@1, ACC@3, Macro-Precision, Macro-Recall, Macro-F1, triage time"
+ },
+ {
+  "record_id": "arxiv:2608.21310",
+  "title": "Beyond Fault Localization: A Trajectory-Level Study of LLM Agents for Microservice Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/arxiv_2608.21310.txt",
+  "chars": 68043,
+  "task": "EMPIRICAL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "RCABench (500-case sample); AIOps 2025; RCA100 (57-case subset)",
+  "metrics": "Acc@1, Node F1, Edge F1, rounds, tokens, cost per case"
+ },
+ {
+  "record_id": "ieee:10.1109/ICAITA71179.2026.11737098",
+  "title": "Research and Application of AI-Enhanced Operations Technology Based on K3s",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_ICAITA71179.2026.11737098.txt",
+  "chars": 38037,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "own 3-node K3s cluster (1 master, 2 workers), typical anomaly cases",
+  "metrics": "MAPE (Prophet forecasting); qualitative anomaly-case recovery"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105036158055",
+  "title": "Enhancing Multi-Modal RCA in Resource Management Systems via Fine-Tuning of LLMs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105036158055.txt",
+  "chars": 34120,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "private: Dataset-A (production GPU DL training cluster), Dataset-B (scientific HPC), Dataset-C (commercial cloud VMs); 186 historical fault reports",
+  "metrics": "HR@K, NDCG@K, response time"
+ },
+ {
+  "record_id": "arxiv:2603.00468",
+  "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+  "txt": "data/fulltext/txt_noref/arxiv_2603.00468.txt",
+  "chars": 98248,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "Cloud-OpsBench (754 runtime-verified cases, 57 fault types; OnlineBoutique, TrainTicket on Kubernetes)",
+  "metrics": "Joint RCA Accuracy (JRA), milestone coverage, evidence closure, evidence-order consistency, investigation efficiency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105029560946",
+  "title": "Towards enterprise-specific question-answering for IT operations and maintenance based on retrieval-augmented generation mechanism",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105029560946.txt",
+  "chars": 61250,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay;demo",
+  "datasets": "Private enterprise cloud computing dataset (65,912 training pairs: QAT-Log, QAK-Log, QAK-GPT; Data-Eval: 319 QA pairs, 83 troubleshooting)",
+  "metrics": "Acc@1, Acc@5, Acc@20, retrieval response time (ms), GPT-4/GPT-5 single-score (1-10), pairwise win/tie/loss"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034648286",
+  "title": "AlertGuardian: Intelligent Alert Life-Cycle Management for Large-scale Cloud Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034648286.txt",
+  "chars": 59496,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (four Company-X/Tencent cloud systems A-D, 9 days each, over 100 annotated incidents each)",
+  "metrics": "alert reduction ratio, Precision/Recall/F1 of critical alerts, inference time, diagnosis accuracy, rule acceptance rate"
+ },
+ {
+  "record_id": "s2:f82679788ce158ce6c7c25be70b16eae01c0f694",
+  "title": "AOI: Turning Failed Trajectories into Training Signals for Autonomous Cloud Diagnosis",
+  "txt": "data/fulltext/txt_noref/s2_f82679788ce158ce6c7c25be70b16eae01c0f694.txt",
+  "chars": 91320,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab (86 tasks; 63 held-out tasks with unseen fault types; 37 Sonnet-failed tasks)",
+  "metrics": "best@k, avg@k success (Detection, Localization, RCA, Mitigation), LLM-judge repair score"
+ },
+ {
+  "record_id": "arxiv:2601.00339",
+  "title": "Bio-inspired Agentic Self-healing Framework for Resilient Distributed Computing Continuum Systems",
+  "txt": "data/fulltext/txt_noref/arxiv_2601.00339.txt",
+  "chars": 66197,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "Cloud Stateless Dataset (IEEE DataPort); Loghub (ZooKeeper, Hadoop, OpenSSH, BGL)",
+  "metrics": "self-healing time, agent CPU consumption, sub-tree depth, micro-agent invocations, accepted/harmful/rejected/best rate, reasoning depth rate"
+ },
+ {
+  "record_id": "s2:3bd72b9d3944ebb1098fc68b66ecd9af8066f961",
+  "title": "A Multi-Agent Generative AI and Machine Learning Framework for Autonomous Incident Intelligence, Predictive Service Assurance, and Customer Experience Optimization in Cloud-Native Digital Service Platforms",
+  "txt": "data/fulltext/txt_noref/s2_3bd72b9d3944ebb1098fc68b66ecd9af8066f961.txt",
+  "chars": 74828,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "HDFS; BGL; OpenTelemetry distributed traces; Kubernetes operational metrics; APM data (all described as simulated)",
+  "metrics": "accuracy, precision, recall, F1, MTTD, MTTR, RCA accuracy, alert-correlation accuracy, SLA compliance, recoverability success"
+ }
+]

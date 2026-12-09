@@ -1,0 +1,226 @@
+[
+ {
+  "record_id": "s2:a1d17c7b79b3d89e663b0945c0508f91e1b2cc8d",
+  "txt": "data/fulltext/txt/s2_a1d17c7b79b3d89e663b0945c0508f91e1b2cc8d.txt",
+  "chars": 94211,
+  "title": "Not Until the Evidence Says So: Teaching LLM Investigators When to Close a Case",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC3",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Nautil case-closure decision: cases mostly aviation/rail/maritime/chemical/vehicle reports; production server host incidents are a minor part, labelled by teacher, results only in appendix. Main evaluation on 64 non-host cases.",
+    "gemini_notes": "Cross-domain (44% production servers); headline test excludes hosts due to unreproducible teacher labels (Table 13). OOD includes 18 RCAEval microservice cases (RLVR 7.4%). RLVR trades evidence dependence for accuracy. | Sec. 4\u20135 & Tables 1, 2, 13\u201314: Qwen3.5-9B SFT/RLVR multi-turn agents investigate root-cause closure on 319 production server incidents, 412 safety reports, and 18 OOD RCAEval microservice faults."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2611.15718",
+  "txt": "data/fulltext/txt/arxiv_2611.15718.txt",
+  "chars": 92153,
+  "title": "Orbit: An Evidence-Grounded Benchmark for Evaluating LLMs on IT Operations Reasoning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Closed-book ITOps question-answering benchmark (multiple-choice, open-ended, troubleshooting from practitioner threads); no runtime telemetry given to models. Same treatment as OpsEval.",
+    "gemini_notes": "62.6% items are doc lookups and 57.9% MCQs have word-overlap cues; closed-book only without frontier/reasoning models; 208 rebuilt troubleshooting items await human review; self-judging severely inflates scores. | Sec. 3\u20135, Tables 2, 4, 6 & App. E: ORBIT benchmarks 5 LLMs on ITOps reasoning including 362 diagnostic MCQs and 208 incident-report root-cause troubleshooting items."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.03599",
+  "txt": "data/fulltext/txt/arxiv_2607.03599.txt",
+  "chars": 68682,
+  "title": "LogSemFuse: Semantic Evidence Fusion for Explainable Log Anomaly Detection",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Session-level binary log anomaly detection with LLM rationale; authors state within-session localization is not measured -> no root cause/localization, EC2.",
+    "gemini_notes": "Plug-in hybrid fusing backbone detectors with n-grams, LLM-induced cluster rules, and cached GPT-4o-mini reasoning. Ablation shows n-grams drive most F1 gain; LLM adds explanations. No code released. | Sec. III-B-D & Fig. 1-3: GPT-4o-mini induces rules and explains log anomalies on HDFS/BGL/Liberty; Table III detection F1 and Table V human explanation study (N=14)."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105038577398",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105038577398.txt",
+  "chars": 68106,
+  "title": "MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Episodic memory + KubeGraph + meta-cognitive router; outputs root cause and resolution. 'Real-world' scenarios are LLM-extracted, not production incidents; LLM-judge scoring. EPMN gives 15.3% improvement.",
+    "gemini_notes": "KubeFault is GPT-5-generated from KubeGraph (circularity risk); minor discrepancies (5K vs 10K SFT samples, 90.5-50.9 stated as 40.6); no error/latency/limitations analysis; single-LLM hybrid despite 'multi-agent' phrasing."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105000121162",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105000121162.txt",
+  "chars": 47348,
+  "title": "Power Microservices Troubleshooting by Pretrained Language Model with Multi-source Data",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC1",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM4MST: truncated GPT-2 used as a fine-tuned spatio-temporal feature backbone (GPT4TS-style) producing a state vector for classification; no generative reasoning or diagnosis. Borderline IC1.",
+    "gemini_notes": "Uses first 6 layers of GPT-2 (frozen attention/FFN, fine-tuned LN/pos-emb) as temporal backbone feeding FC heads, not text generation; strong 30% few-shot performance; no latency/cost numbers or code. | Sec. III.B\u2013D & IV.B.3: GGNN + partially fine-tuned 6-layer GPT-2 jointly performs microservice AD and RCL on logs, metrics, and traces; Tables I\u2013II report results on Dataset #1 and TrainTicket."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.22947",
+  "txt": "data/fulltext/txt/arxiv_2607.22947.txt",
+  "chars": 46593,
+  "title": "Let AI Agents Translate Networks, Not Reason About Them",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Position paper: LLM translates WAN configs/topology into formal ASP model; RCA is a side application. Digest truncated, no evaluation results visible. Borderline (could be EC7/EC3).",
+    "gemini_notes": "Preliminary position paper; LLMs translate network artifacts into validated ASP rules via CEGIS while solver handles RCA. Proprietary ASP backend; limited to L2/L3 forwarding without numeric telemetry. | Sec. 3\u20134.3 & Fig. 2\u20133: CEGIS LLM agents synthesize an ASP network model; as an RCA tool on ported NIKA (70-AS WAN), GPT-5.6 Sol reaches 0.757 localization F1."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:24bea784e06e78bf675bcad67cffbb8f8dfd2bfa",
+  "txt": "data/fulltext/txt/s2_24bea784e06e78bf675bcad67cffbb8f8dfd2bfa.txt",
+  "chars": 23623,
+  "title": "WERCA: Workflow-guided and Evidence-constrained Root Cause Analysis for DevOps Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE EC1",
+    "claude_notes": "Ticket -> workflow/DAG path -> stage log evidence check -> rollback. LLM use implied (Direct-LLM baseline, remediation generation) but model never named in digest; IC1 weakly supported. Faults reproduced/controlled.",
+    "gemini_notes": "WERCA uses expert Workflow/DAGs, log matching, and scoring without specifying any LLM; an unnamed Direct-LLM baseline appears only in Table 2 latency, not accuracy. | Sec. 3 describes WERCA purely via Workflow/DAG matching, scoring, and rollback with no LLM component; Sec. 4.2 and Table 2 only include an unnamed Direct-LLM latency baseline."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2605.15425",
+  "txt": "data/fulltext/txt/arxiv_2605.15425.txt",
+  "chars": 21177,
+  "title": "Runtime-Structured Task Decomposition for Agentic Coding Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Contribution is task-decomposition orchestration for agentic coding; Kubernetes RCA is only a testbed workload, evaluated on retry token cost, no diagnosis accuracy. Workload data details missing from digest.",
+    "gemini_notes": "Focuses on orchestration retry cost via Mellea. Evaluates one synthetic Kubernetes incident (10 runs) under simulated schema failure; higher baseline tokens (2,716 vs 904) and latency. | Sec. 3.3, Fig. 3, Table 2: GPT-4 Mellea workflow diagnoses Kubernetes payment-svc OOMKill from incident logs and metrics, achieving 100% RCA correctness and 436 \u00b1 132 retry tokens."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/JIOT.2025.3578512",
+  "txt": "data/fulltext/txt/ieee_10.1109_JIOT.2025.3578512.txt",
+  "chars": 91774,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055108964",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055108964.txt",
+  "chars": 87785,
+  "title": "GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85199101710",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85199101710.txt",
+  "chars": 75686,
+  "title": "LM-PACE: Confidence Estimation by Large Language Models for Effective Root Causing of Cloud Incidents",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105022419839",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105022419839.txt",
+  "chars": 75464,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85195268012",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85195268012.txt",
+  "chars": 65656,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2610.29185",
+  "txt": "data/fulltext/txt/arxiv_2610.29185.txt",
+  "chars": 65615,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049167926",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049167926.txt",
+  "chars": 51647,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/IDAP71869.2026.11728045",
+  "txt": "data/fulltext/txt/ieee_10.1109_IDAP71869.2026.11728045.txt",
+  "chars": 51002,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035592151",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035592151.txt",
+  "chars": 33676,
+  "title": "HealNet-Auto: A Generative AI-Driven Self-Healing Framework Using Adaptive AutoML Pipelines",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105042959071",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105042959071.txt",
+  "chars": 33504,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010227060",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105010227060.txt",
+  "chars": 22587,
+  "title": "D-Bot: An LLM-Powered DBA Copilot",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035378919",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035378919.txt",
+  "chars": 22480,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

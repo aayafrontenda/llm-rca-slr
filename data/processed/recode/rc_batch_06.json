@@ -1,0 +1,225 @@
+[
+ {
+  "record_id": "s2:6b4d9bb4a1b748a6b21f1808753394c0e62f5253",
+  "txt": "data/fulltext/txt/s2_6b4d9bb4a1b748a6b21f1808753394c0e62f5253.txt",
+  "chars": 62166,
+  "title": "SADE: Symptom-Aware Diagnostic Escalation for LLM-Based Network Troubleshooting",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "AGENT",
+    "claude_notes": "Cisco methodology as phase-gated agent policy + 15 Claude Skills. Borderline scope: network troubleshooting (data-centre CLOS plus campus/ISP). ReAct F1 given as 0.40 in abstract/Fig.1, 0.44 in results. Found NIKA injector faults.",
+    "gemini_notes": "Manual skill library; higher cost ($1.44 vs $0.20 ReAct) but fewer tool calls/correct run (27.2). NIKA injector audit found failed injections; emulated Kathara only."
+   },
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "Cisco methodology as phase-gated agent policy + 15 Claude Skills. Borderline scope: network troubleshooting (data-centre CLOS plus campus/ISP). ReAct F1 given as 0.40 in abstract/Fig.1, 0.44 in results. Found NIKA injector faults.",
+    "gemini_notes": "Manual skill library; higher cost ($1.44 vs $0.20 ReAct) but fewer tool calls/correct run (27.2). NIKA injector audit found failed injections; emulated Kathara only."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:b11371be8ac0cc4afac9ea95b0a071d37e9f7e87",
+  "txt": "data/fulltext/txt/s2_b11371be8ac0cc4afac9ea95b0a071d37e9f7e87.txt",
+  "chars": 84097,
+  "title": "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "DevOps-Gym mostly development-time (build, issue resolving, test generation). Monitoring subset (34 tasks) detects resource/performance anomalies in single Java/Go projects in Docker, not cloud/distributed systems.",
+    "gemini_notes": "Only Monitoring (30-34 tasks, mostly synthetic) and E2E (14-18) involve runtime diagnosis. Agents fail via one-shot commands (37%), premature conclusions (26%), and context exhaustion. Minor task-count discrepancies across tables. | Sec. 3.3, 3.5 & Tables 1, 4: Benchmarks LLM agents on containerized runtime anomaly diagnosis (Monitoring) and end-to-end diagnosis-and-fixing."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:f486ba4fbb277fba777eff8f30d1223f8bd3dbc5",
+  "txt": "data/fulltext/txt/s2_f486ba4fbb277fba777eff8f30d1223f8bd3dbc5.txt",
+  "chars": 74788,
+  "title": "Plumbline: When the Loss Lies, Validating LLM Training Correctly",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Plumbline (Amazon): correctness validation of LLM training frameworks via reference-comparison checks; coding agents operate checks; found 61 framework/library bugs. Pre-run testing, not runtime telemetry diagnosis; agent role not evaluated separately.",
+    "gemini_notes": "Production Amazon system combining deterministic reference checks with human-approved coding agents for LLM training validation and RCA. Agent LLM unnamed; no baseline comparisons; code not yet released. | Sec. 3.3, 4.3, Table 3: Coding agents run modular validation checks and root-cause tracing on distributed LLM training clusters at Amazon, finding 61 problems (32 silent) and locating 50 to code."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105009594846",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105009594846.txt",
+  "chars": 61599,
+  "title": "InsightAI: Root Cause Analysis in Large Log Files with Private Data Using Large Language Model",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC3",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "GPT-4o log Q&A chatbot at Ciena; target system not shown as cloud/distributed (networking product logs); evaluation on token reduction, latency, anonymization over 20 questions, not diagnosis accuracy (EC2 also plausible).",
+    "gemini_notes": "Deployed at Ciena. No end-to-end RCA accuracy reported; evaluates token/latency reduction, chunk precision, and function-name anonymization F1. Intro cites 85.53%/75% vs 93.61%/77.45% in Sec. IV-B. | Sec. III & Fig. 2: GPT-4o 5-module RAG/flame-graph workflow for RCA on Ciena multi-service runtime logs; evaluated in Sec. IV (Tables I\u2013III)."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:7608eec69f156148d4fbcc97fab618a62c08b542",
+  "txt": "data/fulltext/txt/s2_7608eec69f156148d4fbcc97fab618a62c08b542.txt",
+  "chars": 54246,
+  "title": "TSG Suggester: Tree-Structured Knowledge-Graph Retrieval for Troubleshooting Guide Recommendation in Cloud Incident Management",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "INCLUDE IC",
+    "gemini": "EXCLUDE EC2",
+    "claude_notes": "TSG recommendation from incident descriptions = matching to known failure class; grey-zone triage. LLM builds abstractions/KG; retrieval is embedding+entity matching. Multimodal captions hurt (-22.64 Top-5).",
+    "gemini_notes": "Excluded (EC2): pure TSG document retrieval ('which procedure applies'), not failure diagnosis. Notable negative finding: VLM image captioning hurts Top-5 by -22.64 points via embedding dilution. | Sec. III-A and Sec. IV: TSG Suggester performs document retrieval to recommend existing procedures rather than diagnosing what went wrong (Table II reports Top-k guide retrieval accuracy)."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/IAECST68792.2025.11414832",
+  "txt": "data/fulltext/txt/ieee_10.1109_IAECST68792.2025.11414832.txt",
+  "chars": 38223,
+  "title": "Safe and Adaptive Cloud Healing: Verifying LLM-Generated Recovery Plans with a Neural-Symbolic World Model",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM synthesizes recovery plans verified by world model; contribution is remediation, evaluated on detection accuracy and recovery time, no root cause/localization output. Follow-up of IFSHM.",
+    "gemini_notes": "Combines LoRA LLaMA-2-7B planner, neural-symbolic world model, and SAC meta-prompt optimizer. Major quality caveats: Figs. 4\u20135 mislabel PASE as Ours-IFSHM, duplicated ablation text, and unrelated references. | Sec. 3.1 & 4.2: LoRA LLaMA-2-7B diagnoses faults from logs, metrics, and alarms and synthesizes verified recovery plans; Table 2 reports F1 and recovery time on Failure-Dataset-OpenStack."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2607.21911",
+  "txt": "data/fulltext/txt/arxiv_2607.21911.txt",
+  "chars": 33106,
+  "title": "Leveraging Resolved Incident History for LLM-Assisted Software Bug Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Evaluation input is GitHub bug-report text (symptom -> root cause -> fix), not runtime telemetry; production DIVA deployment is anecdotal. Borderline: production use but no runtime data evaluated.",
+    "gemini_notes": "Structured symptom-RC-resolution triples beat chunk RAG and doc-KG; deployed in DIVA. Caveats: single system (Dataverse), ablation-only baselines, LLM-as-judge primary metric, no code/dataset repo URL released. | Sec. III-D & IV-A: gpt-5.2 retrieves structured Dataverse incident triples for root-cause diagnosis in production DIVA; Table III reports 0.931 DA on 1,172 issues."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:22e9c3d3b34aa9442cb5c639998be48c03248f09",
+  "txt": "data/fulltext/txt/s2_22e9c3d3b34aa9442cb5c639998be48c03248f09.txt",
+  "chars": 118566,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055320806",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055320806.txt",
+  "chars": 105686,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85212414340",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85212414340.txt",
+  "chars": 83927,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045762814",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045762814.txt",
+  "chars": 79709,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85201477009",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85201477009.txt",
+  "chars": 72438,
+  "title": "LLexus: an AI agent system for incident management",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034666082",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034666082.txt",
+  "chars": 69323,
+  "title": "TrioXpert: An Automated Incident Management Framework for Microservice System",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105013152389",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105013152389.txt",
+  "chars": 63356,
+  "title": "LEMAD: LLM-Empowered Multi-Agent System for Anomaly Detection in Power Grid Services",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85217655504",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85217655504.txt",
+  "chars": 58230,
+  "title": "Augmenting Automatic Root-Cause Identification with Incident Alerts Using LLM",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:1ea0c06c38553b62c1339cc1ba785b9e511d9d6f",
+  "txt": "data/fulltext/txt/s2_1ea0c06c38553b62c1339cc1ba785b9e511d9d6f.txt",
+  "chars": 44231,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035834757",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035834757.txt",
+  "chars": 39214,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2602.09937",
+  "txt": "data/fulltext/txt/arxiv_2602.09937.txt",
+  "chars": 31911,
+  "title": "Why Do AI Agents Systematically Fail at Cloud Root Cause Analysis?",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105015474028",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105015474028.txt",
+  "chars": 29103,
+  "title": "LLM-Based Multi-Agent Framework For Troubleshooting Distributed Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034475678",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034475678.txt",
+  "chars": 17783,
+  "title": "Hierarchical Expert Multi-Agent Framework for Causal Root Cause Localization in Cloud-Native Microservices",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

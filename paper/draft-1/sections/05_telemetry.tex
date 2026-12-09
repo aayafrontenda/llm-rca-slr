@@ -1,0 +1,109 @@
+\section{Telemetry, context and external knowledge (RQ2)}
+\label{sec:telemetry}
+
+Cloud system failure diagnosis requires more information than any model context has space for. One incident window may contain millions of log lines, thousands of metric series and a trace graph across hundreds of services. This section discusses what kind of telemetry the reviewed systems use, how they fit it into the model's context, and what external knowledge they add.
+
+\subsection{Which telemetry is used}
+\label{sec:tel-modalities}
+
+\input{tables/modalities}
+
+Logs are the most frequently used modality (\nModLogs{} studies, \nModLogsPct\%), followed closely by metrics (\nModMetrics,
+\nModMetricsPct\%); traces appear in \nModTraces{} studies (\nModTracesPct\%), and incident tickets or reports, alerts, and
+code or configuration each in roughly a fifth or fewer (Table~\ref{tab:modalities}). The three classical observability
+signals, logs, metrics and traces, are combined in \nLMT{} studies (\nLMTPct\%), whereas \nUnimodal{} studies
+(\nUnimodalPct\%) use a single modality.
+
+The modality profile differs by paradigm and reflects where the methods come from. Non-agentic methods rely more on tickets
+than any other paradigm, because the first LLM-based systems were built on the incident management records of large cloud
+providers, where an engineer's natural-language description of the incident is the main input
+\citep{ahmed2023recommending,zhang2024automated}; \nTicketsOnly{} studies in the corpus use tickets alone. Workflow systems use
+alerts more than any other paradigm, since alerts are the natural trigger of a runbook \citep{chen2024automatic,jiang2025logpilot}.
+Hybrids and agents use metrics most heavily; for hybrids, metric series are the input of the anomaly detectors, causal-discovery algorithms
+and graph models they build on. Agents, finally, are the most evenly multimodal paradigm: an agent that queries data on demand
+can reach whichever source the incident requires.
+
+Two modalities deserve attention because they are rising. Code and configuration enter diagnosis when the root cause lies in
+a change rather than in a resource: Praxis \citep{cui2026praxis} follows the service dependency graph down to program
+dependence graphs to locate code and configuration faults, and COCA \citep{li2025coca} enriches issue reports with static
+code paths across RPC boundaries. Both report that the gains depend on access to the source code, which production settings
+do not always grant. Alerts, in turn, are the input of choice for systems that work at the scale of a whole provider, where raw
+telemetry is too large to inspect \citep{zhang2026agentic,ren2026networked}.
+
+\subsection{Fitting telemetry into the context window}
+\label{sec:tel-context}
+
+Every system has to reduce the data before or while the model reasons over it. We identified four strategies in the corpus;
+they are complementary and many systems combine them.
+
+\paragraph{Compression before the model}
+The simplest strategy reduces telemetry with non-LLM processing and gives the model a compact summary: log templates,
+anomaly-filtered metrics and pruned traces. In an air-gapped GPU cluster, rule-based log transformation and prioritisation
+cut log volume by 76\% and the model's input by 43\% \citep{song2026llm}; a structured ``fault twin'' of logs, metrics and
+traces needed 73\% fewer tokens than plain retrieval \citep{liu2026retrieval}; and precedence forests mined from raw logs
+removed most of the noise before the model interpreted them \citep{mysore2026from}. A position paper by
+\citet{wen2026representation} argues that this representation step, rather than the model, is where much of the accuracy is
+won or lost.
+
+\paragraph{Deterministic evidence extraction}
+A stricter version computes the evidence with deterministic code, so that the model only reasons about the result. EviRCA
+\citep{wang2026evirca} generates evidence cards from telemetry and gives the model read-only access; it shows a significant improvement on OpenRCA with 15--26$\times$ less token usage, and its error analysis reveals that most remaining errors were misjudgements of evidence that had already been identified correctly. Similar designs choose evidence deterministically before the model writes a diagnosis of data-pipeline failures \citep{marineni2026agentic}.
+
+\paragraph{On-demand querying by agents}
+Instead of loading everything at once, these agents only retrieve what is needed for their current hypothesis. This keeps the context concise but moves the problem to the search method. KnowledgeMind \citep{ren2025multi} studies services individually with Monte Carlo tree search and reports a context about one tenth of the size of its baselines, while \citet{kang2026context} show a gain from adding context selectively at each stage. Unconstrained agents can also fail for the opposite reason: in LLMGuard, the
+ReAct baseline exhausted its context window before reaching a diagnosis \citep{zhong2026llmguard}.
+
+\paragraph{Structural decomposition}
+The fourth strategy splits the problem along the structure of the system. RCLAgent \citep{zhang2026depth} assigns one agent
+to each span of a trace and reasons recursively along the call graph, so that no agent sees the whole trace; Praxis
+\citep{cui2026praxis} descends from the service graph to code, and reports that this reduced token use from 884.9k to
+166.5k. Decomposition depends on structure being available: RCLAgent falls back to a ReAct agent when traces are missing.
+
+\subsection{Structured priors and retrieved knowledge}
+\label{sec:tel-knowledge}
+
+\input{tables/knowledge}
+
+Only \nKnowNone{} studies (\nKnowNonePct\%) use no external knowledge or adaptation at all (Table~\ref{tab:knowledge}). Tool
+access is the most common addition (\nKnowTools{} studies), followed by retrieval (\nKnowRAG) and dependency or knowledge
+graphs (\nKnowGraph); SOPs, fine-tuning and memory each appear in about one study in seven, and explicit causal models in
+\nKnowCausal. The paradigms again specialise: retrieval and fine-tuning are the main levers of non-agentic methods, SOPs of
+workflows and agents, and graphs and causal models of hybrids. Where studies report ablations, they let us say more than
+that a prior is popular.
+
+\paragraph{Operating procedures}
+SOPs and troubleshooting guides have the most consistently large reported effects. In Flow-of-Action, removing SOP knowledge
+from the GPT-3.5 configuration lowered the average of location and type accuracy from 54.06 to 15.39 \citep{pei2025flow};
+the SOP knowledge base was likewise one of the two critical components in a multi-agent system for training failures in AI
+data centres \citep{niu2025agent}, and the LLMGuard authors conclude that SOP quality mattered more than model size
+\citep{zhong2026llmguard}.
+
+\paragraph{Graphs and causal models}
+Graph priors are most valuable when they do part of the ranking. In LocaleXpert \citep{zhong2026llm}, top-5 accuracy fell from
+0.9375 to 0.5000 without the classical failure-localization module that feeds the LLM experts, and in VerifyRCA the non-LLM
+verifier carried a similar share of the result (Section~\ref{sec:tax-hybrid}). The reverse ablation also appears: removing
+the LLM from the causal pipeline of \citet{meng2026causallm} cost 14.1\%. Graph priors share a limitation, however: they
+assume that the topology and the causal structure are known and current, which is rarely checked in the evaluations.
+
+\paragraph{Retrieval of past incidents and documents}
+Retrieval helps when the new incident resembles the past. Historical ``fault twins'' added 10.2 percentage points
+\citep{liu2026retrieval}, runbook retrieval added 11.7 points of correctness in an MCP-based agent \citep{kavitha2026llm}, and
+\citet{garg2026retrieval} show that the retrieval pipeline itself matters, with semantic chunking and re-ranking each worth
+several points. The limits are equally clear. Retrieval-based root causing fails on novel incidents, which were more than
+a tenth of the incidents in one production study \citep{zhang2024automated}, and an operator of physical networks reports
+that retrieval failed altogether in their setting \citep{ren2026networked}. Retrieved runbooks are also an attack surface, which
+led \citet{patel2026trifleetrca} to guard their ingestion against poisoning.
+
+\paragraph{Memory and experience}
+Memory generalises retrieval from documents to the system's own past runs. Agentic memories reused across alerts
+\citep{zhang2026agentic}, dual short- and long-term graph memories \citep{sun2026opsmem}, engineer feedback folded into the
+retrieval loop \citep{vani2026ai}, and self-evolving harnesses that accumulate rules from previous incidents
+\citep{huang2026from} all report gains. Memory is the youngest of the priors, most of it published in 2026, and its long-term
+behaviour (drift, conflicting experiences, forgetting) has not yet been evaluated.
+
+\subsection{Answer to RQ2}
+
+The reviewed systems use logs and metrics most, traces in under half of the studies, and tickets mainly in production work at
+large providers; only about a third combine all three observability signals. None of them provides raw telemetry to the model; instead, they compress it, extract evidence deterministically, allow an agent to query it on demand, or decompose the problem according to the system's structure, and the best-documented efficiency gains come from moving work out of the model into deterministic code. Among the priors, operating procedures and graph-based localizers are the most effective according to ablations; retrieval helps with recurring incidents but not with new ones, while memory shows promise but remains untested. The common thread is
+that structured knowledge, not the model alone, carries a large part of the diagnostic accuracy, and that this knowledge
+(SOPs, topologies, incident histories) is exactly what is hardest to obtain for a new system.

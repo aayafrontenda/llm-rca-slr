@@ -1,0 +1,103 @@
+{"record_id": "ieee:10.1109/CIYCEE55749.2022.9958999", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Substation digital twin framework with no LLM component."}
+{"record_id": "ieee:10.1109/ICOSICS70095.2026.11746657", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LLM-based SOC automation for threat detection and attack-type identification, i.e. security incident analysis."}
+{"record_id": "ieee:10.1109/AIITA69518.2026.11567057", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM fault diagnosis for industrial predictive maintenance from sensors, not a software system."}
+{"record_id": "ieee:10.1109/TSC.2025.3607909", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Satellite knowledge service framework using knowledge graphs and spatio-temporal prediction, no LLM."}
+{"record_id": "ieee:10.1109/ICCBDAI66607.2025.11387966", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "CBLOF clustering with RL thresholding for cloud resource pool temperature anomalies, no LLM."}
+{"record_id": "ieee:10.1109/LRA.2025.3544506", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM virtual assistant for semiconductor manufacturing yield and defect root cause analysis."}
+{"record_id": "ieee:10.1109/MetroSea71084.2026.11802383", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Edge LLM diagnoses faults of marine engines from physical sensor parameters."}
+{"record_id": "ieee:10.1109/MCOM.001.2400774", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "RAG LLM framework for 6G wireless resource optimization and spectrum management."}
+{"record_id": "ieee:10.1109/AIITA69518.2026.11567369", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Semantic compression of discrete manufacturing production-line logs for LLM analysis."}
+{"record_id": "ieee:10.1109/ICCMRAI67732.2026.11724274", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Review of ML/DL/RL for electrical machine maintenance, no LLM."}
+{"record_id": "ieee:10.1109/I2ITCON69735.2026.11747208", "decision": "UNSURE", "code": "", "domain": "MS", "reason": "Microservice log anomaly detection with a generative-model query interface; unclear whether the LLM performs root cause reasoning."}
+{"record_id": "ieee:10.1109/ICMSCI67830.2026.11469344", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Digital twin boiler monitoring with microcontroller, no LLM."}
+{"record_id": "ieee:10.1109/AIBThings71029.2026.11771396", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Tracing and root-cause queries for general autonomous AI agent decision chains (research, support, coding agents), not cloud operations."}
+{"record_id": "ieee:10.1109/ICNP70509.2026.11783048", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLM arbitration for backbone/cloud network fault mitigation and repair with diagnosis accuracy; unclear if network-only and remediation-focused."}
+{"record_id": "ieee:10.1109/COMST.2025.3578877", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Survey of foundation models for industrial IoT, not cloud/software failure diagnosis."}
+{"record_id": "ieee:10.1109/HPCA61900.2025.00095", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "C4 detects faulty GPU components via collective communication syndromes; LLM is only the training workload, not the method."}
+{"record_id": "ieee:10.1109/FASTA61401.2024.10595364", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Observer-based fault detection for snake robot platoons, no LLM."}
+{"record_id": "ieee:10.1109/ICCC65529.2025.11149261", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "MAPPO-based satellite computation offloading, no LLM."}
+{"record_id": "ieee:10.1109/ICCES70397.2026.11762608", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Federated causal graph network for smart grid theft and fault localization, no LLM."}
+{"record_id": "ieee:10.1109/RoboticCC68732.2025.00018", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Conceptual anomaly management framework for intralogistics robots, no LLM."}
+{"record_id": "ieee:10.1109/BigDIA71496.2026.11684663", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Cross-attention sensor-log fusion and time-series models for anomaly detection, no generative LLM."}
+{"record_id": "ieee:10.1109/ICAI67591.2025.11325027", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LLM-assisted scoring for selecting project management software."}
+{"record_id": "ieee:10.1109/SMC63593.2026.11789113", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Aligns graph-structured telemetry with a LoRA-tuned LLM for microservice diagnosis, evaluated on two datasets."}
+{"record_id": "ieee:10.1109/GAISS66401.2026.11779603", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "RAG with Llama 3 over infrastructure logs to diagnose root causes on Kubernetes/Docker, evaluated on 250 cases."}
+{"record_id": "ieee:10.1109/JIOT.2026.3729267", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Conceptual Internet of Agents framework for IoT, not failure diagnosis."}
+{"record_id": "ieee:10.1109/ACCESS.2025.3572778", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Embodied intelligence architecture for customized manufacturing decision-making, not failure diagnosis."}
+{"record_id": "ieee:10.1109/CBASE71970.2026.11797011", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "KGQA with LLM planning on an industrial manufacturing benchmark."}
+{"record_id": "ieee:10.1109/AIOps66738.2025.00005", "decision": "EXCLUDE", "code": "EC6", "domain": "-", "reason": "Workshop chairs message, front matter."}
+{"record_id": "acm:10.1145/3845965.3845966", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "Multi-agent LLM RCA for AWS Kubernetes clusters, but only representative incident scenarios illustrate it, evaluation unclear."}
+{"record_id": "acm:10.1145/3842744", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "LLM multi-agent RCA for cloud systems evaluated on TrainTicket, CMCC and GAIA."}
+{"record_id": "acm:10.1145/3797149", "decision": "INCLUDE", "code": "IC", "domain": "GPU", "reason": "Multi-agent LLM incident diagnosis for AI workloads in the cloud evaluated on Azure production incidents."}
+{"record_id": "acm:10.1145/3808143", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Agentic LLM troubleshooting guide automation for incident diagnosis evaluated on real incidents."}
+{"record_id": "acm:10.1145/3832783.3834338", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Self-supervised multimodal encoder framework for microservice RCA, no LLM mentioned."}
+{"record_id": "acm:10.1145/3797069", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Hybrid RCA for cloud-native systems where LLM knowledge is fused into a meta causal graph for root cause localization, evaluated on 311 failures."}
+{"record_id": "acm:10.1145/3828523.3857043", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Failure attribution for LLM-powered multi-agent system trajectories, not cloud/microservice RCA."}
+{"record_id": "acm:10.1145/3840387", "decision": "EXCLUDE", "code": "SECONDARY", "domain": "-", "reason": "Review of 70 papers on Transformers and LLMs in AIOps including root cause analysis."}
+{"record_id": "acm:10.1145/3797910", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LLM text-to-PromQL metric query generation, not failure diagnosis."}
+{"record_id": "acm:3615924.3615949", "decision": "EXCLUDE", "code": "EC7", "domain": "-", "reason": "Work-in-progress proposal of an LLM anomaly detection and remediation pipeline with no reported evaluation."}
+{"record_id": "acm:10.1145/3834680.3834691", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "LLM agent framework for graph-based association analysis evaluated on 100 microservice fault RCA cases."}
+{"record_id": "acm:10.1145/3728969", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Benchmark for semantic log parsing only."}
+{"record_id": "acm:10.1145/3842655.3844894", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Cross-layer measurement platform for Open RAN deployments, tied to the RAN/5G radio stack."}
+{"record_id": "acm:10.1145/3799682.3840085", "decision": "INCLUDE", "code": "IC", "domain": "DB", "reason": "LLM multi-agent workflow graph traversal for incident investigation deployed on cloud database services, evaluated on 93 incidents."}
+{"record_id": "arxiv:2611.32195", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Security analysis of coding-agent permission policies."}
+{"record_id": "arxiv:2611.27689", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "VLM agent failure diagnosis for robotic manipulation."}
+{"record_id": "arxiv:2611.19448", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLM agent localizes root-cause code from runtime logs of industrial software incl. Airflow; unclear whether this is runtime operations or development debugging."}
+{"record_id": "arxiv:2611.15718", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "Benchmark of LLMs on ITOps reasoning including troubleshooting with a root-cause rubric, but input is Q&A threads rather than clear runtime data."}
+{"record_id": "arxiv:2611.15051", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLaMA-based fault diagnosis for rotating machinery bearings."}
+{"record_id": "arxiv:2611.11040", "decision": "EXCLUDE", "code": "SECONDARY", "domain": "-", "reason": "Systematic mapping study of cloud-native reliability including root-cause analysis and agentic operations."}
+{"record_id": "arxiv:2611.09298", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Multi-agent RAG steward for particle physics experiment hardware streams."}
+{"record_id": "arxiv:2611.09280", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Manual empirical study of GitHub issues in GPU kernel libraries, no LLM method."}
+{"record_id": "arxiv:2611.10016", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Multi-agent LLM architecture for digital marketing tasks."}
+{"record_id": "arxiv:2611.06099", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Benchmark evaluating LLM agents on detection, localization and remediation of incidents in Kubernetes clusters from runtime evidence."}
+{"record_id": "arxiv:2611.05179", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM agents for fault management in chemical processes."}
+{"record_id": "arxiv:2611.02416", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Small language models for microservice RCA with frequency profiling and preference optimization, evaluated on four datasets."}
+{"record_id": "arxiv:2611.23294", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Multi-agent LLM RCA for autonomous mining truck software from vehicle recordings."}
+{"record_id": "arxiv:2611.00624", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Fuzzing and agent-based triage of XLA compiler bugs, development-time testing."}
+{"record_id": "arxiv:2610.41564", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Failure diagnosis and recovery for general long-horizon language agents on AppWorld/ALFWorld."}
+{"record_id": "arxiv:2610.41472", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Repair of LLM-generated SQL queries, program repair."}
+{"record_id": "arxiv:2610.38106", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM-assisted anomaly detection and fault diagnosis for UAV telemetry."}
+{"record_id": "arxiv:2610.37369", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "White-box analysis of why LLM reasoning fails in general."}
+{"record_id": "arxiv:2610.36015", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Coding agents localizing seeded faults in LeetCode programs."}
+{"record_id": "arxiv:2610.35767", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Empirical comparison of simple LLM harnesses vs published LLM RCA agents on 90 microservice failure cases."}
+{"record_id": "arxiv:2610.30557", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Multi-agent LLM system for autonomous investing."}
+{"record_id": "arxiv:2610.30004", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "Generator for backbone network alarm RCA where LLMs are evaluated only as baselines; LLM role and telecom scope unclear."}
+{"record_id": "arxiv:2610.29185", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Benchmark of LLM approaches for RCA and mitigation from production cloud incident reports."}
+{"record_id": "arxiv:2610.29014", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Benchmark for coding agents developing XR applications."}
+{"record_id": "arxiv:2610.28611", "decision": "EXCLUDE", "code": "EC7", "domain": "-", "reason": "Multi-agent LLM RCA architecture for microservice logs shown only conceptually; quantitative evaluation deferred to a companion paper."}
+{"record_id": "arxiv:2610.26902", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "Production LLM monitoring of search/recommendation quality that categorizes failures into root causes and surfaced serving defects; unclear if this is system failure diagnosis."}
+{"record_id": "arxiv:2610.21281", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Agentic LLM RCA system operating at Meta for large-scale distributed infrastructure incidents, evaluated against responder-reviewed outcomes."}
+{"record_id": "arxiv:2610.17786", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM agents for industrial bearing and motor fault diagnosis from sensor time series."}
+{"record_id": "arxiv:2610.17418", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Taxonomy of general agentic workflow failures from literature and GitHub."}
+{"record_id": "arxiv:2610.15513", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Automated LLM red-teaming via prompt optimization."}
+{"record_id": "arxiv:2610.11858", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Fault localization in code-agent skills for skill evolution on SWE benchmarks."}
+{"record_id": "arxiv:2610.10388", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Benchmark for embodied physical agents in robotic manipulation."}
+{"record_id": "arxiv:2610.08622", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Agentic LLM troubleshooting with a restricted DSL for Internet-scale service incidents, evaluated on synthetic and real workloads."}
+{"record_id": "arxiv:2610.05009", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Controlled empirical study of tool design for LLM RCA agents on 375 microservice failure cases."}
+{"record_id": "arxiv:2610.37673", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Refinement type system for ComfyUI workflows; LLM only used to classify GitHub issues."}
+{"record_id": "arxiv:2610.03036", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Failure analysis and hardening of a vision-based web agent."}
+{"record_id": "arxiv:2610.02297", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Unsupervised log precedence forest compresses alert floods so a zero-shot LLM identifies root causes of 25 production enterprise outages."}
+{"record_id": "arxiv:2611.23258", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Agents synthesizing and repairing Docker build environments for repositories."}
+{"record_id": "arxiv:2609.37143", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Benchmark of coding agents implementing proposals in large codebases."}
+{"record_id": "arxiv:2609.36686", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Retriever plus LLM reranker pipeline for RCA evaluated on microservice and CPS benchmarks."}
+{"record_id": "arxiv:2609.34701", "decision": "EXCLUDE", "code": "EC5", "domain": "-", "reason": "Runtime diagnosis and self-healing of LLM multi-agent enterprise workflows and AppWorld agents."}
+{"record_id": "arxiv:2609.25624", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Deterministic GEMM kernels for reproducible LLM inference across GPUs, no LLM-based diagnosis."}
+{"record_id": "arxiv:2609.23766", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "On-premise Qwen2.5-14B RCA over pod logs and Kubernetes events evaluated with fault injection on a live cluster."}
+{"record_id": "arxiv:2609.21843", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "LLM RCA of nightly test failures from test logs, development-time testing."}
+{"record_id": "arxiv:2609.20535", "decision": "EXCLUDE", "code": "EC1", "domain": "-", "reason": "Transformer foundation model for machinery predictive maintenance, no generative LLM."}
+{"record_id": "arxiv:2609.19825", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "LLM RCA over extracted evidence cards from metrics, traces and logs, evaluated on OpenRCA."}
+{"record_id": "arxiv:2609.17993", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Study of experimental settings in LLM-based program repair."}
+{"record_id": "arxiv:2609.16433", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "LLM vulnerability classification against NIST Bugs Framework and CWE."}
+{"record_id": "arxiv:2609.14762", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLM benchmark mainly for log anomaly detection on HDFS/OpenStack with generated root-cause outputs whose quality is unvalidated."}
+{"record_id": "arxiv:2611.21620", "decision": "EXCLUDE", "code": "SECONDARY", "domain": "-", "reason": "Survey of AIOps and agentic service operations auditing 22 LLM-enabled systems."}
+{"record_id": "arxiv:2609.04483", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLMs localize and repair bugs from production crash reports in enterprise systems; unclear whether runtime operations or development debugging."}
+{"record_id": "arxiv:2609.04014", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "MLLM benchmark for industrial gauge reading."}
+{"record_id": "arxiv:2609.02805", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "LLM structured reasoning for 5G/6G telecom network RCA tied to telecom data."}
+{"record_id": "arxiv:2608.29632", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Competitive programming benchmark for LLMs."}
+{"record_id": "arxiv:2609.00050", "decision": "EXCLUDE", "code": "EC2", "domain": "-", "reason": "Agentic framework for building and deploying cloud workflows, not failure diagnosis."}
+{"record_id": "arxiv:2608.28790", "decision": "UNSURE", "code": "", "domain": "CLOUD", "reason": "LLM agents produce troubleshooting reports from tickets and system logs for telecom product fault tickets; system type and telemetry scope unclear."}
+{"record_id": "arxiv:2608.25661", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "Self-evolving LLM RCA harness evaluated on two public benchmarks and an industrial deployment."}
+{"record_id": "arxiv:2608.23084", "decision": "INCLUDE", "code": "IC", "domain": "CLOUD", "reason": "MCP-grounded LLM RCA over Kubernetes metrics and logs evaluated with fault injection and engineer interviews."}
+{"record_id": "arxiv:2608.21310", "decision": "INCLUDE", "code": "IC", "domain": "MS", "reason": "Trajectory study of LLM agents for microservice RCA on RCABench."}
+{"record_id": "arxiv:2608.19784", "decision": "EXCLUDE", "code": "EC4", "domain": "-", "reason": "Tacit knowledge framework for domain code generation agents."}
+{"record_id": "arxiv:2608.18534", "decision": "EXCLUDE", "code": "EC3", "domain": "-", "reason": "Benchmark for root causes of financial reconciliation discrepancies, not software system failures."}

@@ -1,0 +1,143 @@
+\section{Taxonomy of LLM-based failure diagnosis (RQ1)}
+\label{sec:taxonomy}
+
+We classify every included study along two dimensions. The first is the \emph{architectural paradigm}, that is, how much
+control the language model has over the diagnosis process: (i)~\emph{non-agentic} approaches run the model once, or a fixed
+small number of times, on a context assembled beforehand, using prompting, retrieval or fine-tuning; (ii)~\emph{workflow and
+SOP-guided} pipelines let the model act inside a step graph or runbook written by engineers; (iii)~\emph{autonomous agents}
+decide themselves which tools to call and which data to inspect, alone or as several cooperating agents; and
+(iv)~\emph{hybrids} combine the model with a dependency graph, causal model, graph neural network or statistical detector that
+carries part of the reasoning. Benchmarks and empirical studies that propose no new method form a fifth group. The second
+dimension is the \emph{operational task}: incident triage and fault classification (deciding the failure category or the
+responsible team), root cause localization (identifying the faulty component, and often the fault type), and end-to-end
+diagnosis with mitigation. System domain and telemetry modality are cross-cutting attributes; they are analysed in
+Section~\ref{sec:telemetry}.
+
+\input{tables/taxonomy_matrix}
+
+Table~\ref{tab:taxmatrix} gives the distribution of the \nCorpus{} studies. Root cause localization dominates
+(\nTaskRCL{} studies, \nTaskRCLPct\%), followed by end-to-end diagnosis (\nTaskEtoE) and triage (\nTaskTriage); \nTaskBench{}
+studies are benchmarks and \nTaskEmpirical{} are empirical studies of existing models and agents. Hybrids are the
+largest paradigm (\nParHybrid{} studies, \nParHybridPct\%), closely followed by autonomous agents (\nParAgent, \nParAgentPct\%), while
+non-agentic and workflow approaches account for \nParNonAgent{} and \nParWorkflow{} studies. The two dimensions are not
+independent: hybrids concentrate almost entirely on localization, where a graph or causal model can rank candidate
+components, while workflows and agents more often extend to mitigation, because acting on the system requires the same
+control flow that diagnosis does.
+
+\input{tables/year_paradigm}
+
+The field is very young and is growing fast (Table~\ref{tab:yearparadigm}). Only \nEarly{} of the included studies appeared
+in 2023--2024, and \nYearD{} (\nYearDPct\%) in the first eleven months of 2026. The mix of paradigms changed with the volume.
+The few studies of 2023--2024 are spread almost evenly over the four paradigms, and the earliest ones are non-agentic work by
+large cloud providers on incident tickets; in 2025 hybrids were the largest group (\nHybridYearC{} of \nYearC{} studies);
+and in 2026 autonomous agents grew to the same size as hybrids (\nAgentYearD{} and \nHybridYearD{} of the \nYearD{}
+studies), from \nAgentYearC{} in 2025. The sections below follow the paradigms in this order.
+
+\subsection{Non-agentic approaches: prompting, retrieval and fine-tuning}
+\label{sec:tax-nonagent}
+
+The first LLM-based diagnosis studies treated root cause analysis as text generation over incident tickets.
+\citet{ahmed2023recommending} fine-tuned GPT-3.x models on more than 40{,}000 Microsoft incidents to recommend root causes and
+mitigation steps from the incident summary; their interviews with incident owners already exposed a measurement problem that
+recurs throughout this review, as lexical similarity metrics correlated poorly with the engineers' judgement.
+\citet{zhang2024automated} replaced fine-tuning by in-context learning with GPT-4 over retrieved historical incidents and
+reported better results than the fine-tuned models, but noted that the approach fails for incidents without similar
+predecessors. Follow-up work by the same group added cross-lifecycle context such as upstream service dependencies
+\citep{goel2024x} and optimised prompts for cost \citep{goel2026earco}. For triage, \citet{garg2026retrieval} retrieve
+tickets, runbooks and postmortems for a single model call and report a root cause accuracy of 87.3\% against 71.8\% for a
+keyword-retrieval baseline.
+
+Two lines of non-agentic work grew after 2024. The first compresses telemetry before a single model call, for instance
+through rule-based log reduction and prioritisation in air-gapped systems \citep{song2026llm} or a structured
+``fault twin'' that summarises logs, metrics and traces and is matched against past cases by retrieval
+\citep{liu2026retrieval}. The second trains small open models specifically for diagnosis: OpsLLM \citep{he2026opsllm} and
+FoundRoot \citep{xie2026foundroot} combine supervised fine-tuning with reinforcement learning, and \citet{lee2026fault} train
+a 4-billion-parameter model with preference optimisation at decision points. The analysis of \citet{lee2026fault} also
+illustrates the limits of small models: before training, the model chose the component with the largest anomaly score in
+76\% of trajectories and contradicted its own propagation analysis in 68\%. Non-agentic methods are cheap and predictable,
+and they suit production settings with strict latency, privacy or air-gap constraints. The weakness of these methods is their fixed context: anything that is not in the prompt cannot be used, and this is the gap that workflows and agents fill.
+
+\subsection{Workflow- and SOP-guided pipelines}
+\label{sec:tax-workflow}
+
+A workflow approach allows the model to use tools while it is controlled by a process defined by engineers. RCACopilot
+\citep{chen2024automatic}, deployed at Microsoft, is the prototype: alert-type-specific handlers collect diagnostic
+information, which the model summarises before predicting the root cause category. Several later systems build the workflow from existing operational documents. StepFly \citep{mao2026stepfly} turns troubleshooting guides into executable step graphs,
+RunbookFX \citep{xiao2026runbookfx} synthesises typed runbooks that a verifier checks before execution, and LLMGuard
+\citep{zhong2026llmguard} builds a checking tree from troubleshooting guides for fault diagnosis of a language-model service.
+The workflow can also be a fixed analysis pipeline: LogPilot \citep{jiang2025logpilot} scopes logs by the intent of an alert,
+groups request chains and only then lets the model reason, and BiAn \citep{wang2025llm} ranks candidate faulty devices in a
+data-centre network through SOP-based pipelines.
+
+Two observations recur. First, workflow systems are the paradigm most often deployed in production: \pDeployedWorkflow\% of workflow
+studies report outcomes of real use, against \pDeployedAgent\% of agents and \pDeployedHybrid\% of hybrids
+(Table~\ref{tab:evalsetting}), with long-running
+deployments reported for RCACopilot and BiAn \citep{chen2024automatic,wang2025llm}: a fixed control flow is easier to audit,
+to bound in cost and to explain to on-call engineers. Second, the quality of the procedure matters more than the size
+of the model. The LLMGuard authors report that an unconstrained ReAct agent failed because it exhausted its context, and that
+SOP quality had a larger effect than model size \citep{zhong2026llmguard}. The price is coverage: a workflow can only
+diagnose what its authors anticipated, as stated by work that moves from runbooks to hypotheses
+\citep{lyu2026hero} or to runbook-free agents \citep{huang2026opslens}.
+
+\subsection{Autonomous single- and multi-agent systems}
+\label{sec:tax-agent}
+
+Agentic approaches let the model plan the investigation: it chooses which logs, metrics or traces to query, reads the result
+and decides the next step, usually in a ReAct-style loop. \citet{roy2024exploring} gave the first empirical evaluation of
+such an agent on Microsoft incidents, and RCAgent \citep{wang2024rcagent} showed that a tool-augmented agent with
+trajectory-level self-consistency could diagnose failed data-processing jobs with an open 13-billion-parameter model. Since then, agentic approaches have developed in three directions.
+
+\paragraph{Division of labour}
+\nMultiAgentOfAgent{} out of \nParAgent{} agentic papers involve multiple agents. Early designs assigned fixed roles and combined
+them by voting, as in mABC \citep{zhang2024mabc}. Later designs split the work by data source or by structure:
+Flow-of-Action \citep{pei2025flow} constrains a multi-agent system with SOPs, RCLAgent \citep{zhang2026depth} assigns one
+agent to each span of a trace and reasons recursively along the call graph, OpsLens \citep{huang2026opslens} uses explorer
+agents for traces, logs and metrics that write their own tools, and RCAFlow \citep{gao2026rcaflow} coordinates agents through
+hierarchical plans derived from workflow documents. For triage, Triangle \citep{yu2025triangle} and the decentralised agents
+of \citet{yao2026agentic} negotiate the responsible team in production.
+
+\paragraph{Explicit reasoning state}
+A second line makes the agent's reasoning explicit and checkable. HERO \citep{lyu2026hero} retrieves hypothesis cards built
+from tickets and postmortems, tracks beliefs over them and acquires evidence where the hypotheses are most ambiguous;
+JustDiag \citep{bi2026justdiag} adjudicates claims and allows the agent to stop without a conclusion; and OpsMem
+\citep{sun2026opsmem} and AMER-RCL \citep{zhang2026agentic} add memories that carry experience across incidents.
+
+\paragraph{General-purpose agents}
+The most recent shift is the use of general coding agents. \citet{huang2026from} report that an unmodified general coding
+agent outperformed specialised RCA agents on OpenRCA, and they build a self-evolving harness around such agents instead of a
+new architecture. Combined with the empirical results discussed in Section~\ref{sec:synthesis}, this suggests that much of
+the progress attributed to agent architectures may come from the underlying models and from how much freedom the agent has
+to explore the data.
+
+Agents are the most flexible paradigm and the only one that can, in principle, handle failure types nobody anticipated. They
+are also the most expensive and the least predictable: the same incident can lead to different trajectories, and the
+empirical studies in Section~\ref{sec:synthesis} show that agents often stop exploring too early or interpret evidence
+wrongly.
+
+\subsection{Graph-, causal- and neuro-symbolic hybrids}
+\label{sec:tax-hybrid}
+
+Hybrids keep a non-LLM model in the loop and give it part of the reasoning. The division of labour varies widely. In some
+systems the LLM builds the structure that a classical algorithm then uses: Cloud Atlas \citep{xie2024cloud} asks the model to
+build causal graphs from documentation and telemetry, and MetaRCA \citep{liang2026metarca} uses LLMs offline to bootstrap a
+meta causal graph from 563 fault reports, after which online inference is graph ranking without any model call. In others the
+graph guides an agent, as in GALA \citep{tian2026gala}, which scores traces and graphs before a graph-guided investigation.
+A third group uses the classical model to check the LLM: VerifyRCA \citep{ma2026verifyrca} lets the model propose
+hypotheses and scores them with a non-LLM evidence verifier, and its ablation shows how much the verifier carries, since
+AC@1 drops from 0.72 to 0.39 without it. Finally, small models and LLMs collaborate on uncertain cases, as in LasRCA
+\citep{han2024potential}, where the LLM labels the samples on which a small classifier is least confident.
+
+Hybrids are the most common paradigm for localization (Table~\ref{tab:taxmatrix}) and many report high localization
+scores in their own evaluations. Two cautions apply. First, these scores come from different datasets, fault sets and metric
+definitions, so they cannot be read as a ranking against agents (Section~\ref{sec:evaluation}). Second, the role of the LLM
+ranges from the core reasoner to a component used only offline, which makes ``LLM-based'' a broad label; we kept such studies
+when the model was a necessary part of the method, as the criteria require.
+
+\subsection{Answer to RQ1}
+
+LLM-based failure diagnosis has moved in three years from single-pass generation over incident tickets, mostly at large
+cloud providers, to autonomous and multi-agent systems that query telemetry themselves; agents grew fastest and matched hybrids in
+2026. The paradigms are specialised rather than interchangeable. Non-agentic methods remain attractive where cost, latency or
+data access are constrained; workflows are the paradigm most often deployed because they are auditable and bounded; agents cover the
+widest range of failures but are costly and unstable; and hybrids, which delegate ranking or verification to graph and causal
+models, are the main approach to root cause localization. Across paradigms, the latest work uses the same ingredients: explicit hypothesis testing, validation of the model's claims against evidence, and recall of past incidents.

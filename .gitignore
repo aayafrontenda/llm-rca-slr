@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+# full texts and their extracts: never published (copyright / paywalled)
+data/fulltext/
+data/processed/snowball/digests/
+# compiled PDFs, Overleaf downloads, and archives
+paper/*.pdf
+paper/Large_Language_Models_*/
+*.numbers
+*.zip
+to_adjudicate 2.csv
+data/processed/rob/HANDOFF.md

@@ -1,0 +1,9 @@
+record_id,decision,title,doi,status,source,chars,tried
+other:n3,UNSURE,MARCA: Multi-Agent Root Cause Analysis with Multi-Modal Data,,ok,manual:Research Square,62918,
+other:n4,INCLUDE,Agent-MIRUPD: Operationalizing LLM Agents for Microservices Incident Response Under Performance Degradation,,ok,manual:Research Square,86433,
+other:n5,UNSURE,Production-scale multimodal retrieval-augmented generation for network operations: Evaluation and measurement pitfalls,,ok,manual:SSRN,133866,
+other:n9,INCLUDE,TRAC-RCA: A Tool-Augmented Framework for Microservice Root Cause Analysis via Temporal Anomaly Clustering and RAG,,ok,manual:Research Square,107369,
+other:n10,UNSURE,PRISM: Cost-Governed Adaptive Reasoning for Autonomous Recovery in Cloud-Native Lakehouse Pipelines,,ok,manual:SSRN,42461,
+other:n12,INCLUDE,"An Integrated Observability Intelligence Framework: Bridging Semantic Data Modeling, Caching, and LLM-Powered Multi-Agent Root Cause Analysis",,ok,manual:Research Square,47306,
+other:n15,UNSURE,HermesLog: A Bridging Model Coordinated CoT Reasoning between LLMs and SLMs Collaborative Fault Diagnosis with Edge Autonomy,,ok,manual:SSRN,75169,
+other:n19,INCLUDE,Multimodal Root Cause Analysis for Cloud Microservices: Integrating Temporal Convolutional Networks with Causal Discovery and LLM Priors,,ok,manual:TechRxiv,55540,

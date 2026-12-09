@@ -1,0 +1,225 @@
+[
+ {
+  "record_id": "other:n15",
+  "txt": "data/fulltext/txt/other_n15.txt",
+  "chars": 78022,
+  "title": "HermesLog: A Bridging Model Coordinated CoT Reasoning between LLMs and SLMs Collaborative Fault Diagnosis with Edge Autonomy",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NONAGENT",
+    "gemini": "WORKFLOW",
+    "claude_notes": "SSRN preprint. Framed as 5G IIoT edge, but evaluated on generic cloud/OpenStack log fault-type classification, so not EC3. Case counts inconsistent (2,671 vs 1,717; 93 vs 1,239).",
+    "gemini_notes": "Unreviewed SSRN preprint with broken citation markers; omits LLM baselines; minor case-count mismatch between Sec. 4.1.1 text and Table 3; evaluates on 60/20 sampled cases."
+   },
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "SSRN preprint. Framed as 5G IIoT edge, but evaluated on generic cloud/OpenStack log fault-type classification, so not EC3. Case counts inconsistent (2,671 vs 1,717; 93 vs 1,239).",
+    "gemini_notes": "Unreviewed SSRN preprint with broken citation markers; omits LLM baselines; minor case-count mismatch between Sec. 4.1.1 text and Table 3; evaluates on 60/20 sampled cases."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010298924",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105010298924.txt",
+  "chars": 81563,
+  "title": "COCA: Generative Root Cause Analysis for Distributed Systems with Code Knowledge",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "NONAGENT",
+    "gemini": "WORKFLOW",
+    "claude_notes": "Borderline EC4: input is user issue reports with runtime logs/stack traces of distributed-system failures, enriched with static code paths (RPC-bridged call graph). Absolute numbers not in digest.",
+    "gemini_notes": "Combines static ICFG/RPC-bridged execution paths with LLM code profiling and BM25 ICL. Reimplemented closed-source baselines; 19.4s avg latency; static analysis struggles with reflection/dynamic bindings; public JIRA issues."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:26fc5af2162a4779a46e3253f13ba86faa5aaa59",
+  "txt": "data/fulltext/txt/s2_26fc5af2162a4779a46e3253f13ba86faa5aaa59.txt",
+  "chars": 77446,
+  "title": "LLM-Powered Multi-Agent Collaboration for Intelligent Industrial On-Call Automation",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "OncallX: answers user on-call queries via RAG + multi-agent tree search, routes tickets to teams; input is user query text + KB, no runtime telemetry found -> help-desk routing. Borderline.",
+    "gemini_notes": "Combines RAG intent clarification, tree-search multi-agent diagnosis, and Neo4j KG-constrained triage; deployed 2 months at ByteDance. Caveats: private data, small test sets (70/145), GPT-4-judged pass rate, no code. | Sec. IV & V: Multi-agent LLM system (gpt-3.5-turbo-16k, doubao-1.5-pro-32k) diagnoses and triages ByteDance production incidents (Tables I\u2013II, Sec. V-E)."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051109022",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051109022.txt",
+  "chars": 59776,
+  "title": "DualLane: Fast and Reliable LLM Agents for Interactive AIOps via Dual-Path Planning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Tool-planning agent for ECS support tickets mixing information retrieval, problem diagnosis and resource operations; contribution is planning latency, not failure diagnosis -> EC2 (Q&A rule). Borderline.",
+    "gemini_notes": "Mixes problem diagnosis with info retrieval and ops (not reported separately); 84.8% online queries hit fast path; OOD queries (16.1%) dominate real-world errors; LLMCompiler replanning disabled. | Sec. 3.3.3 (Example 3.2, Fig. 5), Sec. 4.1.1, and Sec. 4.4: Qwen-based DualLane agent diagnoses Alibaba Cloud ECS failures (e.g., VM reboot RCA) and executes ops via 27 MCP tools; Table 3 & Table 5."
+   }
+  ]
+ },
+ {
+  "record_id": "other:n19",
+  "txt": "data/fulltext/txt/other_n19.txt",
+  "chars": 56254,
+  "title": "Multimodal Root Cause Analysis for Cloud Microservices: Integrating Temporal Convolutional Networks with Causal Discovery and LLM Priors",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "TechRxiv preprint of MuRCA (seed paper; check for DUP with seed record). LLM only supplies causal priors to PCMCI+DS-TCN; test set 27 cases; parameter counts inconsistent (324K vs 117K).",
+    "gemini_notes": "LLM priors (\u03bb=0.1) cut PCMCI variance 48%. Caveats: TechRxiv preprint, tiny test set (27 cases), high seed variance (70.4%\u201392.6%), no multimodal/LLM baselines, minor table/seed discrepancies."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:3bb2bfcc7b6752b0dbc8a66a9fb9887b4a09284f",
+  "txt": "data/fulltext/txt/s2_3bb2bfcc7b6752b0dbc8a66a9fb9887b4a09284f.txt",
+  "chars": 35300,
+  "title": "SOPSmith: Forging Executable SOPs for LLM-Driven GPU Cluster Network Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC7",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Position paper (GPU cluster network diagnosis, SOP-governed agents); authors state goal is not to evaluate a built system; only a small tool-call reliability probe (m1-m4 undefined in digest).",
+    "gemini_notes": "Vision/paradigm paper; SOPSmith is not implemented or evaluated. Only motivating single-turn probe (R-GPU-Mini, n=24 synthetic) on seven vanilla LLMs is run, exposing over-calling, evidence-miss, and wrong-stop failures. | Sec. III & Fig. 2 frame SOP-grounded GPU-fabric diagnosis; Sec. IV & Tables I\u2013II empirically evaluate seven LLMs on R-GPU-Mini (504 calls), satisfying IC1\u2013IC3."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:c78e392360f9798b80c7b3809fa4a5f2fae2f552",
+  "txt": "data/fulltext/txt/s2_c78e392360f9798b80c7b3809fa4a5f2fae2f552.txt",
+  "chars": 33979,
+  "title": "DataLineage RCA: Root Cause Diagnosis for Data Lineage Issues Using Large Language Model-Based Agents",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "not stated",
+    "gemini": "no",
+    "claude_notes": "Controller and Executor agents trace data-quality anomalies to root node over lineage graph/SQL jobs. Borderline: data anomalies rather than job failures; synthetic data. Method and results details missing from digest.",
+    "gemini_notes": "Synthetic LLM-generated TPC-H dataset; predefined candidate root causes/reasons provided in prompt; evaluated across 3 runs (max 25 iterations); no non-agent or external baselines; no public artefacts."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105016225074",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105016225074.txt",
+  "chars": 111756,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:ed4605544ee176a00b8ec079f3594fb1e6be3b44",
+  "txt": "data/fulltext/txt/s2_ed4605544ee176a00b8ec079f3594fb1e6be3b44.txt",
+  "chars": 106501,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:ab991cd3630dedc3b6c399ae88403bc6fcee0fe4",
+  "txt": "data/fulltext/txt/s2_ab991cd3630dedc3b6c399ae88403bc6fcee0fe4.txt",
+  "chars": 82126,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051907882",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051907882.txt",
+  "chars": 80550,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105043578089",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105043578089.txt",
+  "chars": 71927,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105004049947",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105004049947.txt",
+  "chars": 70055,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047312964",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047312964.txt",
+  "chars": 62325,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2605.18327",
+  "txt": "data/fulltext/txt/arxiv_2605.18327.txt",
+  "chars": 59693,
+  "title": "Causely: A Causal Intelligence Layer for Enterprise AI A Benchmark Study on SRE and Reliability Workflows",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:a286c7592d3ffe24065dfd82fa6e5bfdca833fae",
+  "txt": "data/fulltext/txt/s2_a286c7592d3ffe24065dfd82fa6e5bfdca833fae.txt",
+  "chars": 41796,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105038687913",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105038687913.txt",
+  "chars": 40744,
+  "title": "LLM-based AIOps via Log Prioritization in Air-Gapped Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048337366",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105048337366.txt",
+  "chars": 31388,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105022700364",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105022700364.txt",
+  "chars": 30855,
+  "title": "Agent-Based Intelligent Operations and Maintenance for Artificial Intelligence Data Centers",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105050619545",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105050619545.txt",
+  "chars": 15025,
+  "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105046382302",
+  "title": "Expansion-Contraction: A Multi-Agent Graph Traversal Pattern for Compound AI Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105046382302.txt",
+  "chars": 43855,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark;testbed",
+  "datasets": "Synthetic 17-service microservice DAG (100 scenarios); supply chain: private Dataset A (624), DataCo (510), SupplyGraph (18), Deep-5/7/10, Wide-5/7",
+  "metrics": "Accuracy (root cause exact match), Latency (P50), Token count/savings, Cost (USD), Speedup"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035497973",
+  "title": "Between Promise and Pain: The Reality of Automating Failure Analysis in Microservices with LLMs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035497973.txt",
+  "chars": 57877,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "AIOpsLab (SocialNetwork, HotelReservation; ~40 failure cases, extended with CPU throttling, memory leak scenarios)",
+  "metrics": "not stated"
+ },
+ {
+  "record_id": "arxiv:2407.08694",
+  "title": "Cloud Atlas: Efficient Fault Localization for Cloud Systems using Language Models and Causal Insight",
+  "txt": "data/fulltext/txt_noref/arxiv_2407.08694.txt",
+  "chars": 37986,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "MoM and AA (prior IT monitoring work); DoWhy Microservices latency scenario; new discrete-event simulator scenarios (DLIS-style model serving)",
+  "metrics": "Edge F1 of causal graphs; percentage of faults localized (top-1, top-3)"
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779603",
+  "title": "AI-Powered DevOps Troubleshooting Assistant Using RAG and Infrastructure Log Analysis",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_GAISS66401.2026.11779603.txt",
+  "chars": 28836,
+  "task": "E2E",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "250 manually labelled troubleshooting cases (Kubernetes, Docker, Nginx, database, application services)",
+  "metrics": "Precision, Recall, F1, MRR, rubric (correctness, completeness, actionability, hallucination-resistance), latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105043514583",
+  "title": "Toward In-Depth Root Cause Localization for Microservices With Multi-Agent Recursion-of-Thought",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105043514583.txt",
+  "chars": 85093,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "AIOPS 2022; Augmented-TrainTicket; RCAEval",
+  "metrics": "Recall@1/3/5/10, MRR, inference latency (s/query)"
+ },
+ {
+  "record_id": "s2:fa3a4914e1d625eaa180dc1e65d51b969f984481",
+  "title": "Expanding Guard Reach: Online Learning-Driven Incremental Kernel Panic Diagnosis",
+  "txt": "data/fulltext/txt_noref/s2_fa3a4914e1d625eaa180dc1e65d51b969f984481.txt",
+  "chars": 60083,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (ByteDance Dataset A: 6,789 and Dataset B: 6,779 kernel panic cases)",
+  "metrics": "accuracy, Macro-F1, number of human interventions"
+ },
+ {
+  "record_id": "s2:9765fc458b7fef4841216d2ae10b357f8fa187c2",
+  "title": "A Network Arena for Benchmarking AI Agents on Network Troubleshooting",
+  "txt": "data/fulltext/txt_noref/s2_9765fc458b7fef4841216d2ae10b357f8fa187c2.txt",
+  "chars": 42929,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "NIKA (640 incidents, 54 network issues, 5 scenarios; 150-incident evaluation subset)",
+  "metrics": "detection acc., localization acc., RCA acc., time, steps, tool calls, tokens"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105009220149",
+  "title": "Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105009220149.txt",
+  "chars": 37765,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own dataset: 90 incidents, GoogleOnlineBoutique on Kubernetes, 9 ChaosMesh fault types",
+  "metrics": "accuracy, location accuracy (LA), type accuracy (TA), average path length (APL)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055184940",
+  "title": "HERO: Hypothesis-Centered Root-Cause Analysis for Microservice Incidents",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055184940.txt",
+  "chars": 62032,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay;benchmark",
+  "datasets": "OpenRCA; private CompanyT (60 production incidents)",
+  "metrics": "COR, PAR, SR, Actions, Time, Score/Act, ΔCOR"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85214556222",
+  "title": "Large Language Models Can Provide Accurate and Interpretable Incident Triage",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85214556222.txt",
+  "chars": 55557,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Microsoft, two large cloud services, one year of incidents, over 70 teams; latest 25% for test)",
+  "metrics": "ACC@1, ACC@5, Time to Mitigation (TTM)"
+ },
+ {
+  "record_id": "arxiv:2606.19407",
+  "title": "JustDiag!: A Diagnostic Justification Engine for Accountable Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/arxiv_2606.19407.txt",
+  "chars": 35387,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (66 real-world incidents from a hyperscale data center)",
+  "metrics": "Outcome Score, Process Score (LLM judge vs SRE silver narratives), termination profile, time, turns, tool calls, tokens"
+ },
+ {
+  "record_id": "s2:6e22f08192daaf04c029e1480898b8a0172c1649",
+  "title": "From Bug Report to Pull Request: An Autonomous Agent Pipeline for Production Issue Resolution",
+  "txt": "data/fulltext/txt_noref/s2_6e22f08192daaf04c029e1480898b8a0172c1649.txt",
+  "chars": 15836,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed",
+  "datasets": "private (100 production Jira tickets, Navan, 120+ microservices)",
+  "metrics": "full autonomous resolution rate (PR created), time to resolution"
+ },
+ {
+  "record_id": "other:n12",
+  "title": "An Integrated Observability Intelligence Framework: Bridging Semantic Data Modeling, Caching, and LLM-Powered Multi-Agent Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/other_n12.txt",
+  "chars": 42448,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "7-microservice IoT testbed + production-replica 50+-microservice environment; 350 injected failure scenarios",
+  "metrics": "metric consistency, root cause accuracy, false positive rate, MTTD, investigation consistency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045814066",
+  "title": "Rethinking Performance Debugging: From Optimization to Collaborative Reasoning",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105045814066.txt",
+  "chars": 28077,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "200 datasets from DeLag prior work: Train-Ticket and E-Shopper RPC traces (~2.1 million traces), regimes DS1-DS4",
+  "metrics": "Precision, Recall, F1, runtime ratio vs DeLag, API cost"
+ },
+ {
+  "record_id": "arxiv:2610.02297",
+  "title": "From Alert Floods to Precedence Forests: Zero-Prior-Knowledge Incident Triage with LOGOS",
+  "txt": "data/fulltext/txt_noref/arxiv_2610.02297.txt",
+  "chars": 88825,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "private (25 production enterprise outages); 12 open-source issues (OpenStack, TrainTicket)",
+  "metrics": "Recall@All, Recall@1600, Rank-1, Top-10 reachability, noise eliminated, lead time, alert consolidation, zero-shot LLM root-cause accuracy, wall-time"
+ }
+]

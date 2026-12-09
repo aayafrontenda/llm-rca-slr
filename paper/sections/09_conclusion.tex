@@ -1,0 +1,40 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+This review systematically examined how large language models are used to diagnose failures in cloud and microservice
+systems. Following PRISMA 2020, we screened \nScreened{} database records and the results of citation searching, validated
+the LLM-assisted screening against the authors' decisions, extracted every study twice with two different models, and
+included \nCorpus{} primary studies published between 2023 and November 2026.
+
+\paragraph{RQ1: architectures}
+The field has moved in three years from single-pass generation over incident tickets to autonomous and multi-agent systems
+that query telemetry themselves. Hybrids that combine an LLM with graph, causal or statistical models are the largest group
+(\nParHybrid{} studies) and the main approach to root cause localization; autonomous agents (\nParAgent) grew fastest
+and matched hybrids in 2026. The paradigms are complementary rather than competing: non-agentic methods suit constrained
+settings, workflows dominate where auditability matters, and agents cover the widest range of failures at the highest cost
+and variance.
+
+\paragraph{RQ2: telemetry and knowledge}
+Logs and metrics are used most, traces in fewer than half of the studies, and no system gives raw telemetry to the model:
+all of them compress, select or decompose it. Structured information is responsible for much of the diagnostic accuracy. Operating procedures and graph-based localizers have the largest impact in ablations; retrieval helps with recurring cases but not with new ones, while memory shows promise but has not yet been evaluated over time.
+
+\paragraph{RQ3: evaluation}
+Evaluation is fragmented. \nNoPublicData{} of the \nCorpus{} studies (\nNoPublicDataPct\%) use none of the shared public
+datasets and benchmarks, only \nEvalDeployed{} report outcomes of real production use (\nEvalReplay{} more replay production
+data offline), and only \nArtefacts{} release code or data.
+Studies differ in fault sets, metric definitions and model versions, so their headline accuracies cannot be compared or
+ranked. Most metrics score only the final answer, although the benchmarks that score the investigation show that correct
+answers are often reached without supporting evidence.
+
+\paragraph{RQ4: open challenges}
+On realistic benchmarks, the best agents solve only a small fraction of the cases. The empirical studies trace the failures
+mainly to evidence handling (incomplete exploration, misinterpretation, anchoring on salient symptoms) rather than to a lack
+of reasoning ability, and show a large gap between a correct diagnosis and a safe, successful mitigation. Verification of the
+model's claims, system-specific knowledge and sufficient freedom to explore are the remedies with the best support; cost,
+the transfer to unseen systems and the safety of autonomous actions remain largely open.
+
+\paragraph{Implications}
+For researchers, the most pressing need is not another architecture but comparable evaluation: shared benchmarks with
+realistic telemetry, process-level metrics, reported cost, and released artefacts. For practitioners, the evidence supports
+LLM-based diagnosis as an assistant that gathers and explains evidence under human supervision, with verification steps and
+explicit operating knowledge, rather than as an autonomous replacement for on-call engineers.

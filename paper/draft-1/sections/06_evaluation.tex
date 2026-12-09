@@ -1,0 +1,274 @@
+% ---------------------------------------------------------------------------------------------
+% Provisional values. Dataset counts are LOWER BOUNDS computed from the Datasets column of
+% Table~\ref{tab:appendix}, which is truncated for many studies; QAC values are exact sums from the same
+% table. The exact values are now generated in numbers.tex (scripts/make_corpus_facts.py) under the same names; the
+% \providecommand fallbacks below are only used if numbers.tex is missing.
+% ---------------------------------------------------------------------------------------------
+\providecommand{\nDsOnlineBoutique}{22}
+\providecommand{\nDsTrainTicket}{20}
+\providecommand{\nDsAIOpsChallenge}{19}
+\providecommand{\nDsOpenRCA}{13}
+\providecommand{\nDsRCAEval}{11}
+\providecommand{\nDsDeathStar}{8}
+\providecommand{\nDsAIOpsLab}{7}
+\providecommand{\nDsSockShop}{6}
+\providecommand{\nDsLoghub}{6}
+\providecommand{\nProdAndArt}{18}
+\providecommand{\qacMean}{3.99}
+\providecommand{\qacMedian}{4}
+\providecommand{\qacLow}{46}
+\providecommand{\qacHigh}{46}
+\providecommand{\qacSix}{7}
+\providecommand{\qacBench}{4.96}
+\providecommand{\qacEmp}{4.59}
+\providecommand{\qacMethod}{3.88}
+\providecommand{\qacArt}{4.74}
+\providecommand{\qacProd}{4.09}
+\providecommand{\qacNoProd}{3.93}
+\providecommand{\nMetAccuracy}{\tbd}
+\providecommand{\nMetTopK}{\tbd}
+\providecommand{\nMetJudge}{\tbd}
+\providecommand{\nMetHuman}{\tbd}
+\providecommand{\nMetCost}{\tbd}
+
+\section{Benchmarks, datasets and evaluation practice (RQ3)}
+\label{sec:evaluation}
+
+RQ3 is concerned with how LLM-based failure diagnosis is evaluated and whether the reported results can be compared. A reader of the corpus will find accuracies ranging from a few per cent to nearly one hundred per cent, often for techniques that are very similar. This section explains where this spread comes from. We first describe the data on which studies are evaluated
+(Section~\ref{sec:eval-data}) and the benchmarks built specifically for LLM-based diagnosis (Section~\ref{sec:eval-bench}),
+then the metrics (Section~\ref{sec:eval-metrics}), and finally show why the reported results do not form a ranking
+(Section~\ref{sec:eval-fragmentation}).
+
+\subsection{Where the evaluation data come from}
+\label{sec:eval-data}
+
+The studies evaluate on three kinds of data, and many combine two of them.
+
+\paragraph{Production data}
+\nProduction{} studies (\nProductionPct\%) evaluate on production data or report a deployment, and \nPrivateData{}
+(\nPrivateDataPct\%) rely at least partly on data that are not public. These are mostly studies from large cloud providers and
+online services, which evaluate on months or years of real incidents. Production evaluation is the only setting in which
+the incidents are realistic in every respect, with several contributing causes, noisy telemetry and labels decided in
+post-incident reviews. It is also the setting that nobody outside the organisation can verify or repeat. The share of
+production evaluations differs by paradigm: \pProdWorkflow\% of workflow studies and \pProdNonAgent\% of non-agentic studies
+evaluate on production data, against \pProdAgent\% of autonomous agents and \pProdHybrid\% of hybrids, which agrees with
+the observation in Section~\ref{sec:tax-workflow} that fixed control flows are easier to deploy.
+
+\paragraph{Public testbeds and datasets}
+The second kind of data comes from the pre-LLM literature: open-source microservice applications into which faults are
+injected (Section~\ref{sec:bg-observability}), and datasets released for competitions or earlier benchmarks.
+Table~\ref{tab:datasets} lists the most frequent ones. Online Boutique and Train-Ticket are the most widely used
+applications, and the datasets of the AIOps Challenge competitions are the most widely used released data. Using the same
+application does not mean using the same data, however: most studies deploy the application themselves and inject their own
+selection of faults, so two results on Train-Ticket are usually results on two different datasets.
+
+\begin{table}[t]
+\centering
+\caption{Most frequently used public datasets, testbeds and benchmarks. Counts are the number of included studies whose
+extracted dataset field mentions the source, including the study that introduced it.
+Counts come from a keyword search over the full extracted field and are approximate.}
+\label{tab:datasets}
+\small
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X r}
+\toprule
+Source & Kind & Studies \\
+\midrule
+Online Boutique & Microservice testbed, own fault injection & \nDsOnlineBoutique \\
+Train-Ticket & Microservice testbed, own fault injection & \nDsTrainTicket \\
+AIOps Challenge datasets & Released competition data (several editions) & \nDsAIOpsChallenge \\
+OpenRCA & LLM-era benchmark, enterprise telemetry & \nDsOpenRCA \\
+RCAEval & Benchmark with three released datasets & \nDsRCAEval \\
+SocialNetwork, HotelReservation & Microservice testbeds (used by AIOpsLab) & \nDsDeathStar \\
+AIOpsLab & LLM-era benchmark, live environment & \nDsAIOpsLab \\
+Sock Shop & Microservice testbed, own fault injection & \nDsSockShop \\
+Loghub (HDFS, BGL and others) & Released log datasets & \nDsLoghub \\
+\midrule
+Private or production data & Organisation-specific & \nPrivateData \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{LLM-era benchmarks}
+The third kind consists of benchmarks designed for LLMs and agents since 2025 (Section~\ref{sec:eval-bench}). They are
+still used by a minority of method papers: OpenRCA, the most frequently reused of them, appears in at least \nDsOpenRCA{} studies.
+
+Taken together, \nNoPublicData{} of the \nCorpus{} studies (\nNoPublicDataPct\%) use none of the shared public datasets or
+benchmarks, so their results cannot be reproduced on any common data. Only \nArtefacts{} studies (\nArtefactsPct\%) release
+code or data, and only \nProdAndArt{} both evaluate on production data and release artefacts. The two properties a reader
+would want, realism and reproducibility, are therefore almost never present in the same study.
+
+\subsection{Benchmarks for LLM-based diagnosis}
+\label{sec:eval-bench}
+
+The corpus contains \nTaskBench{} benchmark studies, all but one published in 2025 or 2026. Table~\ref{tab:benchmarks} lists them, except for the
+AIOpsLab prototype \citep{shetty2024building}, together with RCAEval, which is not LLM-specific but is used by several of them. They differ along four dimensions that
+matter for interpreting the results obtained on them.
+
+\begin{table}[!htbp]
+\centering
+\caption{Benchmarks for LLM-based failure diagnosis. Cases as reported in the benchmark paper and version cited.
+Modalities: L logs, M metrics, T traces, K tickets or reports, C code or configuration.
+RCAEval is not part of the corpus but is listed because several benchmarks build on it.}
+\label{tab:benchmarks}
+\bigtablefont
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.9cm} c >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.6cm} c >{\raggedright\arraybackslash}p{1.6cm}}
+\toprule
+Benchmark & Year & Systems & Cases & Modalities & Beyond the final answer \\
+\midrule
+OpenRCA \citep{xu2025openrca} & 2025 & Three enterprise systems (telecom, banking, market) & 335 & L/M/T & no \\
+RCAEval \citep{pham2025rcaeval} & 2025 & Online Boutique, Sock Shop, Train-Ticket & 735 & M; L/M/T & no \\
+AIOpsLab \citep{chen2025aiopslab} & 2025 & HotelReservation, SocialNetwork, live fault injection & 48 problems & L/M/T & mitigation in a live environment \\
+LogEval \citep{cui2025logeval} & 2025 & Public log datasets & 4{,}000 log entries & L & no \\
+Cloud-OpsBench \citep{wang2026cloud} & 2026 & Online Boutique, Train-Ticket, Kubernetes layers & 754 (v3) & L/C & evidence chain \\
+ORCA-bench \citep{gong2026orca} & 2026 & OpenTelemetry Astronomy Shop & 1{,}079 & L/M/T/C & LLM judge \\
+AIOps2025, RCA100 \citep{cai2026multi} & 2026 & Online Boutique with TiDB; chaos drills & 400; 103 & L/M/T & explainability; reasoning process \\
+OpenStack-RCA-Bench \citep{bogomolov2026openstack} & 2026 & OpenStack IaaS, 37 services & 64 & L & no \\
+CausalOpsBench \citep{jang2026causalopsbench} & 2026 & Synthetic episodes with interventional replay & 2{,}500 & L/M/T/K & evidence matching, calibration \\
+RCAgentBench \citep{jiang2026rcagentbench} & 2026 & Microservice system, fault injection & 400 & L/M/T & explainability; annotated trajectories \\
+R2Act \citep{qi2026llms} & 2026 & Online Boutique on Kubernetes & 302 & L/M & recovery actions \\
+DBA-Bench \citep{chen2026dba} & 2026 & PostgreSQL 16, TiDB & 231 + 10 & L/M & recovery, safety \\
+SWEOps-Bench \citep{chen2026sweops} & 2026 & Historical software defects & 55 & L/C & recovery \\
+CloudIR-Bench \citep{tran2026cloudir} & 2026 & Public post-incident reports from five cloud services & 950 reports & K & mitigation (generated text) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Origin of the failures}
+Most benchmarks inject faults into an open-source application, as the testbeds of Section~\ref{sec:bg-observability} do.
+OpenRCA is the main exception: its 335 failures come from three enterprise systems and are accompanied by more than 68~GB of
+logs, metrics and traces \citep{xu2025openrca}. CloudIR-Bench takes the opposite route and builds tasks from public
+post-incident reports \citep{tran2026cloudir}, which brings realistic incidents but no raw telemetry, and CausalOpsBench
+generates synthetic episodes that can be replayed under interventions \citep{jang2026causalopsbench}. Injected faults give
+clean labels but come from a fixed catalogue and occur one at a time; real incidents give realism at the cost of labels that
+are partly a matter of judgement.
+
+\paragraph{Static data or live environment}
+Some benchmarks provide a fixed snapshot of telemetry for each case, which the method may query but not change. Others
+deploy the system, so that an agent can query it, act on it and observe the effect, as AIOpsLab does
+\citep{chen2025aiopslab}. Only the second kind, or a faithful replay of the system, can evaluate mitigation, which is what the three benchmarks
+that score recovery (R2Act, DBA-Bench and SWEOps-Bench) require \citep{qi2026llms,chen2026dba,chen2026sweops}.
+
+\paragraph{Scope of the task}
+Benchmarks also differ in what counts as a solution. RCAEval and most testbed datasets ask for a ranked list of services
+or metrics; OpenRCA asks for a structured root cause whose elements must all be correct; R2Act, DBA-Bench and SWEOps-Bench
+ask for a diagnosis followed by an action that restores the service. A method that does well on one of these tasks may not
+even produce the output another requires.
+
+\paragraph{Scale and difficulty}
+The benchmarks range from 48 problems (AIOpsLab) to 2{,}500 synthetic episodes (CausalOpsBench). Some define difficulty
+levels, and results drop sharply from easier to
+harder cases: on ORCA-bench, the best agent reached an RCA accuracy of 25.3\% on medium and 10.0\% on hard tasks
+\citep{gong2026orca}. A single number per benchmark therefore hides most of what the benchmark measures.
+
+\subsection{Metrics: outcome versus process}
+\label{sec:eval-metrics}
+
+\paragraph{Outcome metrics}
+Almost all studies score only the final answer, with the metrics defined in Section~\ref{sec:bg-task}: AC@$k$ and MRR for
+rankings, accuracy, precision, recall and F1 for fault types and triage, a success rate for agent tasks, and MTTR or engineer
+feedback for deployed systems. A keyword search over the extracted metrics gives approximate counts: \nMetAccuracy{}
+studies report an accuracy without defining it further, \nMetTopK{} report top-$k$ or rank-based metrics, \nMetJudge{} use an
+LLM as judge and \nMetHuman{} a human evaluation.
+
+The most common name, \emph{accuracy}, covers several different quantities in the corpus. In Flow-of-Action it is the
+average of localization accuracy and fault-type accuracy, which reached 64.01\% against 35.50\% for a ReAct baseline
+\citep{pei2025flow}. In OpenRCA a case is counted as correct only if every element of the structured root cause is correct
+\citep{xu2025openrca}; the trajectory study of the same benchmark reports a \emph{perfect-accuracy rate} on this basis
+\citep{kim2026why}. ORCA-bench complements its accuracy with an LLM judge whose agreement with human raters is reported
+\citep{gong2026orca}. In single-answer localization studies, accuracy is AC@1. These quantities are not interchangeable:
+averaging two sub-scores rewards partially correct answers, while all-elements-correct scoring does not. Even within one
+benchmark the choice matters. On OpenStack-RCA-Bench, zero-shot models were scored by top-1 accuracy (10--16\%) and the
+rule-based baseline by F1 (92\%) \citep{bogomolov2026openstack}, a comparison that is informative only because the authors
+report both.
+
+Metrics for generated explanations are weaker still. The first LLM-based study already found that lexical similarity between
+generated and reference root causes correlated poorly with the judgement of incident owners \citep{ahmed2023recommending}.
+LLM judges scale better than human evaluation, but they add a second model whose errors must themselves be measured, as
+ORCA-bench does by reporting agreement with human raters \citep{gong2026orca}.
+
+\paragraph{Process-level evaluation}
+Outcome metrics cannot tell a well-founded diagnosis from a lucky one, and Section~\ref{sec:synthesis} shows that the
+difference is large. A small group of studies therefore scores the investigation itself. Cloud-OpsBench checks whether the
+agent closed the chain of evidence that supports its answer and found that GPT-5 named the correct root cause without
+closing the chain in 33.1\% and 29.4\% of the cases of its two systems \citep{wang2026cloud}. \citet{lu2026beyond}
+analysed 5{,}000 agent trajectories and show that a correct localization can hide a poor reconstruction of the causal chain,
+and \citet{kim2026why} classified the failures in 1{,}675 runs on OpenRCA into pitfall types. The recovery benchmarks score a
+different part of the process, the action after the diagnosis \citep{qi2026llms,chen2026dba,chen2026sweops}. These
+studies are recent and use different definitions of a good process, so there is no common process metric yet.
+
+\paragraph{Cost and latency}
+Diagnosis is useful only if it is faster and cheaper than the engineer it assists. Token use, monetary cost and wall-clock
+time are nevertheless reported unevenly (about \nMetCost{} studies report token use, cost or latency in some form), and when they are reported, it is
+usually relative to the authors' own baselines, as in the token reductions reported by EviRCA and Praxis
+\citep{wang2026evirca,cui2026praxis}. Without a common budget, a method that calls a frontier model fifty times per incident
+and one that calls a small model once are compared on accuracy alone.
+
+\subsection{Evaluation fragmentation}
+\label{sec:eval-fragmentation}
+
+Table~\ref{tab:spread} collects reported results from settings that look comparable at first sight, since all of them
+concern locating or acting on a failure in a microservice or cloud system. The values range from below 4\% to above 99\%.
+
+\begin{table}[t]
+\centering
+\caption{Reported results under different evaluation settings. Values are copied from the cited studies; they are not
+comparable with each other and must not be read as a ranking (see text).}
+\label{tab:spread}
+\bigtablefont
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.6cm}}
+\toprule
+Setting & What is measured & Reported result \\
+\midrule
+OpenRCA, original study \citep{xu2025openrca} & Share of 335 cases with all root-cause elements correct, best configuration & 11.34\% \\
+OpenRCA, 1{,}675 agent runs \citep{kim2026why} & Perfect-accuracy rate across five models & 3.9--12.5\% \\
+ORCA-bench \citep{gong2026orca} & RCA accuracy of the best of five agents, medium and hard tasks & 25.3\% and 10.0\% \\
+OpenStack-RCA-Bench \citep{bogomolov2026openstack} & Top-1 accuracy of zero-shot models; F1 of a rule-based baseline & 10--16\%; 92\% \\
+90 pooled public cases \citep{bi2026free} & Top-1 precision: simple harnesses, published RCA agents, non-LLM methods & 65--77\%; 16--53\%; 6--39\% \\
+Authors' evaluation \citep{pei2025flow} & Mean of localization and fault-type accuracy, Flow-of-Action and ReAct & 64.01\% and 35.50\% \\
+R2Act, 302 Kubernetes incidents \citep{qi2026llms} & Root-cause service identified; invalid actions among correctly diagnosed incidents & 91.4--99.7\%; 39.5--62.0\% \\
+SWEOps-Bench \citep{chen2026sweops} & Faulty state detected; incident recovered & 72.7--90.9\%; 14.5--52.7\% \\
+Cloud-OpsBench \citep{wang2026cloud} & Correct root cause without a closed evidence chain (GPT-5, two systems) & 33.1\% and 29.4\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The spread in Table~\ref{tab:spread} is not evidence that some methods are much better than others. At least five
+differences between the studies can each change a result by tens of percentage points.
+
+\begin{enumerate}
+\item \emph{Data.} Production incidents, injected faults in a testbed and benchmark cases differ in noise, in the number of
+contributing causes and in how the label was decided. Results on private data cannot be checked at all.
+\item \emph{Fault set and granularity.} Even on the same application, studies inject different faults and localize at
+different levels (service, pod, node, metric or code). RCAEval alone contains a metrics-only dataset and two multi-source
+datasets, one of them with code-level faults, so a result on RCAEval depends on which part was used.
+\item \emph{Metric.} As shown in Section~\ref{sec:eval-metrics}, the same word describes different quantities, and whether
+partially correct answers earn credit changes the score.
+\item \emph{Model and version.} Results depend strongly on the base model, and \nLLMNotStated{} studies
+(\nLLMNotStatedPct\%) do not state which model they used. Closed models also change behind a stable name, so a result
+obtained through an API cannot always be repeated even by its authors.
+\item \emph{Baselines and budget.} Studies choose their own baselines and give them different budgets of model calls,
+tools and prompts. A comparison with a weak ReAct baseline says little about the state of the art.
+\end{enumerate}
+
+For these reasons we do not pool, average or rank the reported results anywhere in this review, and we report ranges with
+their setting instead. The comparisons that are informative are those made inside a single study under controlled
+conditions, such as the ablations of Section~\ref{sec:tel-knowledge} or the harness comparison of \citet{bi2026free}, and
+results on the same benchmark version with the same metric.
+
+\paragraph{Quality of the evidence}
+The quality scores of Section~\ref{sec:fulltext} point in the same direction. Out of a maximum of 6, the mean score is
+\qacMean{} and the median \qacMedian; \qacLow{} studies score 3 or less, \qacHigh{} score 5 or more, and only \qacSix{} meet all
+six criteria. Benchmark studies score highest (mean \qacBench), followed by empirical studies (\qacEmp) and method studies
+(\qacMethod). Studies that release artefacts score \qacArt{} on average, while production evaluation makes little difference
+(\qacProd{} against \qacNoProd{} without). In other words, the studies with the most realistic data are not, on average,
+the studies whose evidence is easiest to assess.
+
+\paragraph{Answer to RQ3}
+LLM-based failure diagnosis is evaluated on three kinds of data: production incidents of the authors' organisation, public
+microservice testbeds with self-injected faults, and, since 2025, dedicated benchmarks. \nNoPublicData{} studies
+(\nNoPublicDataPct\%) use none of the shared datasets or benchmarks, and only \nArtefacts{} release code or data. Metrics
+score almost exclusively the final answer, and their names hide different definitions; cost and latency are rarely reported in
+a comparable way. As a result, the headline accuracies of the field cannot be compared or ranked. The benchmarks introduced in
+2025 and 2026 are the main step towards comparability: they show low absolute performance on realistic data, and the first
+of them score the evidence chain and the recovery action, not only the answer. Section~\ref{sec:challenges} turns these
+observations into requirements for future evaluation.

@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105055147597",
+  "title": "OpenStack-RCA-Bench: A Reproducible IaaS Root Cause Analysis Dataset",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055147597.txt",
+  "chars": 17840,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "OpenStack-RCA-Bench (64 chaos incidents, 37 services, 46 fault scenarios, 7-node TripleO cluster)",
+  "metrics": "precision, recall, F1 (rule baseline), Top-1 accuracy (LLMs)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105010298924",
+  "title": "COCA: Generative Root Cause Analysis for Distributed Systems with Code Knowledge",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105010298924.txt",
+  "chars": 63270,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "benchmark",
+  "datasets": "106 JIRA distributed-system issues (MapReduce, HDFS, HBase, Cassandra, ZooKeeper) from prior study",
+  "metrics": "root cause localization accuracy, root cause summarization quality (exact metrics not stated in digest)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105053630473",
+  "title": "DepTwin: A Digital Twin-Based Framework to Manage Deployments in Cloud",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105053630473.txt",
+  "chars": 106888,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "iTrust2 on live Kubernetes deployment: 22 seeded code faults, three resource-degradation scenarios, 213 trials",
+  "metrics": "requirement-violation identification rate, fault localization rate, validated repair rate, repair time, SLA violations, detection time"
+ },
+ {
+  "record_id": "acm:10.1145/3808143",
+  "title": "StepFly: Agentic Troubleshooting Guide Automation for Incident Diagnosis",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3808143.txt",
+  "chars": 73341,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (15 TSGs, 80 real incidents from a Microsoft production system; 92 TSGs in empirical study)",
+  "metrics": "success rate, execution latency, token consumption; DAG extraction precision/recall/F1"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035836353",
+  "title": "HybridLog: LLM-Powered Log Anomaly Analysis with Heterogeneous Semantic Collaboration Training",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105035836353.txt",
+  "chars": 40522,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark;demo",
+  "datasets": "BGL, Thunderbird, OpenStack (LogHub)",
+  "metrics": "Precision, Recall, F1, runtime, peak memory, GPU memory, CPU utilization"
+ },
+ {
+  "record_id": "s2:3603c3c80d2602e0820335d99e40ad01fe049243",
+  "title": "On the Limits of Automated Root Cause Analysis in Network Virtualization Scenarios using Language Models",
+  "txt": "data/fulltext/txt_noref/s2_3603c3c80d2602e0820335d99e40ad01fe049243.txt",
+  "chars": 38467,
+  "task": "EMPIRICAL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "testbed",
+  "datasets": "NetPerf-RCA Benchmark (24 network/virtualization scenarios, new)",
+  "metrics": "Pass@k (Pass@5), diagnoses with/without explicit root-cause identification"
+ },
+ {
+  "record_id": "ieee:10.1109/CAIT70489.2026.11553922",
+  "title": "CloudHeal: LLM-Driven Fault Self-Healing in Aerospace Cloud Platforms via Structured Recovery Knowledge",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_CAIT70489.2026.11553922.txt",
+  "chars": 17249,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed",
+  "datasets": "own Kubernetes testbed benchmark: 100 fault scenarios, MLC microservices",
+  "metrics": "recovery success rate, average recovery steps, recovery time"
+ },
+ {
+  "record_id": "s2:6b4d9bb4a1b748a6b21f1808753394c0e62f5253",
+  "title": "SADE: Symptom-Aware Diagnostic Escalation for LLM-Based Network Troubleshooting",
+  "txt": "data/fulltext/txt_noref/s2_6b4d9bb4a1b748a6b21f1808753394c0e62f5253.txt",
+  "chars": 45735,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "NIKA benchmark (Kathará-emulated; 523 matched held-out test incidents; dc_clos, campus, SDN, P4 scenarios)",
+  "metrics": "RCA F1, detection accuracy, overall judge score, tool calls, tokens, no-submission failures"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049721683",
+  "title": "AIDA: Accelerating Root Cause Analysis for Multi-Vendor Device Failures with LLM-Powered Reasoning",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105049721683.txt",
+  "chars": 70925,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (180 real-world Alibaba Cloud network device failures with logs and vendor emails)",
+  "metrics": "accuracy, precision, time to RCA (median, P90)"
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779559",
+  "title": "Agentic Retrieval-Augmented Large Language Models for Autonomous Cloud Operations and Self-Adaptive Infrastructure Management",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_GAISS66401.2026.11779559.txt",
+  "chars": 26116,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "HDFS; BGL; Kubernetes failure dataset (injected pod/node faults); cloud-incident dataset (labeled production incidents)",
+  "metrics": "accuracy, precision, recall, F1, MTTR, availability, resilience score, retrieval accuracy, hallucination rate, cost"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051029887",
+  "title": "TopoEvo: A Topology-Aware Self-Evolving Multi-Agent Framework for Root Cause Analysis in Microservices",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105051029887.txt",
+  "chars": 53390,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay;benchmark;testbed",
+  "datasets": "AIOps Challenge benchmark (HipsterShop2, Dataset A); private production Project Management Platform of an electric power information enterprise (Dataset B)",
+  "metrics": "ACC@1/3/5, MRR, micro/macro precision, recall, F1, diagnosis latency, topology faithfulness"
+ },
+ {
+  "record_id": "s2:8ea4e11342c8ea97276780a5739c0de9dbc32497",
+  "title": "SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents",
+  "txt": "data/fulltext/txt_noref/s2_8ea4e11342c8ea97276780a5739c0de9dbc32497.txt",
+  "chars": 85087,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "SRE-Marathon (Astronomy Shop, Online Boutique, Train Ticket; 700-fault catalog; ~60 faults per run)",
+  "metrics": "Marathon-Score, Correlation, Localization, Repair rates, safety violations"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046226718",
+  "title": "Stalled, Biased, and Confused: Uncovering Reasoning Failures in LLMs for Cloud-Based Root Cause Analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105046226718.txt",
+  "chars": 69952,
+  "task": "EMPIRICAL",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "GAIA; OpenRCA",
+  "metrics": "Location Accuracy, Type Accuracy, Hypothesis Accuracy, Propagation Path Validity (A@1, A@3, Avg@3); reasoning-failure taxonomy rates"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85191980033",
+  "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85191980033.txt",
+  "chars": 64446,
+  "task": "RCL",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (653 incidents, Microsoft Transport email service, one year)",
+  "metrics": "Micro-F1, Macro-F1, running overhead (seconds)"
+ }
+]

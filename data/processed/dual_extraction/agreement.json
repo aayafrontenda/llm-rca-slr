@@ -1,0 +1,72 @@
+{
+  "compared": 442,
+  "gemini_errors": 0,
+  "gemini_unknown_ids": [],
+  "decision": {
+    "po": 0.833,
+    "kappa": 0.621,
+    "ac1": 0.704,
+    "confusion_claude_x_gemini": {
+      "INCLUDE/INCLUDE": 264,
+      "EXCLUDE/INCLUDE": 64,
+      "EXCLUDE/EXCLUDE": 104,
+      "INCLUDE/EXCLUDE": 10
+    }
+  },
+  "fields_on_both_include": {
+    "domain": {
+      "n": 264,
+      "agree": 243,
+      "pct": 92.0
+    },
+    "task": {
+      "n": 264,
+      "agree": 235,
+      "pct": 89.0
+    },
+    "paradigm": {
+      "n": 264,
+      "agree": 220,
+      "pct": 83.3
+    },
+    "multi_agent": {
+      "n": 264,
+      "agree": 249,
+      "pct": 94.3
+    },
+    "production": {
+      "n": 264,
+      "agree": 250,
+      "pct": 94.7
+    },
+    "artefacts": {
+      "n": 264,
+      "agree": 196,
+      "pct": 74.2
+    },
+    "modalities": {
+      "n": 264,
+      "agree": 138,
+      "pct": 52.3
+    },
+    "knowledge": {
+      "n": 264,
+      "agree": 121,
+      "pct": 45.8
+    }
+  },
+  "decision_by_source": {
+    "databases": {
+      "n": 307,
+      "po": 0.847,
+      "kappa": 0.621,
+      "ac1": 0.747
+    },
+    "other_methods": {
+      "n": 135,
+      "po": 0.8,
+      "kappa": 0.596,
+      "ac1": 0.609
+    }
+  }
+}

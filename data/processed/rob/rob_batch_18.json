@@ -1,0 +1,156 @@
+[
+ {
+  "record_id": "other:n9",
+  "title": "TRAC-RCA: A Tool-Augmented Framework for Microservice Root Cause Analysis via Temporal Anomaly Clustering and RAG",
+  "txt": "data/fulltext/txt_noref/other_n9.txt",
+  "chars": 90818,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Bank; Market; Telecom; open postmortem corpus (15,918 entries from 27,262 public incident tickets)",
+  "metrics": "CORRECT, PARTIAL, TOTAL (%)"
+ },
+ {
+  "record_id": "arxiv:2610.21281",
+  "title": "Diviner: Agentic RCA with Human-Governed Adaptation for Large-Scale Infrastructure",
+  "txt": "data/fulltext/txt_noref/arxiv_2610.21281.txt",
+  "chars": 74992,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed",
+  "datasets": "private (Meta recommendation and ranking infrastructure incidents, responder-reviewed)",
+  "metrics": "exact root cause rate, useful direction rate, Groundedness, detection-to-mitigation time, pre-mitigation operational effort, latency"
+ },
+ {
+  "record_id": "arxiv:2606.04799",
+  "title": "UModel: An Agent-Ready Observability Data Modeling Method at Scale",
+  "txt": "data/fulltext/txt_noref/arxiv_2606.04799.txt",
+  "chars": 57478,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;benchmark",
+  "datasets": "AIOps 2025 Challenge (138 ChaosMesh-injected faults); Alibaba Cloud production deployment",
+  "metrics": "root cause localization precision, quality metrics (details truncated), query latency, throughput"
+ },
+ {
+  "record_id": "ieee:10.1109/IJCNN69854.2026.11728860",
+  "title": "DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_IJCNN69854.2026.11728860.txt",
+  "chars": 37086,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "benchmark",
+  "datasets": "2025 AIOps Challenge (400 cases); RCAEval RE2-OnlineBoutique (90 cases)",
+  "metrics": "Accuracy (exact component set), Top-3, Top-5, reasoning overhead"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105048891891",
+  "title": "DLRover-LM: LLM Pre-Training Framework With Thousands of Accelerators in AntGroup",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105048891891.txt",
+  "chars": 65973,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (AntGroup production cluster; 30 real-world anomaly cases)",
+  "metrics": "Diagnostic accuracy, Action accuracy, MTTR (MTTD, MTTA), fault-tolerance success rate, goodput rate"
+ },
+ {
+  "record_id": "arxiv:2610.29185",
+  "title": "CloudIR-Bench: A Benchmark for Root Cause Analysis and Mitigation of Cloud Incidents",
+  "txt": "data/fulltext/txt_noref/arxiv_2610.29185.txt",
+  "chars": 58712,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "CloudIR-Bench (new): public post-incident reports from five cloud-based systems",
+  "metrics": "BLEU-4, ROUGE-L, METEOR, BERTScore (Top1/Top5); ICL vs zero-shot"
+ },
+ {
+  "record_id": "ieee:10.1109/ICICIS70832.2026.11781027",
+  "title": "AIOps: An AI-Assisted DevOps Monitoring System with Anomaly Detection and LLM-Driven Diagnostics on AWS",
+  "txt": "data/fulltext/txt_noref/ieee_10.1109_ICICIS70832.2026.11781027.txt",
+  "chars": 37807,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed;demo",
+  "datasets": "synthetic (10,200 samples; temporally realistic synthetic stream); live AWS EC2 t2.micro stress test",
+  "metrics": "Precision, Recall, F1-Score, Weighted F1, Accuracy, PR-AUC, API response latency, training time, inference latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105021064251",
+  "title": "TAMO:Fine-Grained Root Cause Analysis via Tool-Assisted LLM Agent With Multi-Modality Observation Data in Cloud-Native Systems",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105021064251.txt",
+  "chars": 57814,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Dataset A: AIOps Challenge (HipsterShop, 40 pods, 15 fault types); Dataset B: SocialNetwork public dataset (zenodo 7615393)",
+  "metrics": "Acc@1, Acc@3, Acc@5; MiPr, MaPr, MiRe, MaRe, MiF1, MaF1"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85198654519",
+  "title": "X-Lifecycle Learning for Cloud Incident Management using LLMs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85198654519.txt",
+  "chars": 61791,
+  "task": "RCL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (Microsoft, 353 incidents; 260 monitors for monitor categorization)",
+  "metrics": "BLEU, METEOR, ROUGE, BERTScore, NUBIA; human evaluation"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055208948",
+  "title": "Closed-Loop LLM-Driven Self-Healing for Enterprise Data Pipelines",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055208948.txt",
+  "chars": 37155,
+  "task": "E2E",
+  "paradigm": "WORKFLOW",
+  "eval_setting": "testbed",
+  "datasets": "SHIELD-Bench (synthetic five-stage ETL, twelve faults in eight classes, 300 incidents)",
+  "metrics": "diagnosis accuracy, auto-resolution rate, verifier precision/recall, adversarial rejection, cost per call"
+ },
+ {
+  "record_id": "s2:d76fcaf11e0324a2b8cb143e4031d4660adda29b",
+  "title": "DBAgent: An RL-Based Agent for Autonomous Database Operations and Maintenance",
+  "txt": "data/fulltext/txt_noref/s2_d76fcaf11e0324a2b8cb143e4031d4660adda29b.txt",
+  "chars": 76309,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "DWS benchmark built from Huawei Cloud DWS Autopilot O&M tickets and production artifacts (ID split and OOD split of 143 cases)",
+  "metrics": "success rate, hallucination rate"
+ },
+ {
+  "record_id": "arxiv:2607.22947",
+  "title": "Let AI Agents Translate Networks, Not Reason About Them",
+  "txt": "data/fulltext/txt_noref/arxiv_2607.22947.txt",
+  "chars": 31435,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "Emulated WAN (30-AS, 70-AS); NIKA benchmark (ported, 96 incidents, 40 healthy controls)",
+  "metrics": "Localization F1, cost per diagnosis (USD), false-alarm rate, held-out agreement, query latency (ms)"
+ },
+ {
+  "record_id": "arxiv:2604.26805",
+  "title": "Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations",
+  "txt": "data/fulltext/txt_noref/arxiv_2604.26805.txt",
+  "chars": 33657,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Kuaishou e-commerce search engine; 104 real operational events: 44 alerts, 60 inspections)",
+  "metrics": "alert volume reduction, RCA accuracy, MTTR, pass@k"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105028226540",
+  "title": "Large Models Empowered End-to-End AI for Split Learning in Native AI Future Networks",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105028226540.txt",
+  "chars": 83559,
+  "task": "E2E",
+  "paradigm": "HYBRID",
+  "eval_setting": "testbed",
+  "datasets": "simulated split ResNet-1D over edge/cloud; 1200 IoT input samples; 325 degradation cases",
+  "metrics": "diagnostic accuracy; Accuracy, Precision, Recall, F1 (detection); MSE, MAE"
+ }
+]

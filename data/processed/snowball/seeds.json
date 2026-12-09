@@ -1,0 +1,74 @@
+[
+  {
+    "seed": "RCACopilot",
+    "s2_id": "47cae173d4618b32bf52f8b61b0a1051434d8b1f",
+    "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+    "match": 1.0,
+    "year": 2023,
+    "references": 57,
+    "citations": 377
+  },
+  {
+    "seed": "RCAgent",
+    "s2_id": "80a5aec9d2a972a1c4b4ead082ff256dc1115efb",
+    "title": "RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models",
+    "match": 1.0,
+    "year": 2023,
+    "references": 70,
+    "citations": 195
+  },
+  {
+    "seed": "mABC",
+    "s2_id": "7c33415ee78eaf12dd082ed305638d0c384a279c",
+    "title": "mABC: multi-Agent Blockchain-Inspired Collaboration for root cause analysis in micro-services architecture",
+    "match": 1.0,
+    "year": 2024,
+    "references": 55,
+    "citations": 66
+  },
+  {
+    "seed": "Flow-of-Action",
+    "s2_id": "fbb0124dece309a7b1d98655eb3eb0ba1bd12013",
+    "title": "Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis",
+    "match": 1.0,
+    "year": 2025,
+    "references": 32,
+    "citations": 89
+  },
+  {
+    "seed": "OpenRCA",
+    "s2_id": "9c0bd7b3ce3660a72e50f19b1fe4ee3034317aa6",
+    "title": "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?",
+    "match": 1.0,
+    "year": 2025,
+    "references": 0,
+    "citations": 114
+  },
+  {
+    "seed": "RCAEval",
+    "s2_id": "92dcb926bdfedeed3b3349e0a2bd2506e8928997",
+    "title": "RCAEval: A Benchmark for Root Cause Analysis of Microservice Systems with Telemetry Data",
+    "match": 1.0,
+    "year": 2024,
+    "references": 10,
+    "citations": 112
+  },
+  {
+    "seed": "AIOpsLab",
+    "s2_id": "c8bbe39285da8e427250cc2a80da8f8f2f92b8cb",
+    "title": "AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds",
+    "match": 1.0,
+    "year": 2025,
+    "references": 56,
+    "citations": 126
+  },
+  {
+    "seed": "AIOps-LLM survey",
+    "s2_id": "cddbfa8cb765894db98925730db8a9c22f4ec633",
+    "title": "A Survey of AIOps in the Era of Large Language Models",
+    "match": 1.0,
+    "year": 2025,
+    "references": 135,
+    "citations": 120
+  }
+]

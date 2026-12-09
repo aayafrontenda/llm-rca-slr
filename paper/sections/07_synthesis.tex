@@ -1,0 +1,120 @@
+\section{Critical synthesis: why LLM-based diagnosis fails}
+\label{sec:synthesis}
+
+Most studies in the corpus report that a new method outperforms its baselines. A smaller but growing group, the
+\nTaskEmpirical{} empirical studies and several of the \nTaskBench{} benchmarks, instead examines how and why LLM-based
+diagnosis goes wrong. Read together, these studies give a more sober picture than the method papers and point to the same
+small set of failure modes. This section consolidates them (Table~\ref{tab:failuremodes}) and then asks which remedies the
+evidence supports.
+
+\subsection{Absolute performance on realistic benchmarks}
+
+On benchmarks built from realistic telemetry, absolute performance remains low. On OpenRCA, the best configuration in the
+original study solved 11.34\% of the 335 failure cases \citep{xu2025openrca}, and a later analysis of 1{,}675 agent runs on
+the same benchmark reported perfect-accuracy rates between 3.9\% and 12.5\% \citep{kim2026why}. On ORCA-bench, the best of
+five frontier agents reached an RCA accuracy of 25.3\% on medium and 10.0\% on hard tasks \citep{gong2026orca}; on an IaaS
+benchmark built from OpenStack, zero-shot models reached a top-1 accuracy of 10--16\% while a rule-based baseline reached an
+F1 of 92\% \citep{bogomolov2026openstack}. These numbers contrast with the accuracies above 80\% that many method papers report
+on their own testbeds, a gap we return to in Section~\ref{sec:challenges}.
+
+\subsection{Recurring failure modes}
+
+\begin{table}[t]
+\centering
+\caption{Failure modes of LLM-based diagnosis and the studies that report them.}
+\label{tab:failuremodes}
+\small
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.6cm}}
+\toprule
+Failure mode & What is observed & Reported by \\
+\midrule
+Incomplete exploration & The agent stops before collecting the decisive evidence, or a prescribed workflow skips it &
+\citet{kim2026why,lu2026beyond,bi2026free} \\
+Misinterpretation of evidence & Correctly retrieved evidence is read wrongly; harmless load spikes are labelled as faults &
+\citet{kim2026why,lu2026beyond,wang2026evirca,szandaa2025aiops,riddell2026stalled} \\
+Anchoring on salient symptoms & The model picks the loudest anomaly instead of following the propagation path &
+\citet{lee2026fault,gong2026orca,riddell2026stalled} \\
+Right answer, unsupported reasoning & The root cause is named without the evidence chain that would justify it &
+\citet{wang2026cloud,lu2026beyond} \\
+Tool-use errors & Hallucinated API calls, inconsistent tool use, overriding correct tool output, disruptive actions &
+\citet{cornacchia2025between,luo2026rethinking} \\
+Context and coordination & Context exhausted before a diagnosis; information lost between cooperating agents &
+\citet{zhong2026llmguard,kim2026why} \\
+Diagnosis-to-action gap & Correct diagnosis followed by an invalid, unsafe or unsuccessful mitigation &
+\citet{qi2026llms,chen2026sweops,chen2026dba,suerkan2026evaluating} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Exploration and interpretation}
+The two most frequent failure modes concern evidence. In the trajectory study of \citet{kim2026why}, hallucinated
+interpretation and incomplete exploration occurred in 71.2\% and 63.9\% of the analysed runs and persisted across models. The
+analysis of 5{,}000 trajectories by \citet{lu2026beyond} identified the same families (evidence omission, misinterpretation and
+unsupported reasoning), and EviRCA found that most of its remaining errors were misjudgements of evidence that had already
+been surfaced correctly \citep{wang2026evirca}. Interpretation errors are also visible in simpler settings: in a chaos
+engineering testbed, models labelled harmless load spikes as attacks or faults \citep{szandaa2025aiops}.
+
+\paragraph{Anchoring}
+Models tend to blame the most conspicuous symptom. Before training, a small model chose the component with the largest
+anomaly score in 76\% of trajectories, contradicting its own propagation analysis in 68\% \citep{lee2026fault}, and the agents
+evaluated on ORCA-bench locked onto louder symptoms rather than causes \citep{gong2026orca}. In microservice systems the largest anomaly is often a downstream victim of the failure, so this bias directly results in incorrect answers.
+
+\paragraph{Correct answers for the wrong reasons}
+The outcome metrics hide another issue. On Cloud-OpsBench, GPT-5 named the correct root cause without closing the evidence
+chain in 33.1\% and 29.4\% of the cases of its two systems \citep{wang2026cloud}, and \citet{lu2026beyond} show that a correct
+localization can hide a poor reconstruction of the causal chain. An engineer cannot act safely on such answers; benchmarks that score only the final answer cannot detect them.
+
+\paragraph{Tools, context and coordination}
+Tool use introduces its own errors: hallucinated API calls, inconsistent use of tools and disruptive actions on the running
+system \citep{cornacchia2025between}. More tools are not always better: in a controlled study of 24 tools at three abstraction
+levels, higher-level tools helped fault-type identification but could hurt localization, and agents sometimes overrode
+correct recommendations of their own tools \citep{luo2026rethinking}. At the system level, unconstrained agents can exhaust
+their context \citep{zhong2026llmguard}, and multi-agent systems lose information between agents; enriching inter-agent
+communication reduced communication pitfalls by up to 15 percentage points in \citet{kim2026why}.
+
+\paragraph{From diagnosis to action}
+Finally, a correct diagnosis does not imply a correct remedy. In a recovery-aware evaluation on 302 Kubernetes incidents,
+the strongest models identified the root-cause service in 91.4--99.7\% of cases, but 39.5--62.0\% of the correctly diagnosed
+incidents received invalid actions \citep{qi2026llms}. On SWEOps-Bench, agents detected the faulty state in 72.7--90.9\% of
+the tasks but recovered only 14.5--52.7\% \citep{chen2026sweops}, and DBA-Bench reports agents that find the root cause yet
+fail to restore the service objective or violate safety constraints \citep{chen2026dba}. For the end-to-end systems in the
+corpus, which claim both steps, this gap is the main open risk.
+
+\subsection{What helps, according to the evidence}
+
+\paragraph{Freedom to explore, with strong models}
+The most provocative result is that simple harnesses can beat specialised architectures. On a benchmark that pools 90 cases
+from several public datasets, simple harnesses with three mid-tier models reached 65--77\% top-1 precision, against 16--53\% for
+published RCA agents and 6--39\% for non-LLM methods; prescribed workflows skipped decisive evidence, and more reasoning effort
+added little at up to seven times the time \citep{bi2026free}. \citet{huang2026from} similarly report that a general coding
+agent outperformed specialised RCA agents. These results do not show that architecture is irrelevant, but they suggest that
+part of the gains reported for elaborate agent designs may come from the backbone model, and that constraining the agent too
+tightly can cost accuracy.
+
+\paragraph{Verification}
+The remedy with the most consistent support is checking the model's statements. A non-LLM evidence verifier contributed significantly to the accuracy of VerifyRCA \citep{ma2026verifyrca}. Explicit claim adjudication improved both outcome and process scores for JustDiag \citep{bi2026justdiag}. Variational self-verification reduced hallucinated false positives by 17.9\% for CausalDx \citep{chang2026causaldx}. A guard developed from the trajectory analysis of \citet{lu2026beyond} improved top-1 accuracy by 3.5--35.1 points for various configurations. For mitigation, verified retries with raw evaluator feedback were more effective than self-reflection \citep{suerkan2026evaluating}.
+
+\paragraph{The right knowledge, not just more procedure}
+Operating procedures had large effects in several systems (Section~\ref{sec:tel-knowledge}), but the evidence is not uniform.
+\citet{gopal2026how} found that fault rules specific to the telemetry mattered more than procedure, and that removing the
+procedure raised the score, while \citet{bi2026free} observed that prescribed workflows skipped decisive evidence. Read
+together, procedures help when they encode knowledge about the system, and hurt when they encode a fixed order of steps.
+Source code is another form of such knowledge: removing source-code access lowered accuracy and increased hallucination for
+every model on ORCA-bench \citep{gong2026orca}.
+
+\paragraph{Where the evidence is thin}
+Three questions that matter for practice are barely studied. First, whether multiple agents are better than one: controlled
+comparisons of single- and multi-agent designs under the same model, data and budget are few
+\citep{lu2026beyond,bi2026free}. Second, the cost of diagnosis: token use and latency are reported unevenly, so the trade-off
+between accuracy and mean time to repair cannot be assessed across studies. Third, the long-term behaviour of memory and
+self-evolving systems, none of which has been evaluated over months of changing systems.
+
+\subsection{Synthesis}
+
+The empirical studies converge on a consistent diagnosis of LLM-based diagnosis. Models fail less because they cannot reason
+about failures than because they do not gather, read and weigh the evidence correctly: they stop exploring early, misread
+evidence, anchor on salient symptoms, and produce correct answers without support. The remedies with the best evidence target
+exactly this, by verifying claims against telemetry, by giving the model system-specific knowledge, and by leaving it enough
+freedom to collect the evidence it needs. At the same time, the distance between the accuracies of method papers and those on
+realistic benchmarks, and the gap between diagnosis and safe action, show that the field's headline numbers overstate its
+readiness for unattended production use.

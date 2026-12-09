@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "s2:504776a1a0f7bfaa8b400c53a8712d37d62a741e",
+  "txt": "data/fulltext/txt/s2_504776a1a0f7bfaa8b400c53a8712d37d62a741e.txt",
+  "chars": 157383,
+  "title": "ThinkFL: Self-Refining Failure Localization for Microservice Systems via Reinforcement Fine-Tuning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "not stated",
+    "gemini": "yes",
+    "claude_notes": "Progressive multi-stage GRPO with recursion-of-thought actor; baselines incl. mABC, RCAgent, MicroRank, RUN. Numeric results missing from digest. TOSEM version of arXiv 2504.18776.",
+    "gemini_notes": "3-stage GRPO enables 3B LLMs to beat Claude-3.5-Sonnet and cut latency >10x. Struggles with correlated multi-pod metric anomalies (Fig. 11); uses simplified 100x-latency failure threshold."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:b0faf1c0ab5f5bab31b64512f282345b47945377",
+  "txt": "data/fulltext/txt/s2_b0faf1c0ab5f5bab31b64512f282345b47945377.txt",
+  "chars": 85156,
+  "title": "Think Locally, Explain Globally: Graph-Guided LLM Investigations via Local Reasoning and Belief Propagation",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "artefacts",
+    "claude": "not stated",
+    "gemini": "no",
+    "claude_notes": "LLM does local cause/symptom labeling; deterministic controller does graph traversal and belief propagation. Best ReAct agent only 13.81% pass@1 recall. Results tables missing from digest.",
+    "gemini_notes": "Separates deterministic graph controller + Semantic Belief Propagation from stateless LLM policy; closes Pass@k\u2013Majority@k gap. Only compared empirically to ReAct/ablations; no dedicated EoG code link."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2508.20370",
+  "txt": "data/fulltext/txt/arxiv_2508.20370.txt",
+  "chars": 72452,
+  "title": "Adaptive Root Cause Localization for Microservice Systems with Multi-Agent Recursion-of-Thought",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE DUP",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Preprint of scopus:2-s2.0-105043514583 (RCLAgent, IEEE TDSC 2026, same authors, same title stem); peer-reviewed version kept.",
+    "gemini_notes": "Distinct from n=91 (RCLAgent-V2, which cites this as [102]). Single-request trace+metric RoT with 3 phases; no latency/cost eval; single benchmark (AIOPS 2022). | Sec. IV & V: RCLAgent uses multi-agent LLM recursion-of-thought over traces and metrics for microservice RCL; Table I\u2013III report Recall@1 and MRR on AIOPS 2022."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037379395",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105037379395.txt",
+  "chars": 62575,
+  "title": "PreventativeTestPro: A Scalable Hybrid Testing Framework Utilizing Observability and Generative AI for Proactive Software Quality Engineering",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Observability-driven test orchestration/generation platform; LLM root-cause insights are a side feature with no diagnostic evaluation (results: MTTR -30%, SLA compliance). Digest METHOD missing, EVAL duplicates intro.",
+    "gemini_notes": "Primarily a hybrid testing/QA framework with an LLM RCA module (unspecified GPT model/prompts). Lacks quantitative baselines and RCA accuracy metrics; abstract's 30% MTTR reduction is unsubstantiated in tables. | Protocol (p. 5-6, Fig. 2, Fig. 8): GPT-based GenAI layer performs RCA from runtime logs, metrics, and traces; Results (Tables 2-3): production MTTA/MTTR evaluated on microservices SaaS and SAP BTP."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2509.05936",
+  "txt": "data/fulltext/txt/arxiv_2509.05936.txt",
+  "chars": 51990,
+  "title": "ALPHA: LLM-Enabled Active Learning for Human-Free Network Anomaly Detection",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Log anomaly detection on Thunderbird (LLM as annotator for classical classifiers); evaluated only by accuracy/F1 and labeling cost. Post-detection LLM root-cause explanation is not evaluated in the digest.",
+    "gemini_notes": "Primarily binary log anomaly detection via LLM-annotated clustering and SVM/LR; zero-shot GPT-4o RCA is only shown via one qualitative example (Fig. 9) without quantitative RCA evaluation. | Sec. IV-C2 & Fig. 5/9: GPT-4o performs zero-shot root cause explanation on anomalous Thunderbird logs alongside LLM-labeled active learning anomaly detection (Table III)."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/ICAITA71179.2026.11737098",
+  "txt": "data/fulltext/txt/ieee_10.1109_ICAITA71179.2026.11737098.txt",
+  "chars": 40409,
+  "title": "Research and Application of AI-Enhanced Operations Technology Based on K3s",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "WORKFLOW",
+    "gemini": "HYBRID",
+    "claude_notes": "Digest truncated after experimental setup; no quantitative LLM diagnosis results visible. LLM + rule engine localizes root cause and self-heals via K8s API. Weak evaluation.",
+    "gemini_notes": "LLM model name, prompt, and quantitative RCA accuracy are unstated; LLM evaluation is only pass/fail functional testing (Table II). Fig. 7 shows BASELINE_MAPE=0.94 vs Prophet MAPE=0.97."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105053351038",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105053351038.txt",
+  "chars": 30668,
+  "title": "Autonomous AI Decision Control Tower: A Deterministic Multi-Agent Decision Intelligence Framework for Enterprise NoOps",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Remediation decision-making (CMDP/PPO multi-agent control tower); LLM only advisory (<20% weight via RAG Critic); no root-cause diagnosis -> EC2. LLM not core either.",
+    "gemini_notes": "LLM restricted to <20% advisory RAG governance Critic Agent; GNN handles RCA. Unspecified LLM backbone; experimental setup mapping Google Cluster Trace v3 to AIOpsLab and remediation actions lacks detail. | Sec. III.D & Alg. 1: hybrid multi-agent RCA+remediation with GAT Ops Agent and LLM/RAG Critic Agent; Table IV evaluates MTTR and AR against AIOpsLab on Google Cluster Trace v3."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105053630473",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105053630473.txt",
+  "chars": 125943,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105028226540",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105028226540.txt",
+  "chars": 102000,
+  "title": "Large Models Empowered End-to-End AI for Split Learning in Native AI Future Networks",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:b79c9657783595300505be3078975741e1a70258",
+  "txt": "data/fulltext/txt/s2_b79c9657783595300505be3078975741e1a70258.txt",
+  "chars": 84803,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:3bd72b9d3944ebb1098fc68b66ecd9af8066f961",
+  "txt": "data/fulltext/txt/s2_3bd72b9d3944ebb1098fc68b66ecd9af8066f961.txt",
+  "chars": 78678,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2610.05009",
+  "txt": "data/fulltext/txt/arxiv_2610.05009.txt",
+  "chars": 73189,
+  "title": "Rethinking Tool Design for Agentic RCA: A Controlled Empirical Study",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105040198084",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105040198084.txt",
+  "chars": 68528,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85215513082",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85215513082.txt",
+  "chars": 63944,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:f416a44188b4e25ad55a9e65abffc95e543db94e",
+  "txt": "data/fulltext/txt/s2_f416a44188b4e25ad55a9e65abffc95e543db94e.txt",
+  "chars": 57119,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "ieee:10.1109/IJCNN69854.2026.11728860",
+  "txt": "data/fulltext/txt/ieee_10.1109_IJCNN69854.2026.11728860.txt",
+  "chars": 46671,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:61fcb0f0d21625bfa50c9a6bfe2cf3fcd2783bde",
+  "txt": "data/fulltext/txt/s2_61fcb0f0d21625bfa50c9a6bfe2cf3fcd2783bde.txt",
+  "chars": 37250,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051758935",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051758935.txt",
+  "chars": 32475,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033606990",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033606990.txt",
+  "chars": 28467,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055147597",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055147597.txt",
+  "chars": 20559,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

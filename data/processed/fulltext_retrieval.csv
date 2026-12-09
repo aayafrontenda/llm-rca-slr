@@ -1,0 +1,314 @@
+record_id,decision,title,doi,status,source,chars,tried
+scopus:2-s2.0-105049167926,INCLUDE,RCAgentBench: An Agent-Oriented Benchmark for Multimodal Root Cause Analysis in Microservices,10.1109/IWQoS70441.2026.11661026,ok,manual,51357,
+scopus:2-s2.0-105035592151,UNSURE,HealNet-Auto: A Generative AI-Driven Self-Healing Framework Using Adaptive AutoML Pipelines,10.1109/APCIT65661.2025.11410864,ok,manual,32993,
+scopus:2-s2.0-105041839802,UNSURE,A Secure Retrieval-Augmented LLM Framework for Cloud-Based Incident Response,10.1109/MISSF68264.2026.11521941,ok,manual,32060,
+scopus:2-s2.0-105018453456,INCLUDE,RCA Copilot: Transforming Network Data into Actionable Insights via Large Language Models,10.1109/ICC52391.2025.11161714,ok,openalex:https://arxiv.org/pdf/2507.03224,32084,https://arxiv.org/pdf/2507.03224
+scopus:2-s2.0-105034475678,INCLUDE,Hierarchical Expert Multi-Agent Framework for Causal Root Cause Localization in Cloud-Native Microservices,10.1109/EIECT68017.2025.11331781,ok,manual,17522,
+scopus:2-s2.0-105055062422,INCLUDE,eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization,10.1145/3832783.3834477,ok,arxiv:https://arxiv.org/pdf/2504.11505,66092,https://arxiv.org/pdf/2504.11505
+scopus:2-s2.0-105048945074,INCLUDE,A Retrieval-Augmented Log-Metric-Trace Twin for Backend Failure Diagnosis,10.1109/EITCE70137.2026.11634314,ok,manual,31091,
+scopus:2-s2.0-105047795445,INCLUDE,RunbookFX: Type- and Effect-Safe LLM Synthesis for Executable Incident Diagnosis and Mitigation,10.1145/3828675,ok,manual,117074,
+scopus:2-s2.0-105048605890,INCLUDE,VerifyRCA: LLM-Guided but Evidence-Verified Root Cause Analysis for Microservice Backends,10.1109/ICETIS70504.2026.11633469,ok,manual,38507,
+scopus:2-s2.0-105033247089,UNSURE,Breaking the Observability Tax: Dynamic Resolution Anomaly Detection via Topology-Aware Active LLM Agents,10.1109/ACCESS.2026.3675074,ok,manual,63090,
+scopus:2-s2.0-105043765429,INCLUDE,ORACL: Optimized Reasoning for Autoscaling via Chain of Thought with LLMs for Microservices,10.1109/TSC.2026.3707982,ok,arxiv:https://arxiv.org/pdf/2602.05292,78278,https://arxiv.org/pdf/2602.05292
+scopus:2-s2.0-105056502426,UNSURE,Fine-Tuned Multi-Task Small Language Models for IT Incident Management,10.1109/ICIST71072.2026.11727710,ok,manual,21450,
+scopus:2-s2.0-105051072087,INCLUDE,STAR: A Stage-Attributed Triage and Repair Framework for RCA Agents in Microservices,10.1109/ICWS72778.2026.00057,ok,arxiv:https://arxiv.org/pdf/2605.15581,58699,https://arxiv.org/pdf/2605.15581
+scopus:2-s2.0-105013152389,UNSURE,LEMAD: LLM-Empowered Multi-Agent System for Anomaly Detection in Power Grid Services,10.3390/electronics14153008,ok,manual,63107,
+scopus:2-s2.0-85205535946,INCLUDE,Face It Yourselves: An LLM-Based Two-Stage Strategy to Localize Configuration Errors via Logs,10.1145/3650212.3652106,ok,arxiv:https://arxiv.org/pdf/2404.00640,80334,https://arxiv.org/pdf/2404.00640
+scopus:2-s2.0-105044195167,INCLUDE,CausalRCA: Causal Graph-Augmented Retrieval for Root Cause Analysis in Microservice Systems,10.1109/EIBDCT69742.2026.11566729,ok,manual,21148,
+scopus:2-s2.0-105013615749,UNSURE,Gemini Powered CI/CD Insights: An AI Agent for Real-Time Pipeline Analysis Using Natural Language Commands,10.1109/ICIRCA65293.2025.11089679,ok,manual,25045,
+scopus:2-s2.0-85217655504,INCLUDE,Augmenting Automatic Root-Cause Identification with Incident Alerts Using LLM,10.1109/CASCON62161.2024.10838171,ok,manual,58054,
+scopus:2-s2.0-105055108964,INCLUDE,GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices,10.1145/3832783.3834335,ok,arxiv:https://arxiv.org/pdf/2608.08968,86442,https://arxiv.org/pdf/2608.08968
+scopus:2-s2.0-105050610894,UNSURE,VETRA: Verifiable Transparency Contracts for Agentic Network Management,10.1109/NOMS69089.2026.11668398,ok,manual,36153,
+scopus:2-s2.0-105034666082,INCLUDE,TrioXpert: An Automated Incident Management Framework for Microservice System,10.1109/ASE63991.2025.00267,ok,arxiv:https://arxiv.org/pdf/2506.10043,68862,https://arxiv.org/pdf/2506.10043
+scopus:2-s2.0-85201477009,UNSURE,LLexus: an AI agent system for incident management,10.1145/3689051.3689056,ok,manual,72287,
+scopus:2-s2.0-105054685584,INCLUDE,Super DRI: Graph-Guided Autonomous Troubleshooting for Cloud Databases,10.14778/3827998.3828095,ok,manual,22286,
+scopus:2-s2.0-105050211530,INCLUDE,A Knowledge-Enhanced Iterative Reasoning Framework for Accurate and Traceable Fault Diagnosis in Distributed Service Systems,10.3390/s26175571,ok,manual,61687,
+scopus:2-s2.0-85168649437,INCLUDE,Recommending Root-Cause and Mitigation Steps for Cloud Incidents using Large Language Models,10.1109/ICSE48619.2023.00149,ok,arxiv:https://arxiv.org/pdf/2301.03797,76501,https://arxiv.org/pdf/2301.03797
+scopus:2-s2.0-105051480318,INCLUDE,Supporting Root Cause Analysis Decision in Cloud Microservices Using Hybrid Ai Techniques,10.1109/ICCCBDA69573.2026.11676559,ok,manual,53061,
+scopus:2-s2.0-105018798694,UNSURE,IntentContinuum: Using LLMs to Support Intent-Based Computing Across the Compute Continuum,10.1109/ICWS67624.2025.00079,ok,arxiv:https://arxiv.org/pdf/2504.04429,59690,https://arxiv.org/pdf/2504.04429
+scopus:2-s2.0-105040198084,INCLUDE,An Agentic AI System for Context-Grounded and Deterministic Failure Triage in Data Pipelines,10.1109/ACCESS.2026.3697110,ok,manual,68001,
+scopus:2-s2.0-85199101710,INCLUDE,LM-PACE: Confidence Estimation by Large Language Models for Effective Root Causing of Cloud Incidents,10.1145/3663529.3663858,ok,manual,74065,
+scopus:2-s2.0-105036158055,INCLUDE,Enhancing Multi-Modal RCA in Resource Management Systems via Fine-Tuning of LLMs,10.1109/ICCTIT68197.2025.11406394,ok,manual,42063,
+scopus:2-s2.0-105043321982,UNSURE,Evidence-Grounded Dynamic Hierarchical RAG for Intent-Driven Network Softwarization and Management,10.1109/MCOM.001.2600303,ok,manual,57187,
+scopus:2-s2.0-105035834757,INCLUDE,Integrating Large Language Models with Cloud-Native Observability for Automated Root Cause Analysis and Remediation,10.1145/3797161.3797213,ok,manual,38672,
+scopus:2-s2.0-85196785986,UNSURE,XPERT: Empowering Incident Management with Query Recommendations via Large Language Models,10.1145/3597503.3639081,ok,arxiv:https://arxiv.org/pdf/2312.11988,85352,https://arxiv.org/pdf/2312.11988
+scopus:2-s2.0-105028265298,UNSURE,Adaptive Modality Compensation via Bi-Mamba Dual-Stream Learning for Microservice Failure Diagnosis Under Incomplete Multimodal Data,10.1007/978-981-95-5012-8_13,not_retrieved,,0,
+scopus:2-s2.0-105047324898,INCLUDE,Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices,10.1145/3786583.3786853,ok,arxiv:https://arxiv.org/pdf/2601.02732,79880,https://arxiv.org/pdf/2601.02732
+scopus:2-s2.0-105022650427,UNSURE,Autonomous Recovery and Monitoring in AI Workflows with Generative AI,10.1109/ICESC65114.2025.11212528,ok,manual,28810,
+scopus:2-s2.0-105051758935,INCLUDE,ReAct Ops: A Plan-and-Execute ReAct Agent Framework for Autonomous Distributed Cluster Diagnosis,10.1109/CISAT71030.2026.11682211,ok,manual,32192,
+scopus:2-s2.0-105044996144,INCLUDE,ProfRCA: LLM-Enabled Fine-Grained Root Cause Analysis with Continuous Profiling Data,10.1109/SANER67736.2026.00111,ok,manual,66074,
+scopus:2-s2.0-105035718888,UNSURE,ML-driven Root-Cause Analysis of Software Malfunctions,10.1109/ICECER65523.2025.11401384,ok,manual,16334,
+scopus:2-s2.0-105055175555,INCLUDE,OpsAgent: An Evolving Multi-agent System for Incident Management in Microservices,10.1145/3832783.3834479,ok,arxiv:https://arxiv.org/pdf/2510.24145,75672,https://arxiv.org/pdf/2510.24145
+scopus:2-s2.0-105055233481,UNSURE,CI-FailureGuard: A Hallucination-Resilient Framework for CI/CD Failure Diagnosis Through Claim-Level Verification,10.1109/TIC68483.2026.11703004,ok,manual,31280,
+scopus:2-s2.0-105010186300,INCLUDE,OPENRCA: CAN LARGE LANGUAGE MODELS LOCATE THE ROOT CAUSE OF SOFTWARE FAILURES?,,ok,manual,91542,
+scopus:2-s2.0-85199067745,INCLUDE,Exploring LLM-Based Agents for Root Cause Analysis,10.1145/3663529.3663841,ok,arxiv:https://arxiv.org/pdf/2403.04123,74464,https://arxiv.org/pdf/2403.04123
+scopus:2-s2.0-105034655168,UNSURE,Triangle: Empowering Incident Triage with Multi-Agent,10.1109/ASE63991.2025.00062,ok,manual,72853,
+scopus:2-s2.0-105032065939,INCLUDE,Digital Twin and LLM Assisted Online Diagnosis in Microservices Based Enterprise Systems,10.23919/CNSM67658.2025.11297544,ok,manual,57185,
+scopus:2-s2.0-105038686545,INCLUDE,Graph-Augmented Multi-Agent Robust Root Cause Analysis in AIOps,10.32604/cmc.2026.077908,ok,openalex:https://cdn.techscience.press/files/cmc/2026/TSP_CMC-88-1/TSP_CMC_77908/TSP_CMC_77908.pdf,64284,https://cdn.techscience.press/files/cmc/2026/TSP_CMC-88-1/TSP_CMC_77908/TSP_CMC_77908.pdf
+scopus:2-s2.0-105038369111,UNSURE,JAVELIN: Java-based Architecture using LangChain4j and Intelligent metadata for Automated Log Analysis and Cybersecurity,10.1109/AIxSE64906.2025.00012,ok,manual,39219,
+scopus:2-s2.0-105055320806,UNSURE,From DevOps to XOps: an agent-driven reference architecture for autonomous enterprise operations,10.1038/s41598-026-71189-8,ok,openalex:https://www.nature.com/articles/s41598-026-71189-8_reference.pdf,103440,https://www.nature.com/articles/s41598-026-71189-8_reference.pdf
+scopus:2-s2.0-105036190435,INCLUDE,Trustworthy root cause analysis for distributed systems via neurosymbolic fusion,10.1016/j.rineng.2026.110491,ok,manual,107604,
+scopus:2-s2.0-105037886227,UNSURE,Autonomous Reliability Engineering: A Scalable Agentic AI Framework for Enterprise Infrastructure Support,10.1109/SoutheastCon63549.2026.11476087,ok,manual,13834,
+scopus:2-s2.0-105034896675,UNSURE,A Pedagogical Approach For Evaluating AIOps,10.1109/AIMLSYSTEMS67835.2025.11330228,ok,manual,53861,
+scopus:2-s2.0-105050619545,INCLUDE,Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs,10.1109/NOMS69089.2026.11668309,ok,manual,14919,
+scopus:2-s2.0-105046382302,UNSURE,Expansion-Contraction: A Multi-Agent Graph Traversal Pattern for Compound AI Systems,10.1145/3786335.3813170,ok,manual,60328,
+scopus:2-s2.0-105014319291,UNSURE,FlowXpert: Expertizing Troubleshooting Workflow Orchestration with Knowledge Base and Multi-Agent Coevolution,10.1145/3711896.3737221,ok,manual,82399,
+scopus:2-s2.0-105041652288,UNSURE,An Agentic AI Framework for Observability-Driven Self-Healing and Auto-Remediation in Cloud Infrastructure,10.1109/ICICT68280.2026.11510957,ok,manual,35162,
+scopus:2-s2.0-105035378919,UNSURE,Real-Time Topology-Aware Log-Metric Correlation for LLM-based Root Cause Analysis in Distributed Systems,10.1109/COMSNETS67989.2026.11418075,ok,manual,22189,
+scopus:2-s2.0-105049721683,INCLUDE,AIDA: Accelerating Root Cause Analysis for Multi-Vendor Device Failures with LLM-Powered Reasoning,10.1145/3789240.3829126,ok,manual,100905,
+scopus:2-s2.0-105016225074,INCLUDE,Towards LLM-Based Failure Localization in Production-Scale Networks,10.1145/3718958.3750505,ok,manual,110875,
+scopus:2-s2.0-105054337968,INCLUDE,Evaluating Self-Reflective LLM Agents for Autonomous Kubernetes Troubleshooting,10.1109/ACCESS.2026.3743626,ok,manual,100119,
+scopus:2-s2.0-85195268012,INCLUDE,Autonomous Monitors for Detecting Failures Early and Reporting Interpretable Alerts in Cloud Operations,10.1145/3639477.3639712,ok,openalex:https://lup.lub.lu.se/search/files/187867263/ICSE_2024_SEIP_Monitoring_and_Anomaly_Detection.pdf,65365,https://dl.acm.org/doi/pdf/10.1145/3639477.3639712 | https://lup.lub.lu.se/search/files/187867263/ICSE_2024_SEIP_Monitoring_and_Anomaly_Detection.pdf
+scopus:2-s2.0-85208398902,INCLUDE,RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models,10.1145/3627673.3680016,ok,arxiv:https://arxiv.org/pdf/2310.16340,55936,https://arxiv.org/pdf/2310.16340
+scopus:2-s2.0-105044279003,INCLUDE,Representation-Aware Root Cause Analysis with Large Language Models (Position Paper),10.1145/3777911.3801108,ok,manual,46599,
+scopus:2-s2.0-105047327449,INCLUDE,MagmaScope: Identifying Root-Cause Changes for Emergency Incident in Large-Scale Cloud Infrastructure,10.1145/3786583.3786903,ok,manual,72836,
+scopus:2-s2.0-105049169128,INCLUDE,Context-RCA: A Context-Controlled Multi-Agent Framework for Root Cause Analysis in Microservice Systems,10.1109/JCC72984.2026.00052,ok,manual,31947,
+scopus:2-s2.0-105010564038,INCLUDE,Leveraging Large Language Model for Intelligent Log Processing and Autonomous Debugging in Cloud AI Platforms,10.1109/AEMCSE65292.2025.11042521,ok,arxiv:https://arxiv.org/pdf/2506.17900,27374,https://arxiv.org/pdf/2506.17900
+scopus:2-s2.0-105021064251,INCLUDE,TAMO:Fine-Grained Root Cause Analysis via Tool-Assisted LLM Agent With Multi-Modality Observation Data in Cloud-Native Systems,10.1109/TSC.2025.3629066,ok,arxiv:https://arxiv.org/pdf/2504.20462,74406,https://arxiv.org/pdf/2504.20462
+scopus:2-s2.0-105055113368,UNSURE,Debugging the Debuggers: Failure-Anchored Structured Recovery for Software Engineering Agents,10.1145/3832783.3834492,ok,arxiv:https://arxiv.org/pdf/2605.08717,76760,https://arxiv.org/pdf/2605.08717
+scopus:2-s2.0-105048337366,INCLUDE,A GraphRAG-Based Method for Constructing and Diagnosing Cloud Platform Component State Graphs,10.1109/AIEA70743.2026.11632920,ok,manual,31156,
+scopus:2-s2.0-105004049947,INCLUDE,Anomaly Detection and Root Cause Analysis in Cloud-Native Environments Using Large Language Models and Bayesian Networks,10.1109/ACCESS.2025.3565220,ok,manual,69644,
+scopus:2-s2.0-105046368144,INCLUDE,Evidence-Verified Root Cause Localization for Microservice Incidents under Tool and Telemetry Noise,10.1109/MLISE70044.2026.11607508,ok,manual,32043,
+scopus:2-s2.0-105055147597,INCLUDE,OpenStack-RCA-Bench: A Reproducible IaaS Root Cause Analysis Dataset,10.1145/3832783.3834650,ok,manual,20420,
+scopus:2-s2.0-105007288768,UNSURE,IFKG: An Intelligent Fault Diagnosis Tool with Knowledge Graph and Generative LLM,10.1109/SANER64311.2025.00088,ok,manual,24845,
+scopus:2-s2.0-105003863980,UNSURE,ScalaLog: Scalable Log-Based Failure Diagnosis Using LLM,10.1109/ICASSP49660.2025.10888670,ok,manual,22524,
+scopus:2-s2.0-105026748469,INCLUDE,AetherLog: Log-based Root Cause Analysis by Integrating Large Language Models with Knowledge Graphs,10.1109/ISSRE66568.2025.00019,ok,manual,67515,
+scopus:2-s2.0-105010227060,INCLUDE,D-Bot: An LLM-Powered DBA Copilot,10.1145/3722212.3725091,ok,manual,22386,
+scopus:2-s2.0-105035507514,UNSURE,Local self-verified chain-of-thought and preference alignment: a two-stage ReVCoT-DPO fine-tuning framework for system log fault diagnosis,10.1007/s00607-026-01641-0,not_retrieved,,0,
+scopus:2-s2.0-105045814066,UNSURE,Rethinking Performance Debugging: From Optimization to Collaborative Reasoning,10.1145/3803437.3805578,ok,manual,33853,
+scopus:2-s2.0-85214556222,INCLUDE,Large Language Models Can Provide Accurate and Interpretable Incident Triage,10.1109/ISSRE62328.2024.00056,ok,manual,66659,
+scopus:2-s2.0-85198654519,INCLUDE,X-Lifecycle Learning for Cloud Incident Management using LLMs,10.1145/3663529.3663861,ok,arxiv:https://arxiv.org/pdf/2404.03662,75196,https://arxiv.org/pdf/2404.03662
+scopus:2-s2.0-105047320929,INCLUDE,"OpenDerisk: An Industrial Framework for AI-Driven SRE, with Design, Implementation, and Case Studies",10.1145/3786583.3786864,ok,openalex:https://arxiv.org/pdf/2510.13561,67067,https://arxiv.org/pdf/2510.13561
+scopus:2-s2.0-105045810828,UNSURE,LLM-Guided Graph Structure Learning for Alert Convergence in AIOps,10.3390/computers15070412,ok,manual,75109,
+scopus:2-s2.0-105010301698,INCLUDE,LLM-LADE: Large language model-based log anomaly detection with explanation,10.1016/j.knosys.2025.114064,ok,manual,67146,
+scopus:2-s2.0-105048894792,INCLUDE,An Intelligent AIOps Framework Based on Multi-Agent Collaboration and Dual-Context Retrieval,10.1109/EITCE70137.2026.11634570,ok,manual,32523,
+scopus:2-s2.0-105055088475,INCLUDE,KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI,10.1145/3832783.3834468,ok,arxiv:https://arxiv.org/pdf/2607.01788,77685,https://arxiv.org/pdf/2607.01788
+scopus:2-s2.0-105010815648,INCLUDE,AIOps for Reliability: Evaluating Large Language Models for Automated Root Cause Analysis in Chaos Engineering,10.1007/978-3-031-97564-6_25,ok,manual,38411,
+scopus:2-s2.0-105044943250,UNSURE,AIRIN: An LLM-Driven Multi-agent Framework for Augmenting Human Expertise in IT Service Incident Management,10.1007/978-3-032-30836-8_20,not_retrieved,,0,
+scopus:2-s2.0-105045841999,UNSURE,Freezing the Crime Scene: A State Snapshot Paradigm for Reproducible Agentic SRE Evaluation,10.1145/3803437.3806092,ok,manual,30985,
+scopus:2-s2.0-105020669332,UNSURE,Demo: Conversational AI Agent for ML Infrastructure Monitoring and Analysis,10.1109/ICNP65844.2025.11192362,ok,manual,10973,
+scopus:2-s2.0-105022286636,UNSURE,Construction and application of an automated operation and maintenance knowledge base based on large language models,10.1117/12.3084760,not_retrieved,,0,
+scopus:2-s2.0-105041662075,INCLUDE,Root Cause Analysis Method Based on Large Language Models with Anchor-Guided Hierarchical Fusion,10.1109/CISCE69494.2026.11504885,ok,manual,47258,
+scopus:2-s2.0-105045831714,UNSURE,TSGen: Automated Troubleshooting Guide Generation,10.1145/3803437.3805239,ok,manual,66402,
+scopus:2-s2.0-105051665749,INCLUDE,BudgetSRE: Budget-Aware Multi-Agent Incident Response for Backend Operations,10.1109/IPMML71439.2026.11682590,ok,manual,32082,
+scopus:2-s2.0-105037878701,UNSURE,Agentic Correlation Engine: Dynamic Incident Generation Based on Knowledge Graphs,10.1109/SoutheastCon63549.2026.11476716,ok,manual,17356,
+scopus:2-s2.0-105041631225,INCLUDE,PRISM: Pipeline for Root-cause Investigation via Specialized Multi-agents,10.1109/GAIIS69281.2026.11519347,ok,manual,20556,
+scopus:2-s2.0-105043514583,INCLUDE,Toward In-Depth Root Cause Localization for Microservices With Multi-Agent Recursion-of-Thought,10.1109/TDSC.2026.3706572,ok,arxiv:https://arxiv.org/pdf/2605.14866,124655,https://arxiv.org/pdf/2605.14866
+scopus:2-s2.0-105045822904,INCLUDE,Leveraging LLMs for Alert Summarization and Mitigation Plan Generation,10.1145/3803437.3805255,ok,manual,70093,
+scopus:2-s2.0-105052525663,UNSURE,From Context to Code: Codifying Cross-System Reasoning for LLM-Assisted Operations,10.1109/ACCESS.2026.3738134,ok,manual,80362,
+scopus:2-s2.0-105043578089,INCLUDE,BPHM: A large language model-enabled bio-inspired prognostics and health management framework for autonomous reliability assurance in cloud-edge systems,10.1016/j.jss.2026.113020,ok,manual,71699,
+scopus:2-s2.0-105028226540,UNSURE,Large Models Empowered End-to-End AI for Split Learning in Native AI Future Networks,10.1109/TNSE.2026.3653673,ok,manual,100892,
+scopus:2-s2.0-105035151282,UNSURE,HeteroAgent: A Confidence-Driven Heterogeneous Multi-Agent Framework for Complexity-Aware Task Coordination,10.1109/EIECC67963.2025.11409492,ok,manual,24517,
+scopus:2-s2.0-105047904424,INCLUDE,LogNexus: Autonomous Log Analytics Engine for Cloud-Native Distributed Systems,10.1109/ICDSBS69077.2026.11634895,ok,manual,30948,
+scopus:2-s2.0-105038687913,INCLUDE,LLM-based AIOps via Log Prioritization in Air-Gapped Systems,10.1145/3805621.3807626,ok,manual,40275,
+scopus:2-s2.0-105019053875,INCLUDE,LogEval: A comprehensive benchmark suite for LLMs in log analysis,10.1007/s10664-025-10701-6,ok,openalex:https://arxiv.org/pdf/2407.01896,128610,https://arxiv.org/pdf/2407.01896
+scopus:2-s2.0-105047324916,UNSURE,Autonomous Cloud Infrastructure Management with Foundation Models: Predictive Observability and ML-Based Root Cause Analysis for Distributed Data Pipelines,10.1109/CONIT69683.2026.11620787,ok,manual,50880,
+scopus:2-s2.0-105046226718,INCLUDE,"Stalled, Biased, and Confused: Uncovering Reasoning Failures in LLMs for Cloud-Based Root Cause Analysis",10.1145/3793655.3793732,ok,arxiv:https://arxiv.org/pdf/2601.22208,127395,https://arxiv.org/pdf/2601.22208
+scopus:2-s2.0-85199055027,INCLUDE,Automated Root Causing of Cloud Incidents using In-Context Learning with GPT-4,10.1145/3663529.3663846,ok,arxiv:https://arxiv.org/pdf/2401.13810,74982,https://arxiv.org/pdf/2401.13810
+scopus:2-s2.0-85191980033,INCLUDE,Automatic Root Cause Analysis via Large Language Models for Cloud Incidents,10.1145/3627703.3629553,ok,arxiv:https://arxiv.org/pdf/2305.15778,80117,https://arxiv.org/pdf/2305.15778
+scopus:2-s2.0-105032928326,UNSURE,Fault Tolerant and Intelligent Reliability Assurance in Cloud-Edge Systems,10.1109/DSA66321.2025.00028,ok,manual,38223,
+scopus:2-s2.0-105003628099,INCLUDE,Diagnosing and Resolving Cloud Platform Instability with Multi-modal RAG LLMs,10.1145/3721146.3721958,ok,arxiv:https://arxiv.org/pdf/2505.21419,41031,https://arxiv.org/pdf/2505.21419
+scopus:2-s2.0-105046391084,INCLUDE,VeriTrail-RCA: Evidence-Verified Root Cause Localization for Microservice Backends,10.1109/MLISE70044.2026.11607533,ok,manual,33578,
+scopus:2-s2.0-85214714619,UNSURE,Nissist: An Incident Mitigation Copilot Based on Troubleshooting Guides,10.3233/FAIA241032,ok,arxiv:https://arxiv.org/pdf/2402.17531,24680,https://arxiv.org/pdf/2402.17531
+scopus:2-s2.0-105026255840,UNSURE,Next-Generation Autonomous Troubleshooting Using Generative AI in Heterogeneous Cloud Systems,10.1109/I2ITCON65200.2025.11210496,ok,manual,38537,
+scopus:2-s2.0-85217621176,INCLUDE,MABC: Multi-Agent Blockchain-inspired Collaboration for Root Cause Analysis in Micro-Services Architecture,10.18653/v1/2024.findings-emnlp.232,ok,arxiv:https://arxiv.org/pdf/2404.12135,63347,https://arxiv.org/pdf/2404.12135
+scopus:2-s2.0-105045025735,INCLUDE,Hypothesize-Then-Verify: Speculative Root Cause Analysis for Microservices with Pathwise Parallelism,10.1145/3786582.3786803,ok,arxiv:https://arxiv.org/pdf/2601.02736,31857,https://arxiv.org/pdf/2601.02736
+scopus:2-s2.0-105034648286,UNSURE,AlertGuardian: Intelligent Alert Life-Cycle Management for Large-scale Cloud Systems,10.1109/ASE63991.2025.00009,ok,arxiv:https://arxiv.org/pdf/2601.14912,70239,https://arxiv.org/pdf/2601.14912
+scopus:2-s2.0-105003271705,UNSURE,On Combining XAI and LLMs for Trustworthy Zero-Touch Network and Service Management in 6G,10.1109/MCOM.002.2400276,ok,openalex:https://hal.science/hal-04774011v1/document,39718,https://hal.science/hal-04774011v1/document
+scopus:2-s2.0-105021332562,INCLUDE,Leveraging multi-agent framework for root cause analysis,10.1007/s40747-025-02096-0,ok,openalex:https://link.springer.com/content/pdf/10.1007/s40747-025-02096-0.pdf,60669,https://link.springer.com/content/pdf/10.1007/s40747-025-02096-0.pdf
+scopus:2-s2.0-105049166497,INCLUDE,AI-Driven Root Cause Analysis for Kubernetes Clusters,10.1109/BDAI70753.2026.11655159,ok,manual,28939,
+scopus:2-s2.0-105041760101,UNSURE,Hierarchical Reasoning and LoRa-Enhanced Large Model Framework for Root Cause Analysis in Distributed Systems,10.1109/CEI66465.2025.11398420,ok,manual,30904,
+scopus:2-s2.0-105035361859,INCLUDE,Multi Source Alarm Root Cause Localization and Self Generated Work Order Method Based on Big Language Model and Dynamic Knowledge Graph,10.1109/IMCEC66174.2025.11332057,ok,manual,20709,
+scopus:2-s2.0-105042173860,INCLUDE,OpsAgent: A Governance-Aware Agentic AI Framework for Autonomous Operational Reliability,10.1109/ICAISET66439.2026.11541300,ok,manual,47435,
+scopus:2-s2.0-105045762814,INCLUDE,Hyperbolic Spatio-Temporal Graph Learning with Agent Reasoning for Root Cause Localization in Cloud-Edge Microservices,10.1109/TCCN.2026.3715900,ok,manual,78552,
+scopus:2-s2.0-105051316914,UNSURE,SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems,10.1109/IRI69576.2026.00010,ok,manual,21546,
+scopus:2-s2.0-105031749390,UNSURE,Integrating LLMs for Automated Bug Triaging and Root Cause Localization in Software Systems,10.1109/AIBThings66987.2025.11296163,ok,manual,21437,
+scopus:2-s2.0-85195264161,UNSURE,Knowledge-aware Alert Aggregation in Large-scale Cloud Systems: a Hybrid Approach,10.1145/3639477.3639745,ok,arxiv:https://arxiv.org/pdf/2403.06485,75988,https://arxiv.org/pdf/2403.06485
+scopus:2-s2.0-105047318126,INCLUDE,Intelligent Triage: Interpretable Incident Triage Workflow using LLM Extracted Triage Reasoning,10.1145/3786583.3786887,ok,manual,69843,
+scopus:2-s2.0-105022419839,INCLUDE,Intelligent Site Reliability Engineering: A Multi-agent LLM Framework for Automated Incident Analysis and Root Cause Determination,10.22266/ijies2025.1231.28,ok,manual,75226,
+scopus:2-s2.0-105055208948,INCLUDE,Closed-Loop LLM-Driven Self-Healing for Enterprise Data Pipelines,10.1109/TIC68483.2026.11703022,ok,openalex:https://zenodo.org/records/23381609/files/IEEE_Closed-Loop_LLM-Driven_Self-Healing_for_Enterprise_Data_Pipelines.pdf,40753,https://zenodo.org/records/23381609/files/IEEE_Closed-Loop_LLM-Driven_Self-Healing_for_Enterprise_Data_Pipelines.pdf
+scopus:2-s2.0-105032700334,INCLUDE,Simulation Analysis of an Intelligent Operations and Monitoring Data Indicator Warning and Diagnosis System Based on a Large Language Model-Enhanced Transformer,10.1109/EIECS67708.2025.11283611,ok,manual,32350,
+scopus:2-s2.0-86000739074,UNSURE,Small Language Model Agent for the Operations of Continuously Updating ICT Systems,10.1109/ACCESS.2025.3544637,ok,manual,59692,
+scopus:2-s2.0-105051907882,INCLUDE,FoundRoot: Towards Foundation Model for Root Cause Analysis via Structured Deep Thinking,10.1145/3744916.3787814,ok,manual,79817,
+scopus:2-s2.0-105055147108,INCLUDE,Enhancing Trace-Based Root Cause Analysis for Microservice Systems via Code Change Understanding,10.1145/3832783.3837424,ok,manual,74545,
+scopus:2-s2.0-105043918383,INCLUDE,BIANCA (Business Intelligence and ANalytics Through Cognitive Assessment): A Multi-agent and LLM-Powered Framework for Collaborative Incident Investigation in ITSM,10.1007/978-3-032-30044-7_10,not_retrieved,,0,
+scopus:2-s2.0-105051094530,INCLUDE,Reliable Orchestration of Specialized Multi-Agents for Cloud Incident Diagnosis,10.1109/ICWS72778.2026.00187,ok,manual,52525,
+scopus:2-s2.0-105045858576,INCLUDE,Aloha: Localizing Batch Failures in Large-scale Cloud Systems via Contrast Analysis and Human-in-the-Loop Agent,10.1145/3803437.3805241,ok,manual,61328,
+scopus:2-s2.0-85210282876,UNSURE,Leveraging Large Language Models for Efficient Alert Aggregation in AIOPs,10.3390/electronics13224425,ok,manual,59351,
+scopus:2-s2.0-105055184940,INCLUDE,HERO: Hypothesis-Centered Root-Cause Analysis for Microservice Incidents,10.1145/3832783.3837509,ok,manual,77686,
+scopus:2-s2.0-105055169307,INCLUDE,OpsLens: Runbook-Free Root Cause Analysis via Multi-agent Collaboration and Tool Management,10.1145/3832783.3834501,ok,manual,78502,
+scopus:2-s2.0-105055134143,UNSURE,AlarmClaw: Context-Enriched Alarm Management with Category-/Severity-Aware Incident Graphs,10.1145/3832783.3834524,ok,manual,69132,
+scopus:2-s2.0-105053630473,UNSURE,DepTwin: A Digital Twin-Based Framework to Manage Deployments in Cloud,10.3390/electronics15194443,ok,manual,124888,
+scopus:2-s2.0-105050606545,UNSURE,Design and Practice of an AIOps Framework for Large-Scale Campus Networks,10.1109/NOMS69089.2026.11668372,ok,manual,24614,
+scopus:2-s2.0-105047253449,UNSURE,AI-Powered Log Monitoring and Automated Remediation using OpenTelemetry,,not_retrieved,,0,
+scopus:2-s2.0-105028630209,UNSURE,Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery,10.18653/v1/2025.findings-acl.36,ok,arxiv:https://arxiv.org/pdf/2412.13667,79013,https://arxiv.org/pdf/2412.13667
+scopus:2-s2.0-105055075475,UNSURE,ActionNex: A Production-Grade System for Next-Best-Action Recommendation in Cloud Outage Management,10.1145/3832783.3834472,ok,manual,67117,
+scopus:2-s2.0-105055159875,UNSURE,When Does AI Actually Help in Incident Response? Identifying Good First Messages in Cloud Service Incidents,10.1145/3832783.3837473,ok,manual,73176,
+scopus:2-s2.0-105045823288,UNSURE,FaultWeave: Bounded Resilience Testing with Failure Diagnosis Capability for Microservice Applications,10.1145/3803437.3805257,ok,manual,69334,
+scopus:2-s2.0-105037379395,UNSURE,PreventativeTestPro: A Scalable Hybrid Testing Framework Utilizing Observability and Generative AI for Proactive Software Quality Engineering,10.3791/69316,ok,manual,62342,
+scopus:2-s2.0-105040574472,INCLUDE,LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures,10.1109/AAIML67890.2026.11498111,ok,manual,35561,
+scopus:2-s2.0-105048949930,INCLUDE,CausaLLM-Graph: An Explainable LLM-based Fault Diagnosis Framework for Microservice Applications with Causal Graphs,10.1109/COMPSAC69091.2026.00453,ok,manual,57741,
+scopus:2-s2.0-105009594846,UNSURE,InsightAI: Root Cause Analysis in Large Log Files with Private Data Using Large Language Model,10.1109/CAIN66642.2025.00012,ok,manual,61220,
+scopus:2-s2.0-105038577398,INCLUDE,MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis,10.1145/3774904.3792631,ok,arxiv:https://arxiv.org/pdf/2603.23580,65436,https://arxiv.org/pdf/2603.23580
+scopus:2-s2.0-105050626478,INCLUDE,Capto: End-To-End Assurance for LLM Training and Inference in Datacenters,10.1109/NOMS69089.2026.11668412,ok,manual,37435,
+scopus:2-s2.0-105056163447,UNSURE,An eBPF-based intelligent root cause localization method for electric power information systems,10.1088/1742-6596/3316/1/012010,ok,openalex:https://iopscience.iop.org/article/10.1088/1742-6596/3316/1/012010/pdf,40943,https://iopscience.iop.org/article/10.1088/1742-6596/3316/1/012010/pdf
+scopus:2-s2.0-105013970916,UNSURE,L4: Diagnosing Large-scale LLM Training Failures via Automated Log Analysis,10.1145/3696630.3728531,ok,openalex:https://arxiv.org/pdf/2503.20263,88466,https://arxiv.org/pdf/2503.20263
+scopus:2-s2.0-105033156000,INCLUDE,Cross-Modal Causal Fusion and Bidirectional Reasoning for Microservice Root-Cause Analysis,10.1109/ICBAIE66852.2025.11326640,ok,manual,21015,
+scopus:2-s2.0-105034696788,INCLUDE,ErrorPrism: Reconstructing Error Propagation Paths in Cloud Service Systems,10.1109/ASE63991.2025.00292,ok,arxiv:https://arxiv.org/pdf/2509.26463,75879,https://arxiv.org/pdf/2509.26463
+scopus:2-s2.0-105040826003,INCLUDE,Autonomous Performance Diagnosis Using LLMBased Agents in Cloud-Scale Systems,10.1109/AIEI69164.2026.11497393,ok,manual,34383,
+scopus:2-s2.0-105037313579,INCLUDE,GraphRCA-Chorus: Choreographed Multi-Agent Graph Transformers for Root Cause Analysis in Microservices,10.1109/EMC68537.2026.11441735,ok,manual,28046,
+scopus:2-s2.0-105048597435,INCLUDE,CAUSALDX: Diagnosing Long-Tail and Cascading Cloud Incidents With LLM-Guided Causal Reasoning,10.1109/TKDE.2026.3722256,ok,manual,79520,
+scopus:2-s2.0-105045053959,INCLUDE,Praxis: Integrating Program Analysis with Observability for Root-Cause Analysis,10.1109/DSN69566.2026.00021,ok,arxiv:https://arxiv.org/pdf/2512.22113,98425,https://arxiv.org/pdf/2512.22113
+scopus:2-s2.0-105046491098,INCLUDE,Towards Autonomous O&M: An Agent Framework for Cloud Infrastructure Incident Management,10.1109/ICETCI68937.2026.11610831,ok,manual,36695,
+scopus:2-s2.0-105045858760,INCLUDE,An Agentic Framework for Triaging Incidents in Production Cloud Infrastructure,10.1145/3803437.3805228,ok,manual,70093,
+scopus:2-s2.0-105034648214,INCLUDE,KAIOPS: A Platform Solution of End-to-End Multi-Modal AIOps for AI Training at Scale,10.1109/ASE63991.2025.00263,ok,manual,72058,
+scopus:2-s2.0-105035390348,UNSURE,"MCP-Diag: A Deterministic, Protocol-Driven Architecture for AI-Native Network Diagnostics",10.1109/COMSNETS67989.2026.11418261,ok,arxiv:https://arxiv.org/pdf/2601.22633,22896,https://arxiv.org/pdf/2601.22633
+scopus:2-s2.0-105033606990,UNSURE,RAG-Based Code Intelligence for Real-Time Fault Diagnosis in Enterprise Systems,10.1109/CARS67163.2025.11337620,ok,manual,28308,
+scopus:2-s2.0-105042959071,INCLUDE,AI Cloud Sentinel: Multi-Agent Engine for Proactive Intelligent Disruption Detection and Self-Healing,10.1109/ICICV68925.2026.11554822,ok,manual,33394,
+scopus:2-s2.0-105045823891,INCLUDE,LLM Based Cognitive AIOps Autonomous Cloud Incident Management,10.1109/ICEMCSI67638.2026.11603148,ok,manual,35864,
+scopus:2-s2.0-105049966038,UNSURE,Networked Agent Memory and Causality Representation: Experiences towards Interpretable Cloud-Scale Root-Causing,10.1145/3789240.3829145,ok,manual,137470,
+scopus:2-s2.0-105009220149,INCLUDE,Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis,10.1145/3701716.3715225,ok,arxiv:https://arxiv.org/pdf/2502.08224,48713,https://arxiv.org/pdf/2502.08224
+scopus:2-s2.0-105051095041,INCLUDE,SCALER: LLM-Based Cross-Modal Alignment for Microservice Root Cause Analysis,10.1109/ICWS72778.2026.00101,ok,manual,59884,
+scopus:2-s2.0-105026991512,INCLUDE,GALR: Graph-Based Root Cause Localization and LLM-Assisted Recovery for Microservice Systems,10.3390/electronics15010243,ok,manual,73977,
+scopus:2-s2.0-105000121162,UNSURE,Power Microservices Troubleshooting by Pretrained Language Model with Multi-source Data,10.1109/ISPA63168.2024.00241,ok,manual,47055,
+scopus:2-s2.0-105044940626,UNSURE,LLMaaD: LLM-Based Multi-Agent Framework for Interpretable Log Anomaly Detection,10.1109/CSCWD68734.2026.11581712,ok,manual,34547,
+scopus:2-s2.0-105046390618,INCLUDE,Evidence-Verified LLM Agents for Safe Backend Incident Remediation,10.1109/ICIPAI70034.2026.11605740,ok,manual,30650,
+scopus:2-s2.0-105048891891,UNSURE,DLRover-LM: LLM Pre-Training Framework With Thousands of Accelerators in AntGroup,10.1109/ICDE65706.2026.00271,ok,manual,89921,
+scopus:2-s2.0-105035497973,INCLUDE,Between Promise and Pain: The Reality of Automating Failure Analysis in Microservices with LLMs,10.1145/3725783.3764388,ok,manual,57877,
+scopus:2-s2.0-105053403222,UNSURE,Cloud–Edge Collaborative Hardware Sensing with Dynamic Reliability Estimation and Evidence-Constrained Large Language Model Reasoning,10.3390/s26196000,ok,manual,104721,
+scopus:2-s2.0-105051029887,INCLUDE,TopoEvo: A Topology-Aware Self-Evolving Multi-Agent Framework for Root Cause Analysis in Microservices,10.1109/ICWS72778.2026.00056,ok,arxiv:https://arxiv.org/pdf/2605.15611,62018,https://arxiv.org/pdf/2605.15611
+scopus:2-s2.0-105035836353,UNSURE,HybridLog: LLM-Powered Log Anomaly Analysis with Heterogeneous Semantic Collaboration Training,10.1109/SWC65939.2025.00123,ok,manual,48575,
+scopus:2-s2.0-105050417939,UNSURE,PALM: Protocol-Aware PCIe Link Fault Prediction for Large-Scale GPU Clusters,10.1109/TC.2026.3733250,ok,manual,68037,
+scopus:2-s2.0-105032044548,UNSURE,NFVAgent: A Retrieval-Augmented LLM Agent for Resilient NFV Failure Recovery,10.23919/CNSM67658.2025.11297536,ok,manual,27617,
+scopus:2-s2.0-85212414340,INCLUDE,The Potential of One-Shot Failure Root Cause Analysis: Collaboration of the Large Language Model and Small Classifier,10.1145/3691620.3695475,ok,manual,81612,
+scopus:2-s2.0-105035600041,INCLUDE,TAMO-FoA: Tool-Augmented AIOps for Reliable RCA in Cloud-Native Systems,10.1109/CCWC67433.2026.11393712,ok,manual,44881,
+scopus:2-s2.0-105010298924,INCLUDE,COCA: Generative Root Cause Analysis for Distributed Systems with Code Knowledge,10.1109/ICSE55347.2025.00234,ok,arxiv:https://arxiv.org/pdf/2503.23051,80915,https://arxiv.org/pdf/2503.23051
+scopus:2-s2.0-105015474028,INCLUDE,LLM-Based Multi-Agent Framework For Troubleshooting Distributed Systems,10.1109/Cloud-Summit64795.2025.00024,ok,manual,28795,
+scopus:2-s2.0-105034377378,INCLUDE,RCAFlow: A Workflow-Informed Hierarchical Planning Multi-Agent System for Root Cause Analysis,10.1609/aaai.v40i1.36991,ok,openalex:https://ojs.aaai.org/index.php/AAAI/article/download/36991/40953,46231,https://ojs.aaai.org/index.php/AAAI/article/download/36991/40953
+scopus:2-s2.0-105033356227,INCLUDE,Hyper-Automated AIOps for Unified Operations Orchestration in Industry,10.1109/AI-SI66213.2025.11340854,ok,manual,33667,
+scopus:2-s2.0-105047312964,UNSURE,Scaling Mobile Chaos Testing with AI-Driven Test Execution,10.1145/3786583.3786900,ok,arxiv:https://arxiv.org/pdf/2602.06223,62094,https://arxiv.org/pdf/2602.06223
+scopus:2-s2.0-105045857640,INCLUDE,Leveraging Low-Parameter LLMs for Self-Healing in Kubernetes-Based Container Orchestration,10.1145/3788550.3794882,ok,openalex:https://publica.fraunhofer.de/bitstreams/b63585fa-0390-47f7-9a9d-b715bb770037/download,79692,https://publica.fraunhofer.de/bitstreams/b63585fa-0390-47f7-9a9d-b715bb770037/download
+scopus:2-s2.0-105004793362,UNSURE,RELA: An Online-Offline Framework for Rules Enhanced Logs Analysis Based on Large Language Models,10.1109/ICARCE63054.2024.00087,ok,manual,27020,
+scopus:2-s2.0-105045824556,UNSURE,Eagle: Leveraging Operations Documents for Comprehensive Benchmark Question Generation,10.1145/3803437.3805214,ok,manual,64899,
+scopus:2-s2.0-105013968355,INCLUDE,A Multimodal Intelligent Change Assessment Framework for Microservice Systems Based on Large Language Models,10.1145/3696630.3728561,ok,manual,75376,
+scopus:2-s2.0-105037801598,INCLUDE,AIDR-Cloud: An Agentic AI - Driven Incident Response Framework for Cloud Failures,10.1109/SoutheastCon63549.2026.11476571,ok,manual,38864,
+scopus:2-s2.0-105034693221,INCLUDE,LogPilot: Intent-aware and Scalable Alert Diagnosis for Large-scale Online Service Systems,10.1109/ASE63991.2025.00272,ok,arxiv:https://arxiv.org/pdf/2509.25874,84115,https://arxiv.org/pdf/2509.25874
+scopus:2-s2.0-105051109022,UNSURE,DualLane: Fast and Reliable LLM Agents for Interactive AIOps via Dual-Path Planning,10.1145/3770855.3818380,ok,manual,59590,
+scopus:2-s2.0-105053351038,UNSURE,Autonomous AI Decision Control Tower: A Deterministic Multi-Agent Decision Intelligence Framework for Enterprise NoOps,10.1109/ICAIIA70172.2026.11691884,ok,manual,30207,
+scopus:2-s2.0-105013970619,UNSURE,OpsEval: A Comprehensive Benchmark Suite for Evaluating Large Language Models’ Capability in IT Operations Domain,10.1145/3696630.3728572,ok,openalex:https://arxiv.org/pdf/2310.07637,56690,https://arxiv.org/pdf/2310.07637
+scopus:2-s2.0-85215513082,INCLUDE,Building AI Agents for Autonomous Clouds: Challenges and Design Principles,10.1145/3698038.3698525,ok,arxiv:https://arxiv.org/pdf/2407.12165,63696,https://arxiv.org/pdf/2407.12165
+scopus:2-s2.0-105047323842,UNSURE,KubeAIOps: An AIOps Framework for Proactive Anomaly and Incident Detection and Root Cause Analysis in Kubernetes,10.1109/CONIT69683.2026.11621638,ok,manual,32262,
+scopus:2-s2.0-105029560946,UNSURE,Towards enterprise-specific question-answering for IT operations and maintenance based on retrieval-augmented generation mechanism,10.1016/j.eswa.2025.130961,ok,manual,74719,
+scopus:2-s2.0-105053433291,UNSURE,Release-Aware Prior-Guided Regex Planning for Token-Bounded Log Retrieval in AIOps,10.1109/ISNCC70543.2026.11693861,ok,manual,36847,
+scopus:2-s2.0-105022700364,INCLUDE,Agent-Based Intelligent Operations and Maintenance for Artificial Intelligence Data Centers,10.1109/HPCC67675.2025.00221,ok,manual,30815,
+scopus:2-s2.0-105055120485,UNSURE,An Explainable Self-Learning Framework for Intelligent ELT Pipeline Validation Using Large Language Models and Reinforcement Learning,10.1109/ICNPCV69434.2026.11708992,ok,manual,47250,
+scopus:2-s2.0-105045831160,UNSURE,LLM Agents for AIOps in Kubernetes: An Industrial Experience Report with Red Hat OpenShift,10.1145/3803437.3805240,ok,manual,69600,
+scopus:2-s2.0-105033455826,INCLUDE,LLM-Enhanced Failure Localization in Microservices: Integrating Multi-Modal Data and Expert Interpretation,10.1109/TSC.2026.3676262,ok,manual,83984,
+scopus:2-s2.0-105053016366,INCLUDE,RCAgentOps: Evidence-Grounded LLM Agents for Root Cause Analysis in AIOPs,10.1109/AIoTC71250.2026.11689122,ok,manual,29185,
+scopus:2-s2.0-105025885742,INCLUDE,ARM: Autonomous Remediation and Management With LLM Agents for Intent-Driven Control,10.1109/JIOT.2025.3648858,ok,openalex:https://upcommons.upc.edu/bitstreams/bef26f1f-6d4f-4e08-ac1b-81b9f23ef8c5/download,56854,https://upcommons.upc.edu/bitstreams/bef26f1f-6d4f-4e08-ac1b-81b9f23ef8c5/download
+ieee:10.1109/GAISS66401.2026.11779682,UNSURE,"Trustworthy Multi-Agent Generative AI for Autonomous Threat Detection, Root Cause Analysis, and Self-Healing in Cloud-Native Infrastructures",10.1109/GAISS66401.2026.11779682,ok,manual,30989,
+ieee:10.1109/GAISS66401.2026.11779559,INCLUDE,Agentic Retrieval-Augmented Large Language Models for Autonomous Cloud Operations and Self-Adaptive Infrastructure Management,10.1109/GAISS66401.2026.11779559,ok,manual,31115,
+ieee:10.1109/ICECST70429.2026.11781514,UNSURE,Agentic Artificial Intelligence for Autonomous Cloud Infrastructure Engineering and Self-Healing Operations,10.1109/ICECST70429.2026.11781514,ok,manual,30257,
+ieee:10.1109/CAIT70489.2026.11553922,INCLUDE,CloudHeal: LLM-Driven Fault Self-Healing in Aerospace Cloud Platforms via Structured Recovery Knowledge,10.1109/CAIT70489.2026.11553922,ok,manual,20377,
+ieee:10.1109/GAISS66401.2026.11779688,UNSURE,"Explainable Agentic LLM Framework for Autonomous Cloud Security, Compliance Monitoring, and Self-Healing Operations",10.1109/GAISS66401.2026.11779688,ok,manual,27020,
+ieee:10.1109/DSN69566.2026.00018,INCLUDE,LLMGuard: Multi-Agent Fault Diagnosis for Reliable Language-Model-as-a-Service,10.1109/DSN69566.2026.00018,ok,manual,52058,
+ieee:10.1109/JIOT.2025.3578512,UNSURE,A Root Cause Analysis Framework for IoT Based on Dynamic Causal Graphs Assisted by LLMs,10.1109/JIOT.2025.3578512,ok,manual,90579,
+ieee:10.1109/IEEEIEMCON202670252.2026.11794809,UNSURE,An Event-Sourced Multi-Agent Framework for Autonomous Fault Diagnosis and Resilient Self-Healing in Cloud-Native Microservices,10.1109/IEEEIEMCON202670252.2026.11794809,ok,manual,48828,
+ieee:10.1109/IJCNN69854.2026.11728860,INCLUDE,DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA,10.1109/IJCNN69854.2026.11728860,ok,manual,46169,
+ieee:10.1109/CISAT71030.2026.11682084,UNSURE,TraceBudget: Cost-Aware Multimodal Incident Diagnosis with Adaptive Multi-Source Observability Retrieval,10.1109/CISAT71030.2026.11682084,ok,manual,20982,
+ieee:10.1109/IoTCCT71357.2026.11781073,INCLUDE,Multi-Modal Evidence Fusion for Automated Incident Diagnosis and Self-Healing in Cloud Backends,10.1109/IoTCCT71357.2026.11781073,ok,manual,32647,
+ieee:10.1109/GAISS66401.2026.11779672,INCLUDE,Retrieval-Augmented Generation for Automated Incident Diagnosis in Cloud-Native DevOps Environments,10.1109/GAISS66401.2026.11779672,ok,manual,33703,
+ieee:10.1109/IEEEIEMCON202670252.2026.11794656,UNSURE,Scalability Guardrails for Multi-Agent AI Diagnostics in High-Throughput Kafka & Microservice Architectures,10.1109/IEEEIEMCON202670252.2026.11794656,ok,manual,35389,
+ieee:10.1109/AIBThings71029.2026.11771213,UNSURE,CAIDRA: Context-Aware Infrastructure Drift Remediation Assistant for Cloud Environments Utilizing Large Language Models and Retrieval-Augmented Generation,10.1109/AIBThings71029.2026.11771213,ok,manual,33808,
+ieee:10.1109/AEMCSE65292.2025.11042559,INCLUDE,An Intelligent Fault Self-Healing Mechanism for Cloud AI Systems via Integration of Large Language Models and Deep Reinforcement Learning,10.1109/AEMCSE65292.2025.11042559,ok,openalex:https://arxiv.org/pdf/2506.07411,29329,https://arxiv.org/pdf/2506.07411
+ieee:10.1109/ICUIS70669.2026.11790757,UNSURE,NEXUS AI-Real Time AI Diagnostics for CI/CD Pipelines,10.1109/ICUIS70669.2026.11790757,ok,manual,43795,
+ieee:10.1109/COMSNETS67989.2026.11418291,UNSURE,AI-Powered Intelligent System through context aware log scrutiny for Anomaly detection,10.1109/COMSNETS67989.2026.11418291,ok,manual,25941,
+ieee:10.1109/ICNP70509.2026.11783034,UNSURE,ORION: Robust Root Cause Analysis in 5G Core Clouds via Macroscopic Pattern Matching,10.1109/ICNP70509.2026.11783034,ok,manual,64079,
+ieee:10.1109/ICOSICS70095.2026.11746726,INCLUDE,Agentic Generative AI Framework for Intelligent Mainframe Operations with Policy-Governed Autonomous Incident Resolution and Self-Healing,10.1109/ICOSICS70095.2026.11746726,ok,manual,45534,
+ieee:10.1109/ICICIS70832.2026.11781027,UNSURE,AIOps: An AI-Assisted DevOps Monitoring System with Anomaly Detection and LLM-Driven Diagnostics on AWS,10.1109/ICICIS70832.2026.11781027,ok,manual,41952,
+ieee:10.1109/IAECST68792.2025.11414832,UNSURE,Safe and Adaptive Cloud Healing: Verifying LLM-Generated Recovery Plans with a Neural-Symbolic World Model,10.1109/IAECST68792.2025.11414832,ok,arxiv-title:https://arxiv.org/pdf/2607.01595,37927,https://arxiv.org/pdf/2607.01595
+ieee:10.1109/IDAP71869.2026.11728045,INCLUDE,LineageRank and PipeRCA-Bench: Root-Cause Ranking in Data Pipelines under Partial Observability,10.1109/IDAP71869.2026.11728045,ok,manual,50706,
+ieee:10.1109/ACCESS.2026.3710824,INCLUDE,CausalOpsBench: A Reproducible Interventional-Replay Benchmark for Topology-Aware Operational Incident Response,10.1109/ACCESS.2026.3710824,ok,manual,84983,
+ieee:10.1109/ICAITA71179.2026.11737098,INCLUDE,Research and Application of AI-Enhanced Operations Technology Based on K3s,10.1109/ICAITA71179.2026.11737098,ok,manual,40301,
+ieee:10.1109/I2ITCON69735.2026.11747208,UNSURE,"LogCortex: An End-to-End Framework for Semantic Log Mining, Unsupervised Anomaly Detection, and LLM-Assisted Operational Insight",10.1109/I2ITCON69735.2026.11747208,ok,manual,28985,
+ieee:10.1109/ICNP70509.2026.11783048,UNSURE,SlaRepair: Service-Aware Closed-Loop Network Fault Repair via Constrained LLM Arbitration,10.1109/ICNP70509.2026.11783048,ok,manual,59497,
+ieee:10.1109/SMC63593.2026.11789113,INCLUDE,MST: Aligning Graph-Structured System Representations with Large Language Models for Incident Reasoning,10.1109/SMC63593.2026.11789113,ok,manual,41416,
+ieee:10.1109/GAISS66401.2026.11779603,INCLUDE,AI-Powered DevOps Troubleshooting Assistant Using RAG and Infrastructure Log Analysis,10.1109/GAISS66401.2026.11779603,ok,manual,33949,
+acm:10.1145/3845965.3845966,UNSURE,Intelligent Multi-Agent Troubleshooting for AWS-Hosted Kubernetes Clusters Using LLM-Assisted Root Cause Analysis,10.1145/3845965.3845966,ok,manual,43382,
+acm:10.1145/3842744,INCLUDE,ChatRCA: A Root Cause Analysis Method via LLMs-based Multi-Agent with Human-in-the-Loop,10.1145/3842744,ok,manual,108743,
+acm:10.1145/3797149,INCLUDE,TSGuard: Automated User-Centric Incident Diagnosis for AI Workloads in the Cloud,10.1145/3797149,ok,arxiv:https://arxiv.org/pdf/2506.01481,89944,https://arxiv.org/pdf/2506.01481
+acm:10.1145/3808143,INCLUDE,StepFly: Agentic Troubleshooting Guide Automation for Incident Diagnosis,10.1145/3808143,ok,arxiv:https://arxiv.org/pdf/2510.10074,86992,https://arxiv.org/pdf/2510.10074
+acm:10.1145/3797069,INCLUDE,MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge,10.1145/3797069,ok,arxiv:https://arxiv.org/pdf/2603.02032,83017,https://arxiv.org/pdf/2603.02032
+acm:10.1145/3834680.3834691,INCLUDE,AgentGraph: Knowledge-Graph Augmented Agent Framework for Multi-Step Association Analysis,10.1145/3834680.3834691,ok,manual,66759,
+acm:10.1145/3799682.3840085,INCLUDE,GraphMind: From Operational Traces to Self-Evolving Workflow Automation,10.1145/3799682.3840085,ok,openalex:https://arxiv.org/pdf/2605.17617,50797,https://arxiv.org/pdf/2605.17617
+arxiv:2611.19448,UNSURE,CLEW: Log-Anchored Backward Tracing for Root-Cause Code Localization,,ok,arxiv:https://arxiv.org/pdf/2611.19448,64915,https://arxiv.org/pdf/2611.19448
+arxiv:2611.15718,UNSURE,Orbit: An Evidence-Grounded Benchmark for Evaluating LLMs on IT Operations Reasoning,,ok,arxiv:https://arxiv.org/pdf/2611.15718,91294,https://arxiv.org/pdf/2611.15718
+arxiv:2611.06099,INCLUDE,SWEOps-Bench: Evaluating Agents for End-to-End Resolution of Software-Induced Cloud Incidents,,ok,arxiv:https://arxiv.org/pdf/2611.06099,82186,https://arxiv.org/pdf/2611.06099
+arxiv:2611.02416,INCLUDE,Fault-Free Profiles and Decision-Level Training for Root Cause Analysis via Small Language Models,,ok,arxiv:https://arxiv.org/pdf/2611.02416,96043,https://arxiv.org/pdf/2611.02416
+arxiv:2610.35767,INCLUDE,"Free to Look, Free to Reason: Simple LLM Harnesses Outdiagnose Hand-Crafted Root Cause Analysis Agents",,ok,arxiv:https://arxiv.org/pdf/2610.35767,72087,https://arxiv.org/pdf/2610.35767
+arxiv:2610.30004,UNSURE,"Every Alarm Has a Cause: An Open Generator of Telecom Alarm Storms with Exact Root Causes, Bound to NORIA-O, RFC 8632 and TMF642",,ok,arxiv:https://arxiv.org/pdf/2610.30004,65266,https://arxiv.org/pdf/2610.30004
+arxiv:2610.29185,INCLUDE,CloudIR-Bench: A Benchmark for Root Cause Analysis and Mitigation of Cloud Incidents,,ok,arxiv:https://arxiv.org/pdf/2610.29185,65296,https://arxiv.org/pdf/2610.29185
+arxiv:2610.26902,UNSURE,MOSS: A Production Framework for Monitoring and Diagnosing Semantic Failures in Search and Recommendation Systems,,ok,arxiv:https://arxiv.org/pdf/2610.26902,50295,https://arxiv.org/pdf/2610.26902
+arxiv:2610.21281,INCLUDE,Diviner: Agentic RCA with Human-Governed Adaptation for Large-Scale Infrastructure,,ok,arxiv:https://arxiv.org/pdf/2610.21281,84000,https://arxiv.org/pdf/2610.21281
+arxiv:2610.08622,INCLUDE,Agentic RCA for Internet-Scale Services Using Constrained Creativity,,ok,arxiv:https://arxiv.org/pdf/2610.08622,90369,https://arxiv.org/pdf/2610.08622
+arxiv:2610.05009,INCLUDE,Rethinking Tool Design for Agentic RCA: A Controlled Empirical Study,,ok,arxiv:https://arxiv.org/pdf/2610.05009,72911,https://arxiv.org/pdf/2610.05009
+arxiv:2610.02297,INCLUDE,From Alert Floods to Precedence Forests: Zero-Prior-Knowledge Incident Triage with LOGOS,,ok,arxiv:https://arxiv.org/pdf/2610.02297,103684,https://arxiv.org/pdf/2610.02297
+arxiv:2609.36686,INCLUDE,Where Root Cause Analysis Fails: A Retrieval-Reranking Decomposition,,ok,arxiv:https://arxiv.org/pdf/2609.36686,105621,https://arxiv.org/pdf/2609.36686
+arxiv:2609.23766,INCLUDE,TriFleetRCA: On-Premise LLM Root Cause Analysis for Kubernetes,,ok,arxiv:https://arxiv.org/pdf/2609.23766,39010,https://arxiv.org/pdf/2609.23766
+arxiv:2609.19825,INCLUDE,EviRCA: Decoupling Evidence Extraction from Reasoning for Microservice Root-Cause Analysis,,ok,arxiv:https://arxiv.org/pdf/2609.19825,64410,https://arxiv.org/pdf/2609.19825
+arxiv:2609.14762,UNSURE,"TriCalRAG: A Three-Strategy, Retrieval-Augmented Benchmark for On-Premise LLM-Based Root Cause Analysis in AIOps",,ok,arxiv:https://arxiv.org/pdf/2609.14762,67565,https://arxiv.org/pdf/2609.14762
+arxiv:2609.04483,UNSURE,Integrating Crash Report Mining and LLMs for Bug Localization and Repair: An Industrial Report,,ok,arxiv:https://arxiv.org/pdf/2609.04483,63539,https://arxiv.org/pdf/2609.04483
+arxiv:2608.28790,UNSURE,ASTRA - Agentic System for Ticket Resolution and Analysis,,ok,arxiv:https://arxiv.org/pdf/2608.28790,97435,https://arxiv.org/pdf/2608.28790
+arxiv:2608.25661,INCLUDE,From General Agents to RCA Experts: A Self-Evolving Harness for Root Cause Analysis,,ok,arxiv:https://arxiv.org/pdf/2608.25661,68652,https://arxiv.org/pdf/2608.25661
+arxiv:2608.23084,INCLUDE,ARGUS: MCP-Grounded Root Cause Analysis for Kubernetes Incidents,,ok,arxiv:https://arxiv.org/pdf/2608.23084,62211,https://arxiv.org/pdf/2608.23084
+arxiv:2608.21310,INCLUDE,Beyond Fault Localization: A Trajectory-Level Study of LLM Agents for Microservice Root Cause Analysis,,ok,arxiv-title:https://arxiv.org/pdf/2608.21310,89321,https://arxiv.org/pdf/2608.21310 | https://arxiv.org/pdf/2608.21310
+arxiv:2608.14863,UNSURE,DDBench: A Benchmark for Agentic Debugging on Distributed Systems,,ok,arxiv:https://arxiv.org/pdf/2608.14863,166093,https://arxiv.org/pdf/2608.14863
+arxiv:2608.01975,UNSURE,TELLER: Non-intrusive Cross-Layer Root-Cause Analysis for LLM Inference,10.1145/3832783.3837440,ok,arxiv:https://arxiv.org/pdf/2608.01975,68059,https://arxiv.org/pdf/2608.01975
+arxiv:2607.28545,INCLUDE,ORCA-bench: How Ready Are Language Model Agents for Oncall?,,ok,arxiv:https://arxiv.org/pdf/2607.28545,139966,https://arxiv.org/pdf/2607.28545
+arxiv:2607.27290,UNSURE,EvoCause: LLM-Guided Evolution of Causal Graphs for Root Cause Analysis,,ok,arxiv:https://arxiv.org/pdf/2607.27290,52280,https://arxiv.org/pdf/2607.27290
+arxiv:2607.22948,UNSURE,Building AI That Works: ESnet's Pragmatic Approach to AI-Driven Operational Excellence,,ok,arxiv:https://arxiv.org/pdf/2607.22948,121738,https://arxiv.org/pdf/2607.22948
+arxiv:2607.22947,UNSURE,"Let AI Agents Translate Networks, Not Reason About Them",,ok,arxiv:https://arxiv.org/pdf/2607.22947,46312,https://arxiv.org/pdf/2607.22947
+arxiv:2607.22165,INCLUDE,DBA-Bench: A Production-Fidelity Benchmark for LLM-Based Database Operations Agents,,ok,arxiv:https://arxiv.org/pdf/2607.22165,85991,https://arxiv.org/pdf/2607.22165
+arxiv:2607.21911,UNSURE,Leveraging Resolved Incident History for LLM-Assisted Software Bug Diagnosis,,ok,arxiv:https://arxiv.org/pdf/2607.21911,32851,https://arxiv.org/pdf/2607.21911
+arxiv:2607.13548,INCLUDE,How Far Can Root Cause Analysis Go on Real-World Telemetry Data?,,ok,arxiv:https://arxiv.org/pdf/2607.13548,129285,https://arxiv.org/pdf/2607.13548
+arxiv:2607.11357,INCLUDE,OpsMem: Dual-Memory Reasoning with Cross-Memory Resonance for Failure Diagnosis,,ok,arxiv:https://arxiv.org/pdf/2607.11357,32629,https://arxiv.org/pdf/2607.11357
+arxiv:2607.07052,UNSURE,"Progressive Crystallization: Turning Agent Exploration into Deterministic, Lower-Cost Workflows in Production",,ok,arxiv:https://arxiv.org/pdf/2607.07052,17005,https://arxiv.org/pdf/2607.07052
+arxiv:2607.04623,INCLUDE,Can LLMs Really Recover Microservice Failures? A Recovery-Aware Evaluation of Diagnosis-to-Action Reasoning,,ok,arxiv:https://arxiv.org/pdf/2607.04623,64739,https://arxiv.org/pdf/2607.04623
+arxiv:2607.03599,UNSURE,LogSemFuse: Semantic Evidence Fusion for Explainable Log Anomaly Detection,,ok,arxiv:https://arxiv.org/pdf/2607.03599,68342,https://arxiv.org/pdf/2607.03599
+arxiv:2606.29193,INCLUDE,A Multi-Dataset Benchmark for Evaluating LLM Agents in Microservice Failure Diagnosis,,ok,arxiv:https://arxiv.org/pdf/2606.29193,46406,https://arxiv.org/pdf/2606.29193
+arxiv:2606.20758,UNSURE,"A Topology-Aware, Memory-Centric Architecture that Separates Root-Cause Derivation from Root-Cause Explanation",,ok,arxiv:https://arxiv.org/pdf/2606.20758,22549,https://arxiv.org/pdf/2606.20758
+arxiv:2606.19407,UNSURE,JustDiag!: A Diagnostic Justification Engine for Accountable Root Cause Analysis,,ok,arxiv:https://arxiv.org/pdf/2606.19407,66915,https://arxiv.org/pdf/2606.19407
+arxiv:2606.08590,INCLUDE,Auditable Graph-Guided Root Cause Analysis for Kubernetes Incidents,,ok,arxiv:https://arxiv.org/pdf/2606.08590,38959,https://arxiv.org/pdf/2606.08590
+arxiv:2606.04799,INCLUDE,UModel: An Agent-Ready Observability Data Modeling Method at Scale,,ok,arxiv:https://arxiv.org/pdf/2606.04799,79711,https://arxiv.org/pdf/2606.04799
+arxiv:2605.18327,INCLUDE,Causely: A Causal Intelligence Layer for Enterprise AI A Benchmark Study on SRE and Reliability Workflows,,ok,arxiv:https://arxiv.org/pdf/2605.18327,59313,https://arxiv.org/pdf/2605.18327
+arxiv:2605.15425,UNSURE,Runtime-Structured Task Decomposition for Agentic Coding Systems,,ok,arxiv-title:https://arxiv.org/pdf/2605.15425,21023,https://arxiv.org/pdf/2605.15425 | https://arxiv.org/pdf/2605.15425
+arxiv:2605.09222,UNSURE,"Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation",,ok,arxiv:https://arxiv.org/pdf/2605.09222,18683,https://arxiv.org/pdf/2605.09222
+arxiv:2605.03505,INCLUDE,LATS-RCA: Language Agent Tree Search for Root Cause Analysis in Microservices,,ok,arxiv:https://arxiv.org/pdf/2605.03505,47800,https://arxiv.org/pdf/2605.03505
+arxiv:2604.26805,INCLUDE,Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations,,ok,arxiv-title:https://arxiv.org/pdf/2604.26805,49408,https://arxiv.org/pdf/2604.26805 | https://arxiv.org/pdf/2604.26805
+arxiv:2605.02906,INCLUDE,OpsLLM: Construction of Large Language Model for Software Operations with Multi-stage Learning,,ok,arxiv:https://arxiv.org/pdf/2605.02906,63779,https://arxiv.org/pdf/2605.02906
+arxiv:2603.14057,UNSURE,Demand-Driven Context: A Methodology for Building Enterprise Knowledge Bases Through Agent Failure,,ok,arxiv:https://arxiv.org/pdf/2603.14057,45090,https://arxiv.org/pdf/2603.14057
+arxiv:2603.00468,INCLUDE,Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems,,ok,arxiv:https://arxiv.org/pdf/2603.00468,115695,https://arxiv.org/pdf/2603.00468
+arxiv:2602.15362,UNSURE,Automated Multi-Source Debugging and Natural Language Error Explanation for Dashboard Applications,,ok,arxiv:https://arxiv.org/pdf/2602.15362,15967,https://arxiv.org/pdf/2602.15362
+arxiv:2602.09937,INCLUDE,Why Do AI Agents Systematically Fail at Cloud Root Cause Analysis?,,ok,arxiv:https://arxiv.org/pdf/2602.09937,31800,https://arxiv.org/pdf/2602.09937
+arxiv:2602.08804,INCLUDE,Root Cause Analysis Method Based on Large Language Models with Residual Connection Structures,,ok,arxiv:https://arxiv.org/pdf/2602.08804,45258,https://arxiv.org/pdf/2602.08804
+arxiv:2601.07342,UNSURE,From Structured Graphs to Unstructured Evidence: Agentic Root Cause Analysis on Digital Twins,,ok,arxiv:https://arxiv.org/pdf/2601.07342,32311,https://arxiv.org/pdf/2601.07342
+arxiv:2601.04709,INCLUDE,Bridging Temporal and Textual Modalities: A Multimodal Framework for Automated Cloud Failure Root Cause Analysis,,ok,arxiv:https://arxiv.org/pdf/2601.04709,44288,https://arxiv.org/pdf/2601.04709
+arxiv:2601.00339,INCLUDE,Bio-inspired Agentic Self-healing Framework for Resilient Distributed Computing Continuum Systems,,ok,arxiv:https://arxiv.org/pdf/2601.00339,75118,https://arxiv.org/pdf/2601.00339
+arxiv:2512.19697,INCLUDE,Automated Fault Detection in 5G Core Networks Using Large Language Models,,ok,arxiv:https://arxiv.org/pdf/2512.19697,27970,https://arxiv.org/pdf/2512.19697
+arxiv:2509.15635,INCLUDE,MicroRCA-Agent: Microservice Root Cause Analysis Method Based on Large Language Model Agents,,ok,arxiv:https://arxiv.org/pdf/2509.15635,66927,https://arxiv.org/pdf/2509.15635
+arxiv:2509.05936,UNSURE,ALPHA: LLM-Enabled Active Learning for Human-Free Network Anomaly Detection,,ok,arxiv:https://arxiv.org/pdf/2509.05936,51659,https://arxiv.org/pdf/2509.05936
+arxiv:2508.20370,INCLUDE,Adaptive Root Cause Localization for Microservice Systems with Multi-Agent Recursion-of-Thought,,ok,arxiv:https://arxiv.org/pdf/2508.20370,71784,https://arxiv.org/pdf/2508.20370
+arxiv:2508.12472,INCLUDE,GALA: Can Graph-Augmented Large Language Model Agentic Workflows Elevate Root Cause Analysis?,,ok,arxiv:https://arxiv.org/pdf/2508.12472,73438,https://arxiv.org/pdf/2508.12472
+arxiv:2508.01136,INCLUDE,DBAIOps: A Reasoning LLM-Enhanced Database Operation and Maintenance System using Knowledge Graphs,,ok,arxiv:https://arxiv.org/pdf/2508.01136,83762,https://arxiv.org/pdf/2508.01136
+arxiv:2508.02721,UNSURE,"Blueprint First, Model Second: A Framework for Deterministic LLM Workflow",,ok,arxiv:https://arxiv.org/pdf/2508.02721,66881,https://arxiv.org/pdf/2508.02721
+arxiv:2507.22800,INCLUDE,The Multi-Agent Fault Localization System Based on Monte Carlo Tree Search Approach,,ok,arxiv:https://arxiv.org/pdf/2507.22800,57034,https://arxiv.org/pdf/2507.22800
+arxiv:2506.23322,INCLUDE,GaussMaster: An LLM-based Database Copilot System,,ok,arxiv:https://arxiv.org/pdf/2506.23322,24215,https://arxiv.org/pdf/2506.23322
+arxiv:2506.02490,INCLUDE,Simplifying Root Cause Analysis in Kubernetes with StateGraph and LLM,,ok,arxiv:https://arxiv.org/pdf/2506.02490,76841,https://arxiv.org/pdf/2506.02490
+arxiv:2501.12461,UNSURE,Empowering AIOps: Leveraging Large Language Models for IT Operations Management,,ok,arxiv:https://arxiv.org/pdf/2501.12461,71553,https://arxiv.org/pdf/2501.12461
+arxiv:2501.06706,INCLUDE,AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds,,ok,arxiv:https://arxiv.org/pdf/2501.06706,69082,https://arxiv.org/pdf/2501.06706
+arxiv:2407.08694,INCLUDE,Cloud Atlas: Efficient Fault Localization for Cloud Systems using Language Models and Causal Insight,,ok,arxiv:https://arxiv.org/pdf/2407.08694,54027,https://arxiv.org/pdf/2407.08694
+arxiv:2407.01896,INCLUDE,LogEval: A Comprehensive Benchmark Suite for Large Language Models In Log Analysis,,ok,arxiv:https://arxiv.org/pdf/2407.01896,128610,https://arxiv.org/pdf/2407.01896
+arxiv:2404.14786,UNSURE,RealTCD: Temporal Causal Discovery from Interventional Data with Large Language Model,,ok,arxiv:https://arxiv.org/pdf/2404.14786,70446,https://arxiv.org/pdf/2404.14786
+arxiv:2310.07637,UNSURE,OpsEval: A Comprehensive IT Operations Benchmark Suite for Large Language Models,,ok,arxiv:https://arxiv.org/pdf/2310.07637,56690,https://arxiv.org/pdf/2310.07637
+arxiv:2309.05833,INCLUDE,PACE-LM: Prompting and Augmentation for Calibrated Confidence Estimation with GPT-4 in Cloud Incident Root Cause Analysis,,ok,arxiv:https://arxiv.org/pdf/2309.05833,79684,https://arxiv.org/pdf/2309.05833
+arxiv:2308.05481,INCLUDE,LLM As DBA,,ok,arxiv:https://arxiv.org/pdf/2308.05481,38980,https://arxiv.org/pdf/2308.05481

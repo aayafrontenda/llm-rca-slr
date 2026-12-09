@@ -1,0 +1,225 @@
+[
+ {
+  "record_id": "s2:4a10ce694613378fda3543a14819c48546479f2b",
+  "txt": "data/fulltext/txt/s2_4a10ce694613378fda3543a14819c48546479f2b.txt",
+  "chars": 20278,
+  "title": "Breaking the Cycle of Recurring Failures: Generative AI and Root Cause Analysis in Legacy Banking Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "task",
+    "claude": "TRIAGE",
+    "gemini": "RCL",
+    "claude_notes": "GenAI agents + Five Whys over SDLC knowledge graph; RCA from production incident records into root-cause categories. Short workshop paper, no baselines; LLM unnamed; agent count assumed from 'agents'.",
+    "gemini_notes": "Workshop paper from HSBC/HKUST using 3 GPT-4o ReAct agents with Five Whys and a KG. Evaluation lacks dataset size, quantitative baseline accuracy, and cost/error analysis."
+   },
+   {
+    "field": "paradigm",
+    "claude": "HYBRID",
+    "gemini": "AGENT",
+    "claude_notes": "GenAI agents + Five Whys over SDLC knowledge graph; RCA from production incident records into root-cause categories. Short workshop paper, no baselines; LLM unnamed; agent count assumed from 'agents'.",
+    "gemini_notes": "Workshop paper from HSBC/HKUST using 3 GPT-4o ReAct agents with Five Whys and a KG. Evaluation lacks dataset size, quantitative baseline accuracy, and cost/error analysis."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105033455826",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105033455826.txt",
+  "chars": 84816,
+  "title": "LLM-Enhanced Failure Localization in Microservices: Integrating Multi-Modal Data and Expert Interpretation",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "production",
+    "claude": "no",
+    "gemini": "yes",
+    "claude_notes": "LocaleXpert: per-modality LLM experts fed by traditional AIOps localizers + final expert. Ablation: external localizer critical; interpretation module key. Main result tables not in digest; baselines unnamed.",
+    "gemini_notes": "Localization accuracy relies heavily on external tools (MEPFL, MicroCause); DiagFusion beats it on GAIA A@1/A@5. Qwen3-8B balances latency (28.722\u201343.437s) and interpretability; handles missing modalities via fallback."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055159875",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055159875.txt",
+  "chars": 73939,
+  "title": "When Does AI Actually Help in Incident Response? Identifying Good First Messages in Cloud Service Incidents",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Empirical study of how machine messages are consumed in Microsoft incident threads plus GPT-5.2 message ranker (\u03c3-rank, Recall@3 89%); measures message influence, not diagnostic accuracy. Borderline EMPIRICAL.",
+    "gemini_notes": "Studies deployed AI agents vs. automation in live threads; role predicts influence better than actor type (AI 8.6% vs. auto 2.7% GFM). Single-org private data; exact sample counts hidden. | Sec. 2.1 & 3.2\u20133.3: empirical study of deployed diagnostic/triage AI agents in 5 cloud services; Sec. 4 & Table 4: GPT-5.2 \u03c3-rank surfaces actionable GFMs (.785 MRR, .893 R@3)."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045858576",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045858576.txt",
+  "chars": 61678,
+  "title": "Aloha: Localizing Batch Failures in Large-scale Cloud Systems via Contrast Analysis and Human-in-the-Loop Agent",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Human-in-the-loop LLM agent guiding contrast-based localization of batch failures; proof-of-concept deployment, no benchmark comparison. Digest lacks METHOD/EVAL sections; LLM unnamed.",
+    "gemini_notes": "Industrial proof-of-concept deployed 3+ months at Microsoft. Underlying LLM and embedding models are unspecified; no ablations or LLM-agent baselines; highlights engineer over-trust risk during on-call fatigue."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105051094530",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105051094530.txt",
+  "chars": 52911,
+  "title": "Reliable Orchestration of Specialized Multi-Agents for Cloud Incident Diagnosis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE DUP",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Same controller-explorer MAS, tool lifecycle, Sr 0.80 and June 2025 deployment as OpsLens (scopus:2-s2.0-105055169307); design-pattern version of it. Table II values missing from digest.",
+    "gemini_notes": "Controller-explorer MAS with dual memory and scored tool lifecycle; 173\u2013220s latency, 52.67K tokens/case. Failure modes: STM error propagation, unhelpful modality selection. Production stats are aggregate observations; no code. | Sec. III & Fig. 3: multi-agent LLM orchestration (Gemini 2.5 Pro) diagnoses cloud incidents over logs, metrics, and traces; Table II reports Sr 0.80 and C@1 49.85% on OpenRCA."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2606.08590",
+  "txt": "data/fulltext/txt/arxiv_2606.08590.txt",
+  "chars": 39075,
+  "title": "Auditable Graph-Guided Root Cause Analysis for Kubernetes Incidents",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "HYBRID",
+    "claude_notes": "Typed K8s evidence graph + LangGraph traversal + deterministic validation. Self-audit: surviving gain is ChaosMesh benchmark-coupled; baseline only an earlier iteration; single runs; live trials unstable.",
+    "gemini_notes": "Intra-system comparison only; prompt ablation shows most gain is prompt-tuned and ChaosMesh-coupled (injector visible in graph). Cascade-source report pending; live trials unstable."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/GAISS66401.2026.11779682",
+  "txt": "data/fulltext/txt/ieee_10.1109_GAISS66401.2026.11779682.txt",
+  "chars": 32972,
+  "title": "Trustworthy Multi-Agent Generative AI for Autonomous Threat Detection, Root Cause Analysis, and Self-Healing in Cloud-Native Infrastructures",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "T-MAGAI targets security threats (threat model: attacker; container escape, crypto-mining, exfiltration, lateral movement); RCA is of attacks, i.e. intrusion detection -> EC2. Borderline.",
+    "gemini_notes": "Mixes security attacks and faults without per-dataset results; no artefact URL despite release claim; mismatched citations (Refs [1],[3],[4] do not match in-text claims). | Sec. III, VI.A: 7-agent GPT-4o/Llama-3.1/Claude framework for cloud-native detection, RCA, and self-healing; Tables II-IV report 0.861 Top-1 RCA and 92.6% healing on 6 datasets and AWS EKS."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047795445",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047795445.txt",
+  "chars": 122796,
+  "title": "RunbookFX: Type- and Effect-Safe LLM Synthesis for Executable Incident Diagnosis and Mitigation",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049721683",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049721683.txt",
+  "chars": 104675,
+  "title": "AIDA: Accelerating Root Cause Analysis for Multi-Vendor Device Failures with LLM-Powered Reasoning",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2610.21281",
+  "txt": "data/fulltext/txt/arxiv_2610.21281.txt",
+  "chars": 84126,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105028630209",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105028630209.txt",
+  "chars": 79400,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034648214",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034648214.txt",
+  "chars": 72610,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2608.25661",
+  "txt": "data/fulltext/txt/arxiv_2608.25661.txt",
+  "chars": 69236,
+  "title": "From General Agents to RCA Experts: A Self-Evolving Harness for Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85217621176",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85217621176.txt",
+  "chars": 63520,
+  "title": "MABC: Multi-Agent Blockchain-inspired Collaboration for Root Cause Analysis in Micro-Services Architecture",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105032065939",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105032065939.txt",
+  "chars": 57542,
+  "title": "Digital Twin and LLM Assisted Online Diagnosis in Microservices Based Enterprise Systems",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:9284d14543432f51860105b475705e39e6d340f8",
+  "txt": "data/fulltext/txt/s2_9284d14543432f51860105b475705e39e6d340f8.txt",
+  "chars": 44926,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037801598",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105037801598.txt",
+  "chars": 38921,
+  "title": "AIDR-Cloud: An Agentic AI - Driven Incident Response Framework for Cloud Failures",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105049169128",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105049169128.txt",
+  "chars": 32161,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105022650427",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105022650427.txt",
+  "chars": 29097,
+  "title": "Autonomous Recovery and Monitoring in AI Workflows with Generative AI",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "s2:6e22f08192daaf04c029e1480898b8a0172c1649",
+  "txt": "data/fulltext/txt/s2_6e22f08192daaf04c029e1480898b8a0172c1649.txt",
+  "chars": 18935,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

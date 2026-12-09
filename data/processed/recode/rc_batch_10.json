@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "s2:03bad19fed5542585053b1bbf4042a091e3818d6",
+  "txt": "data/fulltext/txt/s2_03bad19fed5542585053b1bbf4042a091e3818d6.txt",
+  "chars": 140242,
+  "title": "DistDebug-Bench: Can LLM Agents Diagnose Bugs in Distributed Systems?",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC4",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Code-level root-cause localization from issue reports plus pre-fix repo (only 20/120 reports include logs); bug localization in source, not runtime operational diagnosis. Borderline: targets distributed systems.",
+    "gemini_notes": "Code-level RCA benchmark for distributed systems. Identifies tunnel vision (11.25% late recovery in successful runs), tool-call nondeterminism (12%\u201330% flaky bugs), and sharp drops on opaque/cross-component reports. | Sec. 3\u20134, Table 1, Fig. 2: Evaluates 17 LLM-agent configs on code-level root-cause localization over 120 real-world distributed-system incident reports, logs, and pre-fix codebases."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:18907897d48d27357edb9e5dedee05950537048f",
+  "txt": "data/fulltext/txt/s2_18907897d48d27357edb9e5dedee05950537048f.txt",
+  "chars": 86986,
+  "title": "KORAL: Knowledge Graph Guided LLM Reasoning for SSD Operational Analysis",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "KG+GPT-4o SSD operational analytics: failure prediction, descriptive, prescriptive, what-if from SMART/environment telemetry; no incident root-cause localization in software systems (hardware device focus, arguably EC3).",
+    "gemini_notes": "Dual-KG (Data KG + Literature KG) grounds GPT-4o on datacenter SSD telemetry; only GPT-4o evaluated, reference texts drafted with GPT-4o then manually verified, prescriptions untested in production. | Sec. III-B & IV: GPT-4o guided by Data KG and Literature KG diagnoses datacenter SSD failures and prescribes mitigations on Alibaba and Google production traces (Tables I-II, Fig. 7)."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105045858760",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105045858760.txt",
+  "chars": 71138,
+  "title": "An Agentic Framework for Triaging Incidents in Production Cloud Infrastructure",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "paradigm",
+    "claude": "AGENT",
+    "gemini": "WORKFLOW",
+    "claude_notes": "Comfey: decentralized team-scoped agents accept/reject and route via shared routing table. Digest lacks EVAL results (only RQs); LLM and modalities not stated; comparison with SOTA triage not visible.",
+    "gemini_notes": "Decentralized stigmergic Global Routing Table avoids inter-agent negotiation; ~5,804 tokens ($0.02)/triage. Caveats: private Azure data, relative-only COMET comparison, rare unanimous rejections fallback to humans."
+   }
+  ]
+ },
+ {
+  "record_id": "s2:cd8758b9ee3db62c3d14d091f0ca72666a6da263",
+  "txt": "data/fulltext/txt/s2_cd8758b9ee3db62c3d14d091f0ca72666a6da263.txt",
+  "chars": 62984,
+  "title": "Adapting Large Language Models to Log Analysis with Interpretable Domain Knowledge",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "SuperLog (LLaMA-2-7B CPT on NLPLog) general log-analysis adaptation; digest shows only log parsing results, four tasks not listed. Fault diagnosis only mentioned in passing. Digest truncated; borderline.",
+    "gemini_notes": "CPT on natural-language log Q&A pairs (NLPLog) avoids catastrophic forgetting vs raw-log CPT. Caveats: unspecified proprietary LLM for data generation; low detection F1 (0.117); no cost/latency analysis. | Sec. 3.2 & Sec. 4.4.2: SuperLog adapts LLaMA-2-7B via CPT on NLPLog; Table 5 evaluates zero-shot log-based failure diagnosis on Alibaba Cloud and China Mobile logs."
+   }
+  ]
+ },
+ {
+  "record_id": "arxiv:2610.26902",
+  "txt": "data/fulltext/txt/arxiv_2610.26902.txt",
+  "chars": 50490,
+  "title": "MOSS: A Production Framework for Monitoring and Diagnosing Semantic Failures in Search and Recommendation Systems",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "LLM-as-judge monitoring of semantic relevance of recommendation/search outputs; 'root causes' are relevance failure modes (category/intent mismatch), not diagnosis of system failures from telemetry.",
+    "gemini_notes": "Production e-commerce semantic failure monitor; calibrated o3 trades benchmark F1 (0.652 to 0.556) for lower alert volume. Surfaced 2 serving defects; 76.4% alert-rate drop after bundle fix. | Sec. III-C, VI-A & Tables II, VI, VII, IX: o3-based two-stage workflow monitors, diagnoses, and triages semantic failures in production search/recommendation services, surfacing two serving defects."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/ICICIS70832.2026.11781027",
+  "txt": "data/fulltext/txt/ieee_10.1109_ICICIS70832.2026.11781027.txt",
+  "chars": 42144,
+  "title": "AIOps: An AI-Assisted DevOps Monitoring System with Anomaly Detection and LLM-Driven Diagnostics on AWS",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "Only Isolation Forest anomaly detection evaluated; authors state LLM diagnostic assistant shown qualitatively and never quantified. Single EC2 instance.",
+    "gemini_notes": "Single AWS t2.micro prototype; LLM chat (Claude Haiku) only shown qualitatively (Fig. 4) without quantitative evaluation; authors candidly note synthetic benchmark saturation and unmeasured LLM hallucination risk. | Sec. III.F, Fig. 1, Fig. 4: Claude Haiku diagnoses live AWS EC2 Prometheus metrics alongside Isolation Forest detection (Tables III, VI) and remote remediation actions (Table II)."
+   }
+  ]
+ },
+ {
+  "record_id": "ieee:10.1109/AEMCSE65292.2025.11042559",
+  "txt": "data/fulltext/txt/ieee_10.1109_AEMCSE65292.2025.11042559.txt",
+  "chars": 29677,
+  "title": "An Intelligent Fault Self-Healing Mechanism for Cloud AI Systems via Integration of Large Language Models and Deep Reinforcement Learning",
+  "recode_production": true,
+  "adjudicate": [
+   {
+    "field": "ft_decision",
+    "claude": "EXCLUDE EC2",
+    "gemini": "INCLUDE IC",
+    "claude_notes": "7B LLM only encodes logs/metrics/alarms into a state vector for DRL recovery; evaluated on binary fault detection accuracy and recovery time only, no diagnosis output. Borderline EC1/EC2.",
+    "gemini_notes": "Unnamed 7B LLM used as semantic encoder for PPO DRL; Eq. (13) leaves L_V and L_Cluster undefined; baselines lack citations; no ablations or fault-localization metrics. | Sec. III.A & IV.A\u2013B: IFSHM combines a 7B LoRA-tuned LLM encoder over logs, metrics, and alarms with PPO DRL self-healing; Fig. 2\u20133 report OpenStack detection accuracy and recovery time."
+   }
+  ]
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046226718",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105046226718.txt",
+  "chars": 128536,
+  "title": "Stalled, Biased, and Confused: Uncovering Reasoning Failures in LLMs for Cloud-Based Root Cause Analysis",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105054337968",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105054337968.txt",
+  "chars": 100732,
+  "title": "Evaluating Self-Reflective LLM Agents for Autonomous Kubernetes Troubleshooting",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2508.01136",
+  "txt": "data/fulltext/txt/arxiv_2508.01136.txt",
+  "chars": 85146,
+  "title": "DBAIOps: A Reasoning LLM-Enhanced Database Operation and Maintenance System using Knowledge Graphs",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055088475",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105055088475.txt",
+  "chars": 78579,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105034655168",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105034655168.txt",
+  "chars": 73487,
+  "title": "Triangle: Empowering Incident Triage with Multi-Agent",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105047320929",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105047320929.txt",
+  "chars": 67970,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2605.02906",
+  "txt": "data/fulltext/txt/arxiv_2605.02906.txt",
+  "chars": 64266,
+  "title": "OpsLLM: Construction of Large Language Model for Software Operations with Multi-stage Learning",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-85208398902",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-85208398902.txt",
+  "chars": 56606,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2606.29193",
+  "txt": "data/fulltext/txt/arxiv_2606.29193.txt",
+  "chars": 46767,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046491098",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105046491098.txt",
+  "chars": 36974,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "arxiv:2601.07342",
+  "txt": "data/fulltext/txt/arxiv_2601.07342.txt",
+  "chars": 32569,
+  "title": "From Structured Graphs to Unstructured Evidence: Agentic Root Cause Analysis on Digital Twins",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105037313579",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105037313579.txt",
+  "chars": 28335,
+  "title": "",
+  "recode_production": true,
+  "adjudicate": []
+ },
+ {
+  "record_id": "scopus:2-s2.0-105035361859",
+  "txt": "data/fulltext/txt/scopus_2-s2.0-105035361859.txt",
+  "chars": 20719,
+  "title": "Multi Source Alarm Root Cause Localization and Self Generated Work Order Method Based on Big Language Model and Dynamic Knowledge Graph",
+  "recode_production": true,
+  "adjudicate": []
+ }
+]

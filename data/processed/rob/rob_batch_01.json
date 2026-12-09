@@ -1,0 +1,167 @@
+[
+ {
+  "record_id": "scopus:2-s2.0-105034655168",
+  "title": "Triangle: Empowering Incident Triage with Multi-Agent",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105034655168.txt",
+  "chars": 55833,
+  "task": "TRIAGE",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay;benchmark",
+  "datasets": "private: 15 months of incidents from large-scale cloud services at a leading global technology company; MSR 2013 Bug Dataset",
+  "metrics": "Hop-N accuracy, Time to Engage (TTE)"
+ },
+ {
+  "record_id": "s2:74c2cfc4d8242bab2218fe1652c968b009ef4887",
+  "title": "AdaptiveLog: An Adaptive Log Analysis Framework with the Collaboration of Large and Small Language Model",
+  "txt": "data/fulltext/txt_noref/s2_74c2cfc4d8242bab2218fe1652c968b009ef4887.txt",
+  "chars": 93720,
+  "task": "TRIAGE",
+  "paradigm": "HYBRID",
+  "eval_setting": "benchmark",
+  "datasets": "Loghub software system logs (Anomaly Detection, Failure Identification); Cisco/Huawei switch and router logs",
+  "metrics": "Precision, Recall, F1 (AD); Recall@1/2 (FI); accuracy"
+ },
+ {
+  "record_id": "s2:26fc5af2162a4779a46e3253f13ba86faa5aaa59",
+  "title": "LLM-Powered Multi-Agent Collaboration for Intelligent Industrial On-Call Automation",
+  "txt": "data/fulltext/txt_noref/s2_26fc5af2162a4779a46e3253f13ba86faa5aaa59.txt",
+  "chars": 62140,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (ByteDance STE production tickets: 70 response test / 1,285 total; 8,662 triage tickets, 145 test)",
+  "metrics": "Pass Rate, GPT-4 win rate, Human win rate (Accuracy, Readability), Avg.Tokens, ACC@1, ACC@3, response/triage time"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105019053875",
+  "title": "LogEval: A comprehensive benchmark suite for LLMs in log analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105019053875.txt",
+  "chars": 113620,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "benchmark",
+  "datasets": "LogEval (4,000 publicly available log entries, 15 prompts per task)",
+  "metrics": "Accuracy, F1-score (objective tasks); semantic similarity, parsing accuracy, edit distance (subjective tasks)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85217655504",
+  "title": "Augmenting Automatic Root-Cause Identification with Incident Alerts Using LLM",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85217655504.txt",
+  "chars": 44950,
+  "task": "TRIAGE",
+  "paradigm": "NONAGENT",
+  "eval_setting": "benchmark",
+  "datasets": "two open-source real-world-like datasets (names not stated in digest)",
+  "metrics": "precision, recall, RCA accuracy"
+ },
+ {
+  "record_id": "arxiv:2606.29193",
+  "title": "A Multi-Dataset Benchmark for Evaluating LLM Agents in Microservice Failure Diagnosis",
+  "txt": "data/fulltext/txt_noref/arxiv_2606.29193.txt",
+  "chars": 39315,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "AIOps2025 (400 cases, HipsterShop + TiDB); RCA100 (103 chaos-drill cases, OpenTelemetry Demo on Alibaba Cloud ACK)",
+  "metrics": "AIOps2025: LA, TA, Explainability, Efficiency (Final score 0.4/0.4/0.1/0.1); RCA100: Entity, Fault, Process (0.4/0.3/0.3)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105046391084",
+  "title": "VeriTrail-RCA: Evidence-Verified Root Cause Localization for Microservice Backends",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105046391084.txt",
+  "chars": 26079,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "testbed;benchmark",
+  "datasets": "OpenRCA (Telecom, Bank); RCAEval RE2-OB, RE2-SS; AIOpsLab Social Network (120 sampled problems)",
+  "metrics": "Top-1, Top-3, evidence precision/recall, contradiction resolution rate, process score, tool calls"
+ },
+ {
+  "record_id": "s2:1ea0c06c38553b62c1339cc1ba785b9e511d9d6f",
+  "title": "Kunlun Anomaly Troubleshooter: Enabling Kernel-Level Anomaly Detection and Causal Reasoning for Large Model Distributed Inference",
+  "txt": "data/fulltext/txt_noref/s2_1ea0c06c38553b62c1339cc1ba785b9e511d9d6f.txt",
+  "chars": 33044,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "prod-replay",
+  "datasets": "LMDIA (42 inference tasks, 11 anomaly scenarios, Alibaba Cloud production)",
+  "metrics": "Precision, Recall, F1 (detection); ROUGE-L, VFR, ΔRCA P/R/F1, entailment, BERTScore, EmbeddingSim, Jaccard, LLM-Judge faithfulness/relevancy"
+ },
+ {
+  "record_id": "acm:10.1145/3799682.3840085",
+  "title": "GraphMind: From Operational Traces to Self-Evolving Workflow Automation",
+  "txt": "data/fulltext/txt_noref/acm_10.1145_3799682.3840085.txt",
+  "chars": 39790,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (graph from 1,330 production incidents; 93 held-out incidents, four Microsoft cloud database services)",
+  "metrics": "mitigation reach, hallucination rate, usefulness (LLM judge), KQL successes, extraction F1, blind expert review"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105021332562",
+  "title": "Leveraging multi-agent framework for root cause analysis",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105021332562.txt",
+  "chars": 52445,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay;benchmark",
+  "datasets": "Nezha (OnlineBoutique, TrainTicket); Power monitoring dataset (distributed power metering, partly synthetic telemetry)",
+  "metrics": "Accuracy, Precision, Recall, F1"
+ },
+ {
+  "record_id": "s2:2840f68ce8fc0a432e042c66ec308e648d187911",
+  "title": "SiriusHelper: An LLM Agent-Based Operations Assistant for Big Data Platforms",
+  "txt": "data/fulltext/txt_noref/s2_2840f68ce8fc0a432e042c66ec308e648d187911.txt",
+  "chars": 63547,
+  "task": "RCL",
+  "paradigm": "AGENT",
+  "eval_setting": "deployed;prod-replay",
+  "datasets": "private (Tencent Big Data platform, 100 annotated production ticket cases)",
+  "metrics": "answer accuracy, usefulness, ticket escalation rate, online ticket volume"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105055159875",
+  "title": "When Does AI Actually Help in Incident Response? Identifying Good First Messages in Cloud Service Incidents",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105055159875.txt",
+  "chars": 60782,
+  "task": "EMPIRICAL",
+  "paradigm": "NONAGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (thousands of Sev 0–2 production incidents across 5 cloud services, Jan 2022–Mar 2026)",
+  "metrics": "GFM rate, noise rate, MRR, Recall@1, Recall@3, Recall@5, inference latency"
+ },
+ {
+  "record_id": "scopus:2-s2.0-105050619545",
+  "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-105050619545.txt",
+  "chars": 12519,
+  "task": "RCL",
+  "paradigm": "HYBRID",
+  "eval_setting": "demo",
+  "datasets": "Custom Kubernetes testbed (OWASP Juice Shop, PostgreSQL)",
+  "metrics": "None (qualitative evaluation only)"
+ },
+ {
+  "record_id": "scopus:2-s2.0-85214714619",
+  "title": "Nissist: An Incident Mitigation Copilot Based on Troubleshooting Guides",
+  "txt": "data/fulltext/txt_noref/scopus_2-s2.0-85214714619.txt",
+  "chars": 18740,
+  "task": "E2E",
+  "paradigm": "AGENT",
+  "eval_setting": "prod-replay",
+  "datasets": "private (Microsoft TSGs and incident mitigation history; 5 incidents in user study)",
+  "metrics": "Success Rate, Human Intervention rate, Turns, TTM reduction"
+ },
+ {
+  "record_id": "arxiv:2607.28545",
+  "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+  "txt": "data/fulltext/txt_noref/arxiv_2607.28545.txt",
+  "chars": 139966,
+  "task": "BENCH",
+  "paradigm": "NA",
+  "eval_setting": "testbed",
+  "datasets": "ORCA-bench (1,079 RCA tasks, six days of OpenTelemetry Astronomy Shop telemetry); ORCA-bench Verified",
+  "metrics": "RCA accuracy, RCA depth, hallucination rate (LLM-as-judge, Cohen's kappa_w = 0.91 vs humans)"
+ }
+]

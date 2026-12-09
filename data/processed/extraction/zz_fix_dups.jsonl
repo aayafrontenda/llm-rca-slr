@@ -1,0 +1,6 @@
+{"record_id": "arxiv:2407.01896", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "Same paper as scopus:2-s2.0-105019053875 (LogEval); peer-reviewed version kept."}
+{"record_id": "arxiv:2508.12472", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "Preprint of scopus:2-s2.0-105055108964 (GALA, ASE 2026, same authors); peer-reviewed version kept."}
+{"record_id": "arxiv:2508.20370", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "Preprint of scopus:2-s2.0-105043514583 (RCLAgent, IEEE TDSC 2026, same authors, same title stem); peer-reviewed version kept."}
+{"record_id": "arxiv:2309.05833", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "Preprint (PACE-LM) of scopus:2-s2.0-85199101710 (LM-PACE, FSE 2024 companion, same authors and method); peer-reviewed version kept."}
+{"record_id": "arxiv:2602.08804", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "Earlier version (RC-LLM) of scopus:2-s2.0-105041662075 (AHF-LLM): same authors, near-identical abstract, same CCF-AIOps data; peer-reviewed version kept. arXiv reports 48.25% accuracy vs 23.75% naive LLM."}
+{"record_id": "arxiv:2308.05481", "ft_decision": "EXCLUDE", "ft_code": "DUP", "notes": "Earlier arXiv vision paper of D-Bot; the full peer-reviewed D-Bot paper (PVLDB 2024, arXiv 2312.01454) entered via snowballing (s2:c3bc547fc48ab9557457be003feea036adec1b4b) and is kept."}
